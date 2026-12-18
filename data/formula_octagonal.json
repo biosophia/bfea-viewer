@@ -4,12 +4,14 @@
   "title": {
     "en": "Octagonal Full Formula · Kármán Twin-Vortex (J=20)",
     "fr": "Formule octogonale complète · Double tourbillon (J=20)",
-    "zh-Hant": "八角完全版公式 · 卡門渦街雙渦機構 (J=20)"
+    "zh-Hant": "八角完全版公式 · 卡門渦街雙渦機構 (J=20)",
+    "hi": "अष्टकोणीय पूर्ण सूत्र · कार्मैन द्वि-भँवर (J=20)"
   },
   "subtitle": {
     "en": "Closed 360° star-octagon (J=20, 74 links) paired with counter-rotating mirror helicity",
     "fr": "Octogone étoilé fermé sur 360° (J=20, 74 chaînons) avec hélicité jumelle contrarotative",
-    "zh-Hant": "完整閉合 360° 八角星形機構（J=20，74 組連桿）配對反向鏡像螺旋，呈雙渦推進動態"
+    "zh-Hant": "完整閉合 360° 八角星形機構（J=20，74 組連桿）配對反向鏡像螺旋，呈雙渦推進動態",
+    "hi": "प्रति-घूर्णन दर्पण हेलिसिटी सहित बंद 360° तारक-अष्टभुज (J=20, 74 कड़ियाँ)"
   },
   "P": 0.0,
   "A": 1.0,
@@ -872,7 +874,8 @@
       "title": {
         "en": "Octagonal Construction (Task 6.2)",
         "fr": "Procédé octogonal (Task 6.2)",
-        "zh-Hant": "八角連桿作圖法 (Task 6.2)"
+        "zh-Hant": "八角連桿作圖法 (Task 6.2)",
+        "hi": "अष्टकोणीय रचना (कार्य 6.2)"
       },
       "img": "assets/docs/procede_construction_octagonal_62.png",
       "pdf": "assets/docs/Procede_de_construction_du_bras_octogonal.pdf",
@@ -883,7 +886,8 @@
       "title": {
         "en": "Base Formula Construction (Task 6.1)",
         "fr": "Procédé de construction (Task 6.1)",
-        "zh-Hant": "基本公式作圖法 (Task 6.1)"
+        "zh-Hant": "基本公式作圖法 (Task 6.1)",
+        "hi": "आधार सूत्र रचना (कार्य 6.1)"
       },
       "img": "assets/docs/procede_construction_61.png",
       "pdf": "assets/docs/Procede_de_construction.pdf",
@@ -892,7 +896,8 @@
     "silver_ratio_note": {
       "en": "Silver Ratio δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C (Cardioid-like coupler trajectory)",
       "fr": "Nombre d'argent δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C (courbe de bielle proche d'une cardioïde)",
-      "zh-Hant": "白銀比 δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C（連桿軌跡趨近心臟線 Cardioid）"
+      "zh-Hant": "白銀比 δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C（連桿軌跡趨近心臟線 Cardioid）",
+      "hi": "रजत अनुपात δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C (कार्डियोइड-सदृश युग्मक प्रक्षेपवक्र)"
     }
   }
 }

@@ -26,6 +26,7 @@ if str(VIEWER_DIR) not in sys.path:
     sys.path.insert(0, str(VIEWER_DIR))
 from build_documents import build_documents
 from extract_wp_models import extract_wp2_models, extract_wp3_models, extract_wp9_models
+from i18n_hi import inject_catalog_hi, inject_formula_hi
 
 
 BASE_DIR = Path("/home/WORKS/VARIPON")
@@ -2743,15 +2744,16 @@ def build_all() -> Dict[str, Any]:
     )
     f_oct["youtube_id"] = YOUTUBE_IDS.get("formula-octagonal")
     f_oct["math_proof"] = {"primary": proof_62, "secondary": proof_61, "silver_ratio_note": silver_note}
+    inject_formula_hi(f_canon, f_oct)
     (DATA_DIR / "formula_canonical.json").write_text(json.dumps(f_canon, ensure_ascii=False, indent=2), encoding="utf-8")
     (DATA_DIR / "formula_octagonal.json").write_text(json.dumps(f_oct, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[OK] Wrote formula_canonical.json (J=6, {len(f_canon['links'])} links) & formula_octagonal.json (J=20, {len(f_oct['links'])} links)")
 
-    # 3. Extract all WP2 + WP3 + WP9 model families + master catalog & trilingual documents
+    # 3. Extract all WP2 + WP3 + WP9 model families + master catalog & quadrilingual documents
     _, wp2_compact, wp2_meta = extract_wp2_models(DATA_DIR)
     _, wp3_compact, wp3_meta = extract_wp3_models(DATA_DIR)
     _, wp9_compact, wp9_meta = extract_wp9_models(DATA_DIR)
-    catalog = build_catalog(wp2_meta={**wp2_meta, **wp3_meta, **wp9_meta})
+    catalog = inject_catalog_hi(build_catalog(wp2_meta={**wp2_meta, **wp3_meta, **wp9_meta}))
     cat_path = VIEWER_DIR / "catalog.json"
     cat_path.write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[OK] Wrote {cat_path} ({len(catalog['pinned_formulas'])} formulas, {len(catalog['work_plans'])} WPs, {len(catalog['models'])} models)")
