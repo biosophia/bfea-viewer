@@ -10,7 +10,7 @@ _DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
 
 DOC_META_HI: Dict[str, Any] = {
     "introduction": {
-        "title": "परिचय · घोषणापत्र, दृष्टि एवं नव पुनर्जागरण",
+        "title": "परिचय · घोषणापत्र एवं अगली पीढ़ी का पुनर्जागरण",
         "chapters": {
             "ch_manifesto": "घोषणापत्र — Bio-inspired Formula-based Emergent Automaton",
             "ch_vision": "दृष्टि (Vision)",

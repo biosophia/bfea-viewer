@@ -10,7 +10,7 @@ _ARABIC_RE = re.compile(r"[\u0600-\u06FF]")
 
 DOC_META_AR: Dict[str, Any] = {
     "introduction": {
-        "title": "مقدمة · البيان، الرؤية والنهضة الجديدة",
+        "title": "مقدمة · البيان ونهضة الجيل القادم",
         "chapters": {
             "ch_manifesto": "البيان — Bio-inspired Formula-based Emergent Automaton",
             "ch_vision": "الرؤية (Vision)",

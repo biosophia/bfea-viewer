@@ -92,9 +92,9 @@ def build_documents() -> Dict[str, Any]:
         "schema": "bfea_document_v1",
         "default_chapter": "ch_manifesto",
         "title": {
-            "en": "Introduction · Manifesto & New Renaissance",
-            "fr": "Introduction · Manifeste & Nouvelle Renaissance",
-            "zh-Hant": "導論 · 宣言與新文藝復興",
+            "en": "Introduction · Manifesto & Next-Generation Renaissance",
+            "fr": "Introduction · Manifeste & Renaissance de nouvelle génération",
+            "zh-Hant": "導論 · 宣言與次世代文藝復興",
         },
         "chapters": [
             {

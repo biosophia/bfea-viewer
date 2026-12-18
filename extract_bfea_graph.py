@@ -937,9 +937,9 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "badge": "INTRO",
             "resonates_with": ["all"],
             "title": {
-                "en": "Introduction · Vision & New Renaissance",
-                "fr": "Introduction · Vision & Nouvelle Renaissance",
-                "zh-Hant": "導論 · 願景與新文藝復興",
+                "en": "Introduction · Vision & Next-Generation Renaissance",
+                "fr": "Introduction · Vision & Renaissance de nouvelle génération",
+                "zh-Hant": "導論 · 願景與次世代文藝復興",
             },
             "desc": {
                 "en": "Visitor introduction bridging Suisse Romande horology & automata (Breguet 1811, Jaquet-Droz, Neuchâtel) with Chinese internal martial arts (Cornelia Gruber, Tai Chi, Kung Fu) and the method for assisting invention.",
