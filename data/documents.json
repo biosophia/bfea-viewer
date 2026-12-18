@@ -3,13 +3,79 @@
   "introduction": {
     "id": "introduction",
     "schema": "bfea_document_v1",
-    "default_chapter": "ch_vision",
+    "default_chapter": "ch_manifesto",
     "title": {
-      "en": "Introduction · Vision & New Renaissance",
-      "fr": "Introduction · Vision & Nouvelle Renaissance",
-      "zh-Hant": "導論 · 願景與新文藝復興"
+      "en": "Introduction · Manifesto & New Renaissance",
+      "fr": "Introduction · Manifeste & Nouvelle Renaissance",
+      "zh-Hant": "導論 · 宣言與新文藝復興"
     },
     "chapters": [
+      {
+        "id": "ch_manifesto",
+        "date": "2026",
+        "author": "Yutaka Sawai (澤井豐) · VARIPON",
+        "title": {
+          "en": "Manifesto — Bio-inspired Formula-based Emergent Automaton",
+          "fr": "Manifeste — Automate Émergent Bio-inspiré fondé sur la Formule",
+          "zh-Hant": "宣言 — 仿生公式湧現式自動機"
+        },
+        "blocks": {
+          "en": [
+            {
+              "type": "quote",
+              "text": "From a single universal rotation, life’s voluntary motion emerges."
+            },
+            {
+              "type": "p",
+              "text": "In 1811, master horologist Abraham-Louis Breguet proposed in his Essai sur la force animale, et sur le principe du mouvement volontaire that living organisms do not generate force from nothing. Rather, the Will acts as a subtle regulator that breaks the equilibrium of nature, tapping into an inexhaustible reservoir of planetary revolution—while biological organs serve simply as mechanical instruments through which this motion unfolds. As Breguet concluded, nature produces its most complex phenomena \"always by the most universal and simplest laws.\""
+            },
+            {
+              "type": "p",
+              "text": "BFEA is the computational and geometric realization of that vision. Anchored by a single mathematical base class, Formula, the system replaces heavy simulation and brute-force keyframing with a universal mechanical linkage governed by self-similar geometry and the silver ratio (√2). Driven solely by continuous rotation, hierarchical Master–Disciple structures allow the voluntary locomotion of humans, arthropods, and winged creatures to emerge naturally from pure mathematical constraints."
+            },
+            {
+              "type": "p",
+              "text": "Where the physical chain of Movement binds with the intellectual chain of Will, BFEA bridges classical horology, biomechanics, and modern generative motion."
+            }
+          ],
+          "fr": [
+            {
+              "type": "quote",
+              "text": "D'une seule rotation universelle émerge le mouvement volontaire du vivant."
+            },
+            {
+              "type": "p",
+              "text": "En 1811, le maître horloger Abraham-Louis Breguet proposa dans son Essai sur la force animale et sur le principe du mouvement volontaire que les organismes vivants ne produisent pas de force à partir de rien. La Volonté agit plutôt comme un régulateur subtil qui rompt l'équilibre de la nature, puisant dans un réservoir inépuisable de révolution planétaire — tandis que les organes biologiques ne servent que d'instruments mécaniques à travers lesquels ce mouvement se déploie. Comme le concluait Breguet, la nature produit ses phénomènes les plus complexes « toujours par les lois les plus universelles et les plus simples »."
+            },
+            {
+              "type": "p",
+              "text": "BFEA est la réalisation informatique et géométrique de cette vision. Ancré sur une unique classe mathématique de base, Formula, le système remplace les simulations lourdes et l'animation par images-clés forcées par une liaison mécanique universelle régie par une géométrie autosimilaire et le nombre d'argent (√2). Entraînées uniquement par une rotation continue, des structures hiérarchiques Maître–Disciple permettent à la locomotion volontaire des humains, des arthropodes et des créatures ailées d'émerger naturellement de pures contraintes mathématiques."
+            },
+            {
+              "type": "p",
+              "text": "Là où la chaîne physique du Mouvement se lie à la chaîne intellectuelle de la Volonté, BFEA jette un pont entre l'horlogerie classique, la biomécanique et le mouvement génératif moderne."
+            }
+          ],
+          "zh-Hant": [
+            {
+              "type": "quote",
+              "text": "由單一宇宙旋轉，湧現生命之隨意運動。"
+            },
+            {
+              "type": "p",
+              "text": "1811 年，製錶大師亞伯拉罕-路易·寶璣（Abraham-Louis Breguet）於《論動物力與隨意運動之原理》（Essai sur la force animale et sur le principe du mouvement volontaire）中提出：生命體並非憑空創造力量；相反地，「意志」作為微妙之調速器，打破自然界之均衡，引導來自行星公轉與自轉那取之不竭的運動源泉——而生物器官僅是承載此運動展開的機械器具。正如寶璣所結語，自然界恆「以最普遍、最簡約之法則」創生最為繁複之萬象。"
+            },
+            {
+              "type": "p",
+              "text": "BFEA（Bio-inspired Formula-based Emergent Automaton，仿生公式湧現式自動機）正是此一遠見之計算與幾何實現。系統以單一數理基底類別 Formula 為核心，揚棄高耗能模擬與暴力手調關鍵影格，改以自相似幾何與白銀比例（√2）所支配的普適機械連桿取而代之。僅憑等速連續旋轉驅動，層級化主從（Master–Disciple）結構使人類、節肢動物與飛翔生物之隨意運動得以從純粹數學約束中自然湧現。"
+            },
+            {
+              "type": "p",
+              "text": "在「運動」之物理鏈環與「意志」之精神鏈環相銜接之處，BFEA 貫通了古典精密鐘錶學、生物力學與當代生成式運動。"
+            }
+          ]
+        }
+      },
       {
         "id": "ch_vision",
         "date": "September 23, 2023",

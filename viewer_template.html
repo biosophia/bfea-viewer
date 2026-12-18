@@ -621,7 +621,7 @@
   const I18N = {
     en: {
       brandTitle: "VARIPON · BFEA Holistic Movement Atlas",
-      brandSub: "Mathematical Formula & Voluntary Movement Node Explorer",
+      brandSub: "Bio-inspired Formula-based Emergent Automaton",
       sidebarBtn: "Sidebar",
       inspectorBtn: "Inspector",
       themeBtn: "Theme",
@@ -730,11 +730,15 @@
       jumpSource: "Jump to Source",
       jumpTarget: "Jump to Target",
       usedByModels: "Models Using This Formula",
+      manifestoBadge: "BFEA MANIFESTO",
+      manifestoLead: "From a single universal rotation, life’s voluntary motion emerges.",
+      manifestoShort: "Anchored by Breguet (1811) and a single base class Formula, BFEA synthesizes voluntary locomotion from continuous rotation, self-similar geometry, and the silver ratio (√2).",
+      readManifesto: "Read Full Manifesto",
       licenseFooter: "Software: MIT License · Procedurally Generated Content: CC BY 3.0 · © 2026 Yutaka Sawai (Varipon)"
     },
     fr: {
       brandTitle: "VARIPON · Atlas holistique BFEA",
-      brandSub: "Formule mathématique et explorateur de mouvements volontaires",
+      brandSub: "Automate Émergent Bio-inspiré fondé sur la Formule",
       sidebarBtn: "Menu",
       inspectorBtn: "Inspecteur",
       themeBtn: "Thème",
@@ -843,11 +847,15 @@
       jumpSource: "Aller à Source",
       jumpTarget: "Aller à Cible",
       usedByModels: "Modèles utilisant cette formule",
+      manifestoBadge: "MANIFESTE BFEA",
+      manifestoLead: "D'une seule rotation universelle émerge le mouvement volontaire du vivant.",
+      manifestoShort: "Inspiré par Breguet (1811) et la classe de base Formula, BFEA fait émerger le mouvement volontaire d'une rotation continue, de géométrie autosimilaire et du nombre d'argent (√2).",
+      readManifesto: "Lire le manifeste complet",
       licenseFooter: "Logiciel : Licence MIT · Contenu généré : CC BY 3.0 · © 2026 Yutaka Sawai (Varipon)"
     },
     "zh-Hant": {
       brandTitle: "VARIPON · BFEA 整體隨意運動圖譜",
-      brandSub: "統一數理公式與生物力學節點系統瀏覽器",
+      brandSub: "仿生公式湧現式自動機 · 隨意運動數理圖譜",
       sidebarBtn: "側邊欄",
       inspectorBtn: "詳細面板",
       themeBtn: "明暗主題",
@@ -956,6 +964,10 @@
       jumpSource: "跳至起點節點",
       jumpTarget: "跳至目標節點",
       usedByModels: "採用此公式之模型",
+      manifestoBadge: "BFEA 宣言",
+      manifestoLead: "由單一宇宙旋轉，湧現生命之隨意運動。",
+      manifestoShort: "承襲寶璣（1811）學說並以單一基底類別 Formula 為核心，憑連續旋轉、自相似幾何與白銀比例（√2）於純粹數學約束下自然湧現隨意運動。",
+      readManifesto: "閱讀完整宣言",
       licenseFooter: "軟體授權：MIT License · 程式生成內容：CC BY 3.0 · © 2026 Yutaka Sawai (Varipon)"
     }
   };
@@ -2703,6 +2715,13 @@
 
       el.innerHTML = `
         <div class="insp-card">
+          <div class="sec-head">${tr("manifestoBadge")}</div>
+          <div class="insp-title" style="font-size:13.5px;">BFEA · ${tr("brandSub")}</div>
+          <div class="quote-box" style="margin-top:8px;">${tr("manifestoLead")}</div>
+          <div class="insp-sub" style="margin-top:6px; line-height:1.5;">${tr("manifestoShort")}</div>
+          <button class="pill-btn" id="cta-open-manifesto" style="width:100%; justify-content:center; margin-top:8px;">📜 ${tr("readManifesto")}</button>
+        </div>
+        <div class="insp-card">
           <div class="sec-head">${tr("summaryCosmos")}</div>
           <div class="kv-grid">
             <div class="kv-cell"><div class="kv-label">Work Plans</div><div class="kv-val">${CATALOG.work_plans.length}</div></div>
@@ -2722,6 +2741,7 @@
           ${CATALOG.work_plans.map(w => `<div class="conn-item" data-cwp="${w.id}"><span class="conn-main" style="display:flex; align-items:center; gap:7px;"><span class="legend-dot" style="background:${w.color}"></span><span>${locText(w.title)}</span></span><span class="conn-meta">${w.code}</span></div>`).join("")}
         </div>
       `;
+      document.getElementById("cta-open-manifesto").addEventListener("click", () => openDocumentModal("introduction"));
       document.getElementById("cta-open-ds").addEventListener("click", () => openModel("2.10.1.3"));
       document.getElementById("cta-open-oct").addEventListener("click", () => openFormula("formula-octagonal"));
       document.getElementById("cta-open-thm").addEventListener("click", () => { state.selectedCosmosId = "fundamental-theorem"; renderInspector(); renderCosmos(); });

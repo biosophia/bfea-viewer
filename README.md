@@ -1,6 +1,16 @@
 # VARIPON / BFEA — Holistic & Voluntary Movement Node Viewer
 
-Interactive web visualization for **BFEA (Bio-inspired Formula-based Evolutionary Automaton)** voluntary movement mathematical models spanning the complete **Work Plans 1–10 (`WP1`–`WP10`)**, anchored by the **Fundamental Theorem**, the philosophical chronicle **Anamnesis**, the unified **WP6 Formulas** (`6.1` Canonical `J=6`, `6.1a` Divine Nested, `6.2` Octagonal Kármán Twin-Vortex `J=20`), and the **3D WebGL Lab (`Turbulence` / Three.js revival roadmap)**.
+Interactive web visualization for **BFEA (Bio-inspired Formula-based Emergent Automaton)** voluntary movement mathematical models spanning the complete **Work Plans 1–10 (`WP1`–`WP10`)**, anchored by the **Fundamental Theorem**, the philosophical chronicle **Anamnesis**, the unified **WP6 Formulas** (`6.1` Canonical `J=6`, `6.1a` Divine Nested, `6.2` Octagonal Kármán Twin-Vortex `J=20`), and the **3D WebGL Lab (`Turbulence` / Three.js revival roadmap)**.
+
+> **Manifesto — BFEA (*Bio-inspired Formula-based Emergent Automaton*)**
+>
+> *From a single universal rotation, life’s voluntary motion emerges.*
+>
+> In 1811, master horologist Abraham-Louis Breguet proposed in his *Essai sur la force animale, et sur le principe du mouvement volontaire* that living organisms do not generate force from nothing. Rather, the Will acts as a subtle regulator that breaks the equilibrium of nature, tapping into an inexhaustible reservoir of planetary revolution—while biological organs serve simply as mechanical instruments through which this motion unfolds. As Breguet concluded, nature produces its most complex phenomena *"always by the most universal and simplest laws."*
+>
+> BFEA is the computational and geometric realization of that vision. Anchored by a single mathematical base class, `Formula`, the system replaces heavy simulation and brute-force keyframing with a universal mechanical linkage governed by self-similar geometry and the silver ratio ($\sqrt{2}$). Driven solely by continuous rotation, hierarchical Master–Disciple structures allow the voluntary locomotion of humans, arthropods, and winged creatures to emerge naturally from pure mathematical constraints.
+>
+> Where the physical chain of Movement binds with the intellectual chain of Will, BFEA bridges classical horology, biomechanics, and modern generative motion.
 
 Designed to serve both as:
 1. **Holistic Cosmos Homepage (`https://varipon.com/`)** — Antigravity-style collapsible sidebar (`Theorem & Formulas` + `Voluntary Movement Models` sorted Recent or By WP1–WP10 + `3D WebGL Lab`) paired with a circular Discovery Lineage Cosmos showing the progression from `WP1` & `WP2–5` (Pre-Formula) through *Anamnesis* / `WP6` (Breakthrough) to `WP7–10` (Serpents, Fish Fins, Divine Flight `↺ 6.1a`, and Molecular Motors).
