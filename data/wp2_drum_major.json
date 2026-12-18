@@ -1,0 +1,3708 @@
+{
+  "schema": "bfea_graph_v1",
+  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "id": "2.10.2.2",
+  "model_family": "2.10.2.2 Integrated - Swinging : Drum Major",
+  "default_phase": "main",
+  "phase_order": [
+    "main"
+  ],
+  "phases": {
+    "main": {
+      "key": "main",
+      "label": "Drum Major",
+      "model_id": "2.10.2.2",
+      "frame_start": 0,
+      "frame_end": 480,
+      "nodes": [
+        {
+          "id": "swinging-drummajor.middle-left.left",
+          "var_name": "middle_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "middle-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 136.0,
+            "end_deg": 136.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.9989,
+              -0.0004,
+              -0.3499
+            ],
+            "obj_rot_deg": [
+              302.398,
+              10.131,
+              688.017
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.swinging-drummajor.ring-left.left",
+              "link.swinging-drummajor.little-left.left",
+              "link.swinging-drummajor.index-left.left",
+              "link.swinging-drummajor.thumb-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.middle-right.right",
+          "var_name": "middle_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "middle-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 112.0,
+            "end_deg": 112.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "obj_rot_deg": [
+              94.999,
+              -113.106,
+              -182.593
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.swinging-drummajor.ring-right.right",
+              "link.swinging-drummajor.little-right.right",
+              "link.swinging-drummajor.index-right.right",
+              "link.swinging-drummajor.thumb-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.ring-left.left",
+          "var_name": "swinging-drummajor.ring-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "ring-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 112.0,
+            "end_deg": 112.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0107,
+              0.0012,
+              0.2411
+            ],
+            "obj_rot_deg": [
+              -5.102,
+              -1.707,
+              0.025
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.ring-right.right",
+          "var_name": "swinging-drummajor.ring-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "ring-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 126.0,
+            "end_deg": 126.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0107,
+              -0.0012,
+              0.2411
+            ],
+            "obj_rot_deg": [
+              185.102,
+              -1.707,
+              -0.025
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.little-left.left",
+          "var_name": "swinging-drummajor.little-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "little-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 110.0,
+            "end_deg": 110.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0206,
+              0.0023,
+              0.4639
+            ],
+            "obj_rot_deg": [
+              -10.165,
+              -2.098,
+              -0.518
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.little-right.right",
+          "var_name": "swinging-drummajor.little-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "little-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 117.0,
+            "end_deg": 117.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0206,
+              -0.0023,
+              0.4639
+            ],
+            "obj_rot_deg": [
+              190.165,
+              -2.098,
+              0.518
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.index-left.left",
+          "var_name": "swinging-drummajor.index-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "index-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 137.94,
+            "end_deg": 137.94,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0127,
+              -0.0014,
+              -0.2865
+            ],
+            "obj_rot_deg": [
+              2.531,
+              2.851,
+              0.32
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.index-right.right",
+          "var_name": "swinging-drummajor.index-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "index-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 187.0,
+            "end_deg": 187.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0127,
+              0.0014,
+              -0.2865
+            ],
+            "obj_rot_deg": [
+              177.469,
+              2.851,
+              -0.32
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.thumb-left.left",
+          "var_name": "swinging-drummajor.thumb-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "thumb-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.075869,
+            "P_over_A": -0.709056,
+            "start_deg": 76.0,
+            "end_deg": 76.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.01,
+              -0.0904,
+              -0.3247
+            ],
+            "obj_rot_deg": [
+              87.897,
+              -3.165,
+              -23.11
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.thumb-right.right",
+          "var_name": "swinging-drummajor.thumb-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "thumb-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.075869,
+            "P_over_A": -0.709056,
+            "start_deg": -206.0,
+            "end_deg": -206.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.01,
+              0.0904,
+              -0.3247
+            ],
+            "obj_rot_deg": [
+              92.103,
+              -3.165,
+              23.11
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.wrist-left.right",
+          "var_name": "wrist_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Wrist",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "wrist-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.351,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "obj_rot_deg": [
+              -165.06,
+              26.634,
+              -184.501
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.swinging-drummajor.middle-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.wrist-right.right",
+          "var_name": "wrist_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Wrist",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "wrist-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.351,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "obj_rot_deg": [
+              268.016,
+              177.957,
+              -179.819
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.swinging-drummajor.middle-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.arm-right.right",
+          "var_name": "arm_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Arm2",
+          "base_class": "Arm",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "arm-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.4,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 1440.0,
+            "delta_deg": 1440.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -1.1051,
+              -3.4257,
+              -1.3121
+            ],
+            "obj_rot_deg": [
+              487.732,
+              34.953,
+              -253.428
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.arm-left.right",
+          "var_name": "arm_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftArm",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "arm-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.4,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -2679.14,
+            "end_deg": -2319.14,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.431,
+              -3.3662,
+              0.0
+            ],
+            "obj_rot_deg": [
+              177.684,
+              -14.704,
+              -764.148
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "o1w1",
+              "o1b2",
+              "b2y3",
+              "o1b2.gimbal",
+              "b2y3.gimbal",
+              "y3y4",
+              "y4y5",
+              "y6y7"
+            ],
+            "has_crank_a1b1": false,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "b2y3.gimbal->y3y4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.right-forewing.right",
+          "var_name": "forewing_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "ForeWing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "right-forewing",
+          "helicity": "right",
+          "params": {
+            "A": 0.138222,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -180.0,
+            "end_deg": -900.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.4271,
+              4.1736,
+              -3.3848
+            ],
+            "obj_rot_deg": [
+              609.117,
+              8.172,
+              -605.34
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.swinging-drummajor.arm-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.head.left",
+          "var_name": "head",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Head",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "head",
+          "helicity": "left",
+          "params": {
+            "A": 0.747868,
+            "P": -0.560906,
+            "P_over_A": -0.750007,
+            "start_deg": 180.0,
+            "end_deg": -540.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.5034,
+              -1.2566,
+              0.8551
+            ],
+            "obj_rot_deg": [
+              -21.912,
+              95.306,
+              171.009
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.neck.left",
+          "var_name": "neck",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Neck",
+          "base_class": "Wrist",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "neck",
+          "helicity": "left",
+          "params": {
+            "A": 0.351,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.8659,
+              0.2728,
+              0.0368
+            ],
+            "obj_rot_deg": [
+              -0.787,
+              183.774,
+              21.164
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.swinging-drummajor.head.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.left-shoulder.right",
+          "var_name": "shoulder_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftShoulder",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "left-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.431828,
+            "P": -0.404752,
+            "P_over_A": -0.937299,
+            "start_deg": 383.0,
+            "end_deg": -337.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.5142,
+              -0.8873,
+              -0.3225
+            ],
+            "obj_rot_deg": [
+              92.457,
+              277.515,
+              87.945
+            ]
+          },
+          "internal": {
+            "bone_count": 25,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6",
+              "link.swinging-drummajor.arm-left.right",
+              "link.swinging-drummajor.neck.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.right-shoulder.right",
+          "var_name": "shoulder_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightShoulder",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "right-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.431828,
+            "P": -0.404752,
+            "P_over_A": -0.937299,
+            "start_deg": 383.0,
+            "end_deg": -337.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.5142,
+              -0.8873,
+              -0.3225
+            ],
+            "obj_rot_deg": [
+              92.457,
+              277.515,
+              87.945
+            ]
+          },
+          "internal": {
+            "bone_count": 24,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6",
+              "link.swinging-drummajor.right-forewing.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.costa.left",
+          "var_name": "costa",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Costa",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "costa",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.323882,
+            "P_over_A": -0.750025,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.8288,
+              -0.2256,
+              0.4501
+            ],
+            "obj_rot_deg": [
+              88.939,
+              0.938,
+              -53.021
+            ]
+          },
+          "internal": {
+            "bone_count": 12,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "link.swinging-drummajor.left-shoulder.right",
+              "link.swinging-drummajor.right-shoulder.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.leg-left.left",
+          "var_name": "leg_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Legs",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "leg-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.351173,
+            "P": -0.270329,
+            "P_over_A": -0.769789,
+            "start_deg": -2679.14,
+            "end_deg": -2319.14,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.8635,
+              -1.4557,
+              -3.8579
+            ],
+            "obj_rot_deg": [
+              473.675,
+              -10.654,
+              -428.868
+            ]
+          },
+          "internal": {
+            "bone_count": 7,
+            "bones": [
+              "o1w1",
+              "o1b2",
+              "b2y3",
+              "o1b2.gimbal",
+              "b2y3.gimbal",
+              "y3y4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": false,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "b2y3.gimbal->y3y4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.leg-right.left",
+          "var_name": "leg_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Legs",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "leg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.351173,
+            "P": -0.270329,
+            "P_over_A": -0.769789,
+            "start_deg": -2679.14,
+            "end_deg": -2319.14,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.8774,
+              -1.471,
+              3.8482
+            ],
+            "obj_rot_deg": [
+              174.855,
+              -3.876,
+              -423.576
+            ]
+          },
+          "internal": {
+            "bone_count": 7,
+            "bones": [
+              "o1w1",
+              "o1b2",
+              "b2y3",
+              "o1b2.gimbal",
+              "b2y3.gimbal",
+              "y3y4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": false,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "b2y3.gimbal->y3y4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.hindwing-left.right",
+          "var_name": "hindwing_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "hindwing-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.176924,
+            "P": -0.099077,
+            "P_over_A": -0.56,
+            "start_deg": -90.0,
+            "end_deg": 630.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              3.854,
+              -5.614,
+              4.3186
+            ],
+            "obj_rot_deg": [
+              18.854,
+              -58.587,
+              517.932
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.swinging-drummajor.leg-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.hindwing-right.left",
+          "var_name": "hindwing_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "hindwing-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.176924,
+            "P": -0.099077,
+            "P_over_A": -0.56,
+            "start_deg": -90.0,
+            "end_deg": -810.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              3.7853,
+              3.7458,
+              4.5483
+            ],
+            "obj_rot_deg": [
+              -29.136,
+              233.892,
+              32.52
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.swinging-drummajor.leg-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.ilium-left.left",
+          "var_name": "ilium_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "LeftIlium",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "ilium-left",
+          "helicity": "left",
+          "params": {
+            "A": 1.03339,
+            "P": -0.516695,
+            "P_over_A": -0.5,
+            "start_deg": -180.0,
+            "end_deg": 540.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0201,
+              -0.5843,
+              3.3512
+            ],
+            "obj_rot_deg": [
+              -581.01,
+              95.372,
+              -943.864
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.swinging-drummajor.hindwing-left.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.ilium-right.left",
+          "var_name": "ilium_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "RightIlium",
+          "base_class": "LeftIlium",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "ilium-right",
+          "helicity": "left",
+          "params": {
+            "A": 1.03339,
+            "P": -0.516695,
+            "P_over_A": -0.5,
+            "start_deg": -180.0,
+            "end_deg": 540.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0201,
+              -0.5843,
+              3.3512
+            ],
+            "obj_rot_deg": [
+              -581.01,
+              95.372,
+              -943.864
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.swinging-drummajor.hindwing-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.sacrum.left",
+          "var_name": "sacrum",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Sacrum",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "sacrum",
+          "helicity": "left",
+          "params": {
+            "A": 1.03369,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 85.125,
+            "end_deg": 85.125,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              4.88,
+              -3.7058,
+              -1.1117
+            ],
+            "obj_rot_deg": [
+              -448.919,
+              20.209,
+              216.005
+            ]
+          },
+          "internal": {
+            "bone_count": 13,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "link.swinging-drummajor.ilium-left.left",
+              "link.swinging-drummajor.ilium-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.spine.left",
+          "var_name": "spine",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Spine",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "spine",
+          "helicity": "left",
+          "params": {
+            "A": 0.578724,
+            "P": -0.522291,
+            "P_over_A": -0.902487,
+            "start_deg": 115.5,
+            "end_deg": 115.5,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.1463,
+              -0.1225,
+              29.5787
+            ],
+            "obj_rot_deg": [
+              -270.088,
+              36.309,
+              -425.793
+            ]
+          },
+          "internal": {
+            "bone_count": 25,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6",
+              "link.swinging-drummajor.costa.left",
+              "link.swinging-drummajor.sacrum.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.thoracic.left",
+          "var_name": "thoracic",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Thoracic",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "thoracic",
+          "helicity": "left",
+          "params": {
+            "A": 0.539785,
+            "P": -0.404839,
+            "P_over_A": -0.75,
+            "start_deg": 335.25,
+            "end_deg": 335.25,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              1.1915,
+              0.4583,
+              0.0641
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              149.949
+            ]
+          },
+          "internal": {
+            "bone_count": 20,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.swinging-drummajor.spine.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.heel-right.left",
+          "var_name": "heel_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Heel",
+          "base_class": "Foot",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "heel-right",
+          "helicity": "left",
+          "params": {
+            "A": 1.87097,
+            "P": -0.935485,
+            "P_over_A": -0.5,
+            "start_deg": -180.0,
+            "end_deg": -900.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              3.3235,
+              -0.8474,
+              0.3679
+            ],
+            "obj_rot_deg": [
+              -90.0,
+              53.012,
+              -180.0
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "b2a2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.heel-left.left",
+          "var_name": "heel_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Heel",
+          "base_class": "Foot",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "heel-left",
+          "helicity": "left",
+          "params": {
+            "A": 1.87097,
+            "P": -0.935485,
+            "P_over_A": -0.5,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.9837,
+              -0.7937,
+              0.3316
+            ],
+            "obj_rot_deg": [
+              271.33,
+              51.613,
+              -352.953
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "b2a2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.foot-right.left",
+          "var_name": "foot_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Foot",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "foot-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.702349,
+            "P": 0.351175,
+            "P_over_A": 0.500001,
+            "start_deg": 94.0,
+            "end_deg": 94.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -6.5137,
+              -1.992,
+              1.4955
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              145.0
+            ]
+          },
+          "internal": {
+            "bone_count": 9,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "b2a2",
+              "link.swinging-drummajor.heel-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "swinging-drummajor.foot-left.left",
+          "var_name": "foot_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Foot",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "swinging-drummajor",
+          "part": "foot-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.702349,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 74.0,
+            "end_deg": 74.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              7.1793,
+              1.5582,
+              1.4997
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              -65.0
+            ]
+          },
+          "internal": {
+            "bone_count": 9,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "b2a2",
+              "link.swinging-drummajor.heel-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "equestrianism-jump.jump-right.left",
+          "var_name": "jump_right",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Jump",
+          "base_class": "Wrist",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "equestrianism-jump",
+          "part": "jump-right",
+          "helicity": "left",
+          "params": {
+            "A": 1.58683,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 180.0,
+            "end_deg": -540.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -1.9383,
+              -1.4984,
+              1.7573
+            ],
+            "obj_rot_deg": [
+              270.0,
+              0.0,
+              90.0
+            ]
+          },
+          "internal": {
+            "bone_count": 7,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "equestrianism-jump.jump-left.left",
+          "var_name": "jump_left",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Jump",
+          "base_class": "Wrist",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "equestrianism-jump",
+          "part": "jump-left",
+          "helicity": "left",
+          "params": {
+            "A": 1.58683,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              1.6617,
+              -1.4984,
+              1.7573
+            ],
+            "obj_rot_deg": [
+              270.0,
+              0.0,
+              90.0
+            ]
+          },
+          "internal": {
+            "bone_count": 7,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "equestrianism-jump.jump-center.left",
+          "var_name": "jump_center",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Jump",
+          "base_class": "Wrist",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "equestrianism-jump",
+          "part": "jump-center",
+          "helicity": "left",
+          "params": {
+            "A": 0.550982,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -90.0,
+            "end_deg": -1530.0,
+            "delta_deg": -1440.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0296,
+              0.0796,
+              1.4201
+            ],
+            "obj_rot_deg": [
+              270.0,
+              0.0,
+              90.0
+            ]
+          },
+          "internal": {
+            "bone_count": 7,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "wrist_right_alignment.mesh.swinging-drummajor.alignment.left",
+          "var_name": "wrist_right_alignment.mesh.swinging-drummajor.alignment.left",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "AlignmentHelper",
+          "base_class": "Object",
+          "formula_category": "Guide",
+          "is_guide": true,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "wrist_right_alignment",
+          "part": "mesh",
+          "helicity": "swinging-drummajor",
+          "params": {
+            "A": 1.0,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 0,
+            "bones": [],
+            "has_crank_a1b1": false,
+            "internal_ik_count": 0,
+            "internal_iks": []
+          }
+        },
+        {
+          "id": "wrist_left_alignment.mesh.swinging-drummajor.alignment.left",
+          "var_name": "wrist_left_alignment.mesh.swinging-drummajor.alignment.left",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "AlignmentHelper",
+          "base_class": "Object",
+          "formula_category": "Guide",
+          "is_guide": true,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "wrist_left_alignment",
+          "part": "mesh",
+          "helicity": "swinging-drummajor",
+          "params": {
+            "A": 1.0,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 0,
+            "bones": [],
+            "has_crank_a1b1": false,
+            "internal_ik_count": 0,
+            "internal_iks": []
+          }
+        },
+        {
+          "id": "foot_left_alignment.mesh.swinging-drummajor.alignment.left",
+          "var_name": "foot_left_alignment.mesh.swinging-drummajor.alignment.left",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "AlignmentHelper",
+          "base_class": "Object",
+          "formula_category": "Guide",
+          "is_guide": true,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "foot_left_alignment",
+          "part": "mesh",
+          "helicity": "swinging-drummajor",
+          "params": {
+            "A": 1.0,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              7.1793,
+              1.5582,
+              1.4997
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 0,
+            "bones": [],
+            "has_crank_a1b1": false,
+            "internal_ik_count": 0,
+            "internal_iks": []
+          }
+        },
+        {
+          "id": "foot_right_alignment.mesh.swinging-drummajor.alignment.left",
+          "var_name": "foot_right_alignment.mesh.swinging-drummajor.alignment.left",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "AlignmentHelper",
+          "base_class": "Object",
+          "formula_category": "Guide",
+          "is_guide": true,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "foot_right_alignment",
+          "part": "mesh",
+          "helicity": "swinging-drummajor",
+          "params": {
+            "A": 1.0,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -6.5137,
+              -1.992,
+              1.4955
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 0,
+            "bones": [],
+            "has_crank_a1b1": false,
+            "internal_ik_count": 0,
+            "internal_iks": []
+          }
+        },
+        {
+          "id": "thoracic_alignment.mesh.swinging-drummajor.alignment.left",
+          "var_name": "thoracic_alignment.mesh.swinging-drummajor.alignment.left",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "AlignmentHelper",
+          "base_class": "Object",
+          "formula_category": "Guide",
+          "is_guide": true,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "thoracic_alignment",
+          "part": "mesh",
+          "helicity": "swinging-drummajor",
+          "params": {
+            "A": 1.0,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 480,
+            "mid_keyframes": [],
+            "obj_loc": [
+              1.1915,
+              0.4583,
+              0.0641
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 0,
+            "bones": [],
+            "has_crank_a1b1": false,
+            "internal_ik_count": 0,
+            "internal_iks": []
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b1y1",
+          "source": "swinging-drummajor.wrist-left.right",
+          "target": "swinging-drummajor.middle-left.left",
+          "source_bone": "b1y1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.9989,
+            -0.0004,
+            -0.3499
+          ],
+          "local_rot_deg": [
+            302.398,
+            10.131,
+            688.017
+          ]
+        },
+        {
+          "id": "e2",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b1y1",
+          "source": "swinging-drummajor.wrist-right.right",
+          "target": "swinging-drummajor.middle-right.right",
+          "source_bone": "b1y1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "local_rot_deg": [
+            94.999,
+            -113.106,
+            -182.593
+          ]
+        },
+        {
+          "id": "e3",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "swinging-drummajor.middle-left.left",
+          "target": "swinging-drummajor.ring-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0107,
+            0.0012,
+            0.2411
+          ],
+          "local_rot_deg": [
+            -5.102,
+            -1.707,
+            0.025
+          ]
+        },
+        {
+          "id": "e4",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "swinging-drummajor.middle-right.right",
+          "target": "swinging-drummajor.ring-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0107,
+            -0.0012,
+            0.2411
+          ],
+          "local_rot_deg": [
+            185.102,
+            -1.707,
+            -0.025
+          ]
+        },
+        {
+          "id": "e5",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "swinging-drummajor.middle-left.left",
+          "target": "swinging-drummajor.little-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0206,
+            0.0023,
+            0.4639
+          ],
+          "local_rot_deg": [
+            -10.165,
+            -2.098,
+            -0.518
+          ]
+        },
+        {
+          "id": "e6",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "swinging-drummajor.middle-right.right",
+          "target": "swinging-drummajor.little-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0206,
+            -0.0023,
+            0.4639
+          ],
+          "local_rot_deg": [
+            190.165,
+            -2.098,
+            0.518
+          ]
+        },
+        {
+          "id": "e7",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "swinging-drummajor.middle-left.left",
+          "target": "swinging-drummajor.index-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0127,
+            -0.0014,
+            -0.2865
+          ],
+          "local_rot_deg": [
+            2.531,
+            2.851,
+            0.32
+          ]
+        },
+        {
+          "id": "e8",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "swinging-drummajor.middle-right.right",
+          "target": "swinging-drummajor.index-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0127,
+            0.0014,
+            -0.2865
+          ],
+          "local_rot_deg": [
+            177.469,
+            2.851,
+            -0.32
+          ]
+        },
+        {
+          "id": "e9",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "swinging-drummajor.middle-left.left",
+          "target": "swinging-drummajor.thumb-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.01,
+            -0.0904,
+            -0.3247
+          ],
+          "local_rot_deg": [
+            87.897,
+            -3.165,
+            -23.11
+          ]
+        },
+        {
+          "id": "e10",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "swinging-drummajor.middle-right.right",
+          "target": "swinging-drummajor.thumb-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.01,
+            0.0904,
+            -0.3247
+          ],
+          "local_rot_deg": [
+            92.103,
+            -3.165,
+            23.11
+          ]
+        },
+        {
+          "id": "e11",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:origin",
+          "source": "wrist_left_alignment.mesh.swinging-drummajor.alignment.left",
+          "target": "swinging-drummajor.wrist-left.right",
+          "source_bone": "origin",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "local_rot_deg": [
+            -165.06,
+            26.634,
+            -184.501
+          ]
+        },
+        {
+          "id": "e12",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:origin",
+          "source": "wrist_right_alignment.mesh.swinging-drummajor.alignment.left",
+          "target": "swinging-drummajor.wrist-right.right",
+          "source_bone": "origin",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "local_rot_deg": [
+            268.016,
+            177.957,
+            -179.819
+          ]
+        },
+        {
+          "id": "e13",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "swinging-drummajor.right-forewing.right",
+          "target": "swinging-drummajor.arm-right.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -1.1051,
+            -3.4257,
+            -1.3121
+          ],
+          "local_rot_deg": [
+            487.732,
+            34.953,
+            -253.428
+          ]
+        },
+        {
+          "id": "e14",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "swinging-drummajor.left-shoulder.right",
+          "target": "swinging-drummajor.arm-left.right",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.431,
+            -3.3662,
+            0.0
+          ],
+          "local_rot_deg": [
+            177.684,
+            -14.704,
+            -764.148
+          ]
+        },
+        {
+          "id": "e15",
+          "edge_kind": "external_constraint",
+          "type": "IK",
+          "name": "Ik",
+          "source": "swinging-drummajor.middle-left.left",
+          "target": "swinging-drummajor.arm-left.right",
+          "source_bone": "b1y1",
+          "target_bone": "y3y4",
+          "influence": 1.0,
+          "pole_target": "swinging-drummajor.arm-left.right",
+          "pole_subtarget": "y6y7",
+          "pole_angle_deg": 180.0
+        },
+        {
+          "id": "e16",
+          "edge_kind": "external_constraint",
+          "type": "DAMPED_TRACK",
+          "name": "Damped Track",
+          "source": "swinging-drummajor.middle-left.left",
+          "target": "swinging-drummajor.arm-left.right",
+          "source_bone": "a2a1",
+          "target_bone": "y4y5",
+          "influence": 1.0
+        },
+        {
+          "id": "e17",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "swinging-drummajor.right-shoulder.right",
+          "target": "swinging-drummajor.right-forewing.right",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.4271,
+            4.1736,
+            -3.3848
+          ],
+          "local_rot_deg": [
+            609.117,
+            8.172,
+            -605.34
+          ]
+        },
+        {
+          "id": "e18",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1a2",
+          "source": "swinging-drummajor.neck.left",
+          "target": "swinging-drummajor.head.left",
+          "source_bone": "y1a2",
+          "target_bone": "origin",
+          "local_offset": [
+            0.5034,
+            -1.2566,
+            0.8551
+          ],
+          "local_rot_deg": [
+            -21.912,
+            95.306,
+            171.009
+          ]
+        },
+        {
+          "id": "e19",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y2y3",
+          "source": "swinging-drummajor.left-shoulder.right",
+          "target": "swinging-drummajor.neck.left",
+          "source_bone": "y2y3",
+          "target_bone": "origin",
+          "local_offset": [
+            0.8659,
+            0.2728,
+            0.0368
+          ],
+          "local_rot_deg": [
+            -0.787,
+            183.774,
+            21.164
+          ]
+        },
+        {
+          "id": "e20",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "swinging-drummajor.costa.left",
+          "target": "swinging-drummajor.left-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.5142,
+            -0.8873,
+            -0.3225
+          ],
+          "local_rot_deg": [
+            92.457,
+            277.515,
+            87.945
+          ]
+        },
+        {
+          "id": "e21",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "swinging-drummajor.costa.left",
+          "target": "swinging-drummajor.right-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.5142,
+            -0.8873,
+            -0.3225
+          ],
+          "local_rot_deg": [
+            92.457,
+            277.515,
+            87.945
+          ]
+        },
+        {
+          "id": "e22",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y5y6",
+          "source": "swinging-drummajor.spine.left",
+          "target": "swinging-drummajor.costa.left",
+          "source_bone": "y5y6",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.8288,
+            -0.2256,
+            0.4501
+          ],
+          "local_rot_deg": [
+            88.939,
+            0.938,
+            -53.021
+          ]
+        },
+        {
+          "id": "e23",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "swinging-drummajor.hindwing-left.right",
+          "target": "swinging-drummajor.leg-left.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.8635,
+            -1.4557,
+            -3.8579
+          ],
+          "local_rot_deg": [
+            473.675,
+            -10.654,
+            -428.868
+          ]
+        },
+        {
+          "id": "e24",
+          "edge_kind": "external_constraint",
+          "type": "IK",
+          "name": "Ik",
+          "source": "swinging-drummajor.heel-left.left",
+          "target": "swinging-drummajor.leg-left.left",
+          "source_bone": "y1a2",
+          "target_bone": "y3y4",
+          "influence": 1.0,
+          "pole_target": "swinging-drummajor.heel-left.left",
+          "pole_subtarget": "b2a2",
+          "pole_angle_deg": 0.0
+        },
+        {
+          "id": "e25",
+          "edge_kind": "external_constraint",
+          "type": "DAMPED_TRACK",
+          "name": "Damped Track",
+          "source": "swinging-drummajor.heel-left.left",
+          "target": "swinging-drummajor.leg-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "y4y5",
+          "influence": 1.0
+        },
+        {
+          "id": "e26",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "swinging-drummajor.hindwing-right.left",
+          "target": "swinging-drummajor.leg-right.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.8774,
+            -1.471,
+            3.8482
+          ],
+          "local_rot_deg": [
+            174.855,
+            -3.876,
+            -423.576
+          ]
+        },
+        {
+          "id": "e27",
+          "edge_kind": "external_constraint",
+          "type": "IK",
+          "name": "Ik",
+          "source": "swinging-drummajor.heel-right.left",
+          "target": "swinging-drummajor.leg-right.left",
+          "source_bone": "y1a2",
+          "target_bone": "y3y4",
+          "influence": 1.0,
+          "pole_target": "swinging-drummajor.heel-right.left",
+          "pole_subtarget": "b2a2",
+          "pole_angle_deg": 0.0
+        },
+        {
+          "id": "e28",
+          "edge_kind": "external_constraint",
+          "type": "DAMPED_TRACK",
+          "name": "Damped Track",
+          "source": "swinging-drummajor.heel-right.left",
+          "target": "swinging-drummajor.leg-right.left",
+          "source_bone": "a2a1",
+          "target_bone": "y4y5",
+          "influence": 1.0
+        },
+        {
+          "id": "e29",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "swinging-drummajor.ilium-left.left",
+          "target": "swinging-drummajor.hindwing-left.right",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            3.854,
+            -5.614,
+            4.3186
+          ],
+          "local_rot_deg": [
+            18.854,
+            -58.587,
+            517.932
+          ]
+        },
+        {
+          "id": "e30",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "swinging-drummajor.ilium-right.left",
+          "target": "swinging-drummajor.hindwing-right.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            3.7853,
+            3.7458,
+            4.5483
+          ],
+          "local_rot_deg": [
+            -29.136,
+            233.892,
+            32.52
+          ]
+        },
+        {
+          "id": "e31",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1y2",
+          "source": "swinging-drummajor.sacrum.left",
+          "target": "swinging-drummajor.ilium-left.left",
+          "source_bone": "y1y2",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0201,
+            -0.5843,
+            3.3512
+          ],
+          "local_rot_deg": [
+            -581.01,
+            95.372,
+            -943.864
+          ]
+        },
+        {
+          "id": "e32",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1y2",
+          "source": "swinging-drummajor.sacrum.left",
+          "target": "swinging-drummajor.ilium-right.left",
+          "source_bone": "y1y2",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0201,
+            -0.5843,
+            3.3512
+          ],
+          "local_rot_deg": [
+            -581.01,
+            95.372,
+            -943.864
+          ]
+        },
+        {
+          "id": "e33",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y3y4",
+          "source": "swinging-drummajor.spine.left",
+          "target": "swinging-drummajor.sacrum.left",
+          "source_bone": "y3y4",
+          "target_bone": "origin",
+          "local_offset": [
+            4.88,
+            -3.7058,
+            -1.1117
+          ],
+          "local_rot_deg": [
+            -448.919,
+            20.209,
+            216.005
+          ]
+        },
+        {
+          "id": "e34",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y3y4",
+          "source": "swinging-drummajor.thoracic.left",
+          "target": "swinging-drummajor.spine.left",
+          "source_bone": "y3y4",
+          "target_bone": "origin",
+          "local_offset": [
+            0.1463,
+            -0.1225,
+            29.5787
+          ],
+          "local_rot_deg": [
+            -270.088,
+            36.309,
+            -425.793
+          ]
+        },
+        {
+          "id": "e35",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:origin",
+          "source": "thoracic_alignment.mesh.swinging-drummajor.alignment.left",
+          "target": "swinging-drummajor.thoracic.left",
+          "source_bone": "origin",
+          "target_bone": "origin",
+          "local_offset": [
+            1.1915,
+            0.4583,
+            0.0641
+          ],
+          "local_rot_deg": [
+            0.0,
+            0.0,
+            149.949
+          ]
+        },
+        {
+          "id": "e36",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "swinging-drummajor.foot-right.left",
+          "target": "swinging-drummajor.heel-right.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            3.3235,
+            -0.8474,
+            0.3679
+          ],
+          "local_rot_deg": [
+            -90.0,
+            53.012,
+            -180.0
+          ]
+        },
+        {
+          "id": "e37",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "swinging-drummajor.foot-left.left",
+          "target": "swinging-drummajor.heel-left.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.9837,
+            -0.7937,
+            0.3316
+          ],
+          "local_rot_deg": [
+            271.33,
+            51.613,
+            -352.953
+          ]
+        },
+        {
+          "id": "e38",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:origin",
+          "source": "foot_right_alignment.mesh.swinging-drummajor.alignment.left",
+          "target": "swinging-drummajor.foot-right.left",
+          "source_bone": "origin",
+          "target_bone": "origin",
+          "local_offset": [
+            -6.5137,
+            -1.992,
+            1.4955
+          ],
+          "local_rot_deg": [
+            0.0,
+            0.0,
+            145.0
+          ]
+        },
+        {
+          "id": "e39",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:origin",
+          "source": "foot_left_alignment.mesh.swinging-drummajor.alignment.left",
+          "target": "swinging-drummajor.foot-left.left",
+          "source_bone": "origin",
+          "target_bone": "origin",
+          "local_offset": [
+            7.1793,
+            1.5582,
+            1.4997
+          ],
+          "local_rot_deg": [
+            0.0,
+            0.0,
+            -65.0
+          ]
+        },
+        {
+          "id": "e40",
+          "edge_kind": "external_constraint",
+          "type": "COPY_LOCATION",
+          "name": "Copy Location",
+          "source": "swinging-drummajor.arm-right.right",
+          "target": "wrist_right_alignment.mesh.swinging-drummajor.alignment.left",
+          "source_bone": "y4y5",
+          "target_bone": "object",
+          "influence": 1.0
+        },
+        {
+          "id": "e41",
+          "edge_kind": "external_constraint",
+          "type": "COPY_LOCATION",
+          "name": "Copy Location",
+          "source": "swinging-drummajor.ilium-left.left",
+          "target": "wrist_left_alignment.mesh.swinging-drummajor.alignment.left",
+          "source_bone": "y3y4",
+          "target_bone": "object",
+          "influence": 1.0
+        },
+        {
+          "id": "e42",
+          "edge_kind": "external_constraint",
+          "type": "COPY_LOCATION",
+          "name": "Copy Location",
+          "source": "equestrianism-jump.jump-left.left",
+          "target": "foot_left_alignment.mesh.swinging-drummajor.alignment.left",
+          "source_bone": "y1y2",
+          "target_bone": "object",
+          "influence": 1.0
+        },
+        {
+          "id": "e43",
+          "edge_kind": "external_constraint",
+          "type": "COPY_LOCATION",
+          "name": "Copy Location",
+          "source": "equestrianism-jump.jump-right.left",
+          "target": "foot_right_alignment.mesh.swinging-drummajor.alignment.left",
+          "source_bone": "y1y2",
+          "target_bone": "object",
+          "influence": 1.0
+        },
+        {
+          "id": "e44",
+          "edge_kind": "external_constraint",
+          "type": "COPY_LOCATION",
+          "name": "Copy Location",
+          "source": "equestrianism-jump.jump-center.left",
+          "target": "thoracic_alignment.mesh.swinging-drummajor.alignment.left",
+          "source_bone": "y1y2",
+          "target_bone": "object",
+          "influence": 1.0
+        }
+      ],
+      "counts": {
+        "total_nodes": 41,
+        "movement_rigs": 41,
+        "ui_controls": 0,
+        "movement_roots": 8,
+        "root_ids": [
+          "equestrianism-jump.jump-center.left",
+          "equestrianism-jump.jump-left.left",
+          "equestrianism-jump.jump-right.left",
+          "foot_left_alignment.mesh.swinging-drummajor.alignment.left",
+          "foot_right_alignment.mesh.swinging-drummajor.alignment.left",
+          "thoracic_alignment.mesh.swinging-drummajor.alignment.left",
+          "wrist_left_alignment.mesh.swinging-drummajor.alignment.left",
+          "wrist_right_alignment.mesh.swinging-drummajor.alignment.left"
+        ],
+        "parent_bone_edges": 33,
+        "external_constraint_edges": 11,
+        "ui_driver_edges": 0,
+        "mid_keyframe_rigs": 0,
+        "guide_rigs": 5
+      }
+    }
+  },
+  "phase_diff": {
+    "changed_node_count": 0,
+    "changed_node_ids": [],
+    "nodes": {
+      "equestrianism-jump.jump-center.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "equestrianism-jump.jump-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "equestrianism-jump.jump-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "foot_left_alignment.mesh.swinging-drummajor.alignment.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "foot_right_alignment.mesh.swinging-drummajor.alignment.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.arm-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.arm-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.foot-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.foot-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.head.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.heel-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.heel-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.hindwing-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.hindwing-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.index-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.index-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.leg-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.leg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.little-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.little-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.middle-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.middle-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.right-forewing.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.ring-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.ring-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.spine.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.thoracic.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.thumb-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.thumb-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.wrist-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.wrist-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "thoracic_alignment.mesh.swinging-drummajor.alignment.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "wrist_left_alignment.mesh.swinging-drummajor.alignment.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "wrist_right_alignment.mesh.swinging-drummajor.alignment.left": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  },
+  "phase_diffs": {
+    "main": {
+      "equestrianism-jump.jump-center.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "equestrianism-jump.jump-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "equestrianism-jump.jump-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "foot_left_alignment.mesh.swinging-drummajor.alignment.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "foot_right_alignment.mesh.swinging-drummajor.alignment.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.arm-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.arm-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.foot-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.foot-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.head.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.heel-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.heel-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.hindwing-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.hindwing-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.index-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.index-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.leg-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.leg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.little-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.little-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.middle-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.middle-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.right-forewing.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.ring-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.ring-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.spine.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.thoracic.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.thumb-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.thumb-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.wrist-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "swinging-drummajor.wrist-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "thoracic_alignment.mesh.swinging-drummajor.alignment.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "wrist_left_alignment.mesh.swinging-drummajor.alignment.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "wrist_right_alignment.mesh.swinging-drummajor.alignment.left": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  }
+}

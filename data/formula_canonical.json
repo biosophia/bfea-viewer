@@ -1,0 +1,282 @@
+{
+  "schema": "bfea_formula_v1",
+  "id": "formula-canonical",
+  "title": {
+    "en": "Canonical Formula (J=6)",
+    "fr": "Formule canonique (J=6)",
+    "zh-Hant": "基本四連桿公式 (J=6)"
+  },
+  "subtitle": {
+    "en": "Standard 6-stage recursive four-bar linkage (-45° spiral)",
+    "fr": "Liaison récursive à 4 barres à 6 étages (spirale à -45°)",
+    "zh-Hant": "標準六階平面四連桿遞迴幾何機構（-45° 對數螺線）"
+  },
+  "P": 0.0,
+  "A": 1.0,
+  "J": 6,
+  "step_deg": -45.0,
+  "twin_vortex": false,
+  "constants": {
+    "B": 2.828427,
+    "C": 6.828427,
+    "D": 9.656854,
+    "E": 16.485281
+  },
+  "joints": {
+    "a1": [
+      0.0,
+      1.0
+    ],
+    "a2": [
+      1.0,
+      -1.0
+    ],
+    "e1": [
+      -12.656854,
+      -5.828427
+    ],
+    "b": {
+      "1": [
+        -1.0,
+        1.0
+      ],
+      "2": [
+        5.828427,
+        -3.828427
+      ],
+      "3": [
+        -1.0,
+        -7.828427
+      ],
+      "4": [
+        1.828427,
+        -17.485281
+      ],
+      "5": [
+        -5.828427,
+        -15.485281
+      ]
+    },
+    "y": {
+      "1": [
+        -1.0,
+        -1.0
+      ],
+      "2": [
+        3.828427,
+        -5.828427
+      ],
+      "3": [
+        -1.0,
+        -10.656854
+      ],
+      "4": [
+        -1.0,
+        -17.485281
+      ],
+      "5": [
+        -7.828427,
+        -17.485281
+      ]
+    },
+    "o": {
+      "1": [
+        1.0,
+        1.0
+      ],
+      "2": [
+        5.828427,
+        -7.828427
+      ],
+      "3": [
+        -3.0,
+        -12.656854
+      ],
+      "4": [
+        -1.0,
+        -20.313708
+      ],
+      "5": [
+        -10.656854,
+        -17.485281
+      ]
+    }
+  },
+  "links": [
+    {
+      "name": "a2a1",
+      "head": "a2",
+      "tail": "a1",
+      "color_group": "gold",
+      "parent": null,
+      "ik_target": null
+    },
+    {
+      "name": "a1b1",
+      "head": "a1",
+      "tail": "b1",
+      "color_group": "blue",
+      "parent": "a2a1",
+      "ik_target": null,
+      "is_crank": true
+    },
+    {
+      "name": "b1y1",
+      "head": "b1",
+      "tail": "y1",
+      "color_group": "green",
+      "parent": "a1b1",
+      "ik_target": null
+    },
+    {
+      "name": "y1a2",
+      "head": "y1",
+      "tail": "a2",
+      "color_group": "silver",
+      "parent": "b1y1",
+      "ik_target": "a2a1"
+    },
+    {
+      "name": "a2o1",
+      "head": "a2",
+      "tail": "o1",
+      "color_group": "copper",
+      "parent": "y1a2",
+      "ik_target": null
+    },
+    {
+      "name": "o1b2",
+      "head": "o1",
+      "tail": "b2",
+      "color_group": "blue",
+      "parent": "a2o1",
+      "ik_target": null
+    },
+    {
+      "name": "y1y2",
+      "head": "y1",
+      "tail": "y2",
+      "color_group": "gold",
+      "parent": "b1y1",
+      "ik_target": null
+    },
+    {
+      "name": "b2y2",
+      "head": "b2",
+      "tail": "y2",
+      "color_group": "green",
+      "parent": "o1b2",
+      "ik_target": "y2o2"
+    },
+    {
+      "name": "y2o2",
+      "head": "y2",
+      "tail": "o2",
+      "color_group": "copper",
+      "parent": "y1y2",
+      "ik_target": null
+    },
+    {
+      "name": "y2y3",
+      "head": "y2",
+      "tail": "y3",
+      "color_group": "gold",
+      "parent": "b2y2",
+      "ik_target": null
+    },
+    {
+      "name": "o2b3",
+      "head": "o2",
+      "tail": "b3",
+      "color_group": "blue",
+      "parent": "y2o2",
+      "ik_target": null
+    },
+    {
+      "name": "b3y3",
+      "head": "b3",
+      "tail": "y3",
+      "color_group": "green",
+      "parent": "o2b3",
+      "ik_target": "y3o3"
+    },
+    {
+      "name": "y3o3",
+      "head": "y3",
+      "tail": "o3",
+      "color_group": "copper",
+      "parent": "y2y3",
+      "ik_target": null
+    },
+    {
+      "name": "y3y4",
+      "head": "y3",
+      "tail": "y4",
+      "color_group": "gold",
+      "parent": "b3y3",
+      "ik_target": null
+    },
+    {
+      "name": "o3b4",
+      "head": "o3",
+      "tail": "b4",
+      "color_group": "blue",
+      "parent": "y3o3",
+      "ik_target": null
+    },
+    {
+      "name": "b4y4",
+      "head": "b4",
+      "tail": "y4",
+      "color_group": "green",
+      "parent": "o3b4",
+      "ik_target": "y4o4"
+    },
+    {
+      "name": "y4o4",
+      "head": "y4",
+      "tail": "o4",
+      "color_group": "copper",
+      "parent": "y3y4",
+      "ik_target": null
+    },
+    {
+      "name": "y4y5",
+      "head": "y4",
+      "tail": "y5",
+      "color_group": "gold",
+      "parent": "b4y4",
+      "ik_target": null
+    }
+  ],
+  "youtube_id": "38E8JKCXHag",
+  "math_proof": {
+    "primary": {
+      "id": "proof-61",
+      "title": {
+        "en": "Base Formula Construction (Task 6.1)",
+        "fr": "Procédé de construction (Task 6.1)",
+        "zh-Hant": "基本公式作圖法 (Task 6.1)"
+      },
+      "img": "assets/docs/procede_construction_61.png",
+      "pdf": "assets/docs/Procede_de_construction.pdf",
+      "geogebra_url": "https://www.geogebra.org/classic/efgrrkhh"
+    },
+    "secondary": {
+      "id": "proof-62",
+      "title": {
+        "en": "Octagonal Construction (Task 6.2)",
+        "fr": "Procédé octogonal (Task 6.2)",
+        "zh-Hant": "八角連桿作圖法 (Task 6.2)"
+      },
+      "img": "assets/docs/procede_construction_octagonal_62.png",
+      "pdf": "assets/docs/Procede_de_construction_du_bras_octogonal.pdf",
+      "geogebra_url": "https://www.geogebra.org/classic/kk78r4hz"
+    },
+    "silver_ratio_note": {
+      "en": "Silver Ratio δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C (Cardioid-like coupler trajectory)",
+      "fr": "Nombre d'argent δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C (courbe de bielle proche d'une cardioïde)",
+      "zh-Hant": "白銀比 δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C（連桿軌跡趨近心臟線 Cardioid）"
+    }
+  }
+}

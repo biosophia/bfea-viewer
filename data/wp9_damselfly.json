@@ -1,0 +1,573 @@
+{
+  "schema": "bfea_graph_v1",
+  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "id": "9.2",
+  "model_family": "9.2 Damselflies : Thrust",
+  "default_phase": "main",
+  "phase_order": [
+    "main"
+  ],
+  "phases": {
+    "main": {
+      "key": "main",
+      "label": "Thrust",
+      "model_id": "9.2",
+      "frame_start": 214,
+      "frame_end": 381,
+      "nodes": [
+        {
+          "id": "damselfly-thrust.hindwing-right.right",
+          "var_name": "hindwingright",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Wing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "damselfly-thrust",
+          "part": "hindwing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.174945,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 154.909,
+            "end_deg": 514.909,
+            "delta_deg": 360.0,
+            "frame_start": 214,
+            "frame_end": 381,
+            "mid_keyframes": [],
+            "obj_loc": [
+              6.2854,
+              -5.5814,
+              0.9403
+            ],
+            "obj_rot_deg": [
+              0.0,
+              180.0,
+              -78.373
+            ]
+          },
+          "internal": {
+            "bone_count": 29,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "g_b4y4.x",
+              "g_b4y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g_4.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 7,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_b4y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "damselfly-thrust.hindwing-left.left",
+          "var_name": "hindwingleft",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Wing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "damselfly-thrust",
+          "part": "hindwing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.174945,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 205.09,
+            "end_deg": -154.91,
+            "delta_deg": -360.0,
+            "frame_start": 214,
+            "frame_end": 381,
+            "mid_keyframes": [],
+            "obj_loc": [
+              6.2854,
+              -5.5814,
+              -0.9403
+            ],
+            "obj_rot_deg": [
+              0.0,
+              180.0,
+              -78.373
+            ]
+          },
+          "internal": {
+            "bone_count": 29,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "g_b4y4.x",
+              "g_b4y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g_4.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 7,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_b4y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "damselfly-thrust.forewing-right.right",
+          "var_name": "forewingright",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Wing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "damselfly-thrust",
+          "part": "forewing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.174945,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 30.0998,
+            "end_deg": 390.0998,
+            "delta_deg": 360.0,
+            "frame_start": 214,
+            "frame_end": 381,
+            "mid_keyframes": [],
+            "obj_loc": [
+              5.3563,
+              -6.5299,
+              0.3903
+            ],
+            "obj_rot_deg": [
+              0.0,
+              180.0,
+              -78.373
+            ]
+          },
+          "internal": {
+            "bone_count": 29,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "g_b4y4.x",
+              "g_b4y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g_4.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 7,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_b4y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "damselfly-thrust.forewing-left.left",
+          "var_name": "forewingleft",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Wing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "damselfly-thrust",
+          "part": "forewing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.174945,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -30.1082,
+            "end_deg": -390.1082,
+            "delta_deg": -360.0,
+            "frame_start": 214,
+            "frame_end": 381,
+            "mid_keyframes": [],
+            "obj_loc": [
+              5.3563,
+              -6.5299,
+              -0.3903
+            ],
+            "obj_rot_deg": [
+              0.0,
+              180.0,
+              -78.373
+            ]
+          },
+          "internal": {
+            "bone_count": 29,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "g_b4y4.x",
+              "g_b4y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g_4.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 7,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_b4y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "damselfly-thrust.body.left",
+          "var_name": "body",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Body",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "damselfly-thrust",
+          "part": "body",
+          "helicity": "left",
+          "params": {
+            "A": 0.583684,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 123.83,
+            "end_deg": 123.83,
+            "delta_deg": 0.0,
+            "frame_start": 214,
+            "frame_end": 381,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0,
+              -26.9518,
+              -4.437
+            ],
+            "obj_rot_deg": [
+              -90.0,
+              77.569,
+              -270.0
+            ]
+          },
+          "internal": {
+            "bone_count": 26,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6",
+              "o5b6",
+              "b6y6",
+              "y6o6",
+              "y6y7"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 6,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5",
+              "b6y6->y6o6"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b1y1",
+          "source": "damselfly-thrust.body.left",
+          "target": "damselfly-thrust.hindwing-right.right",
+          "source_bone": "b1y1",
+          "target_bone": "origin",
+          "local_offset": [
+            6.2854,
+            -5.5814,
+            0.9403
+          ],
+          "local_rot_deg": [
+            0.0,
+            180.0,
+            -78.373
+          ]
+        },
+        {
+          "id": "e2",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b1y1",
+          "source": "damselfly-thrust.body.left",
+          "target": "damselfly-thrust.hindwing-left.left",
+          "source_bone": "b1y1",
+          "target_bone": "origin",
+          "local_offset": [
+            6.2854,
+            -5.5814,
+            -0.9403
+          ],
+          "local_rot_deg": [
+            0.0,
+            180.0,
+            -78.373
+          ]
+        },
+        {
+          "id": "e3",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b1y1",
+          "source": "damselfly-thrust.body.left",
+          "target": "damselfly-thrust.forewing-right.right",
+          "source_bone": "b1y1",
+          "target_bone": "origin",
+          "local_offset": [
+            5.3563,
+            -6.5299,
+            0.3903
+          ],
+          "local_rot_deg": [
+            0.0,
+            180.0,
+            -78.373
+          ]
+        },
+        {
+          "id": "e4",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b1y1",
+          "source": "damselfly-thrust.body.left",
+          "target": "damselfly-thrust.forewing-left.left",
+          "source_bone": "b1y1",
+          "target_bone": "origin",
+          "local_offset": [
+            5.3563,
+            -6.5299,
+            -0.3903
+          ],
+          "local_rot_deg": [
+            0.0,
+            180.0,
+            -78.373
+          ]
+        }
+      ],
+      "counts": {
+        "total_nodes": 5,
+        "movement_rigs": 5,
+        "ui_controls": 0,
+        "movement_roots": 1,
+        "root_ids": [
+          "damselfly-thrust.body.left"
+        ],
+        "parent_bone_edges": 4,
+        "external_constraint_edges": 0,
+        "ui_driver_edges": 0,
+        "mid_keyframe_rigs": 0,
+        "guide_rigs": 0
+      }
+    }
+  },
+  "phase_diff": {
+    "changed_node_count": 0,
+    "changed_node_ids": [],
+    "nodes": {
+      "damselfly-thrust.body.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "damselfly-thrust.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "damselfly-thrust.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "damselfly-thrust.hindwing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "damselfly-thrust.hindwing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  },
+  "phase_diffs": {
+    "main": {
+      "damselfly-thrust.body.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "damselfly-thrust.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "damselfly-thrust.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "damselfly-thrust.hindwing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "damselfly-thrust.hindwing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  }
+}

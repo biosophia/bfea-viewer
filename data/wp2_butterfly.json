@@ -1,0 +1,2515 @@
+{
+  "schema": "bfea_graph_v1",
+  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "id": "2.8.1",
+  "model_family": "2.8.1 Integrated - Butterfly Stroke",
+  "default_phase": "main",
+  "phase_order": [
+    "main"
+  ],
+  "phases": {
+    "main": {
+      "key": "main",
+      "label": "Butterfly",
+      "model_id": "2.8.1",
+      "frame_start": 0,
+      "frame_end": 240,
+      "nodes": [
+        {
+          "id": "butterfly-stroke.middle-left.left",
+          "var_name": "middle_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "middle-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 0.0,
+            "end_deg": 720.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2209,
+              -0.4481,
+              0.0
+            ],
+            "obj_rot_deg": [
+              183.232,
+              -1.68,
+              218.587
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.butterfly-stroke.ring-left.left",
+              "link.butterfly-stroke.little-left.left",
+              "link.butterfly-stroke.index-left.left",
+              "link.butterfly-stroke.thumb-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.middle-right.right",
+          "var_name": "middle_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "middle-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2215,
+              -0.4481,
+              0.0
+            ],
+            "obj_rot_deg": [
+              -4.01,
+              -180.839,
+              38.475
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.butterfly-stroke.ring-right.right",
+              "link.butterfly-stroke.little-right.right",
+              "link.butterfly-stroke.index-right.right",
+              "link.butterfly-stroke.thumb-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.ring-left.left",
+          "var_name": "butterfly-stroke.ring-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "ring-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 0.0,
+            "end_deg": 720.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0107,
+              0.0012,
+              0.2411
+            ],
+            "obj_rot_deg": [
+              -5.102,
+              -1.707,
+              0.025
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.ring-right.right",
+          "var_name": "butterfly-stroke.ring-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "ring-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0107,
+              -0.0012,
+              0.2411
+            ],
+            "obj_rot_deg": [
+              185.102,
+              -1.707,
+              -0.025
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.little-left.left",
+          "var_name": "butterfly-stroke.little-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "little-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 0.0,
+            "end_deg": 720.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0206,
+              0.0023,
+              0.4639
+            ],
+            "obj_rot_deg": [
+              -10.165,
+              -2.098,
+              -0.518
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.little-right.right",
+          "var_name": "butterfly-stroke.little-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "little-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0206,
+              -0.0023,
+              0.4639
+            ],
+            "obj_rot_deg": [
+              190.165,
+              -2.098,
+              0.518
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.index-left.left",
+          "var_name": "butterfly-stroke.index-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "index-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 0.0,
+            "end_deg": 720.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0127,
+              -0.0014,
+              -0.2865
+            ],
+            "obj_rot_deg": [
+              2.531,
+              2.851,
+              0.32
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.index-right.right",
+          "var_name": "butterfly-stroke.index-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "index-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0127,
+              0.0014,
+              -0.2865
+            ],
+            "obj_rot_deg": [
+              177.469,
+              2.851,
+              -0.32
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.thumb-left.left",
+          "var_name": "butterfly-stroke.thumb-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "thumb-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.075869,
+            "P_over_A": -0.709056,
+            "start_deg": 0.0,
+            "end_deg": 720.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.01,
+              -0.0904,
+              -0.3247
+            ],
+            "obj_rot_deg": [
+              87.897,
+              -3.165,
+              -23.11
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.thumb-right.right",
+          "var_name": "butterfly-stroke.thumb-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "thumb-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.075869,
+            "P_over_A": -0.709056,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.01,
+              0.0904,
+              -0.3247
+            ],
+            "obj_rot_deg": [
+              92.103,
+              -3.165,
+              23.11
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.wrist-left.left",
+          "var_name": "wrist_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Wrist",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "wrist-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.351,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -180.0,
+            "end_deg": 540.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              8.4791,
+              -7.9667,
+              0.0629
+            ],
+            "obj_rot_deg": [
+              4.903,
+              365.395,
+              -326.5
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.butterfly-stroke.middle-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.wrist-right.left",
+          "var_name": "wrist_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Wrist",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "wrist-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.351,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -180.0,
+            "end_deg": 540.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              8.479,
+              -7.9657,
+              -0.0629
+            ],
+            "obj_rot_deg": [
+              -183.771,
+              185.66,
+              -146.521
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.butterfly-stroke.middle-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.arm-left.left",
+          "var_name": "arm_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Arm",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "arm-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.421838,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 90.0,
+            "end_deg": -630.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.9543,
+              -1.84,
+              -0.9302
+            ],
+            "obj_rot_deg": [
+              457.937,
+              12.87,
+              -288.261
+            ]
+          },
+          "internal": {
+            "bone_count": 20,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.butterfly-stroke.wrist-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.arm-right.right",
+          "var_name": "arm_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Arm",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "arm-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.421838,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -90.0,
+            "end_deg": 630.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.9553,
+              -1.8435,
+              0.9323
+            ],
+            "obj_rot_deg": [
+              -97.936,
+              -12.871,
+              71.739
+            ]
+          },
+          "internal": {
+            "bone_count": 20,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.butterfly-stroke.wrist-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.wing-left.right",
+          "var_name": "wing_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Wing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "wing-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.276443,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 720.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              3.1363,
+              1.6621,
+              1.8347
+            ],
+            "obj_rot_deg": [
+              90.0,
+              10.8,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.butterfly-stroke.arm-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.wing-right.left",
+          "var_name": "wing_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Wing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "wing-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.276443,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              3.1367,
+              -2.5217,
+              1.8359
+            ],
+            "obj_rot_deg": [
+              90.0,
+              10.8,
+              -360.0
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.butterfly-stroke.arm-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.neck.left",
+          "var_name": "neck",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Neck",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "neck",
+          "helicity": "left",
+          "params": {
+            "A": 0.747868,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -90.0,
+            "end_deg": 630.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.794,
+              -0.9125,
+              -0.6713
+            ],
+            "obj_rot_deg": [
+              270.0,
+              0.0,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.left-shoulder.left",
+          "var_name": "shoulder_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftShoulder",
+          "base_class": "RightShoulder",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "left-shoulder",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.132154,
+            "P_over_A": -0.306034,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.2002,
+              -0.4704,
+              -2.8552
+            ],
+            "obj_rot_deg": [
+              180.0,
+              266.769,
+              -180.0
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.butterfly-stroke.wing-left.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.right-shoulder.left",
+          "var_name": "shoulder_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightShoulder",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "right-shoulder",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.132154,
+            "P_over_A": -0.306034,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.2002,
+              -0.4704,
+              -2.8552
+            ],
+            "obj_rot_deg": [
+              180.0,
+              266.769,
+              -180.0
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.butterfly-stroke.wing-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.costa.left",
+          "var_name": "costa",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Costa",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "costa",
+          "helicity": "left",
+          "params": {
+            "A": 0.905211,
+            "P": -0.680016,
+            "P_over_A": -0.751224,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -1.2121,
+              0.0657,
+              0.8986
+            ],
+            "obj_rot_deg": [
+              -269.418,
+              0.103,
+              -46.078
+            ]
+          },
+          "internal": {
+            "bone_count": 13,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "link.butterfly-stroke.neck.left",
+              "link.butterfly-stroke.left-shoulder.left",
+              "link.butterfly-stroke.right-shoulder.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.leg-left.left",
+          "var_name": "leg_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "leg-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.45,
+            "P": -0.15,
+            "P_over_A": -0.333333,
+            "start_deg": 0.0,
+            "end_deg": -1440.0,
+            "delta_deg": -1440.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.4494,
+              -2.7243,
+              -2.608
+            ],
+            "obj_rot_deg": [
+              -90.0,
+              81.216,
+              360.0
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.leg-right.left",
+          "var_name": "leg_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "leg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.45,
+            "P": -0.15,
+            "P_over_A": -0.333333,
+            "start_deg": 0.0,
+            "end_deg": -1440.0,
+            "delta_deg": -1440.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.4562,
+              1.878,
+              -2.5617
+            ],
+            "obj_rot_deg": [
+              -270.0,
+              98.784,
+              180.0
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.ilium-left.left",
+          "var_name": "ilium_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "LeftIlium",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "ilium-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.394368,
+            "P_over_A": -0.913252,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              5.9265,
+              -3.8363,
+              -0.4295
+            ],
+            "obj_rot_deg": [
+              -90.0,
+              0.0,
+              330.958
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.butterfly-stroke.leg-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.ilium-right.left",
+          "var_name": "ilium_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "RightIlium",
+          "base_class": "LeftIlium",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "ilium-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.394368,
+            "P_over_A": -0.913252,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              5.9265,
+              -3.8363,
+              -0.4295
+            ],
+            "obj_rot_deg": [
+              -90.0,
+              0.0,
+              330.958
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.butterfly-stroke.leg-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.spine.left",
+          "var_name": "spine",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Spine",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "spine",
+          "helicity": "left",
+          "params": {
+            "A": 0.578724,
+            "P": -0.434043,
+            "P_over_A": -0.75,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -2.1377,
+              -0.4116,
+              9.195
+            ],
+            "obj_rot_deg": [
+              -270.0,
+              60.0,
+              180.0
+            ]
+          },
+          "internal": {
+            "bone_count": 26,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6",
+              "link.butterfly-stroke.costa.left",
+              "link.butterfly-stroke.ilium-left.left",
+              "link.butterfly-stroke.ilium-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "butterfly-stroke.sacrum.left",
+          "var_name": "sacrum",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Sacrum",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "butterfly-stroke",
+          "part": "sacrum",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.054239,
+            "P_over_A": -0.125603,
+            "start_deg": 222.0,
+            "end_deg": 222.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.4073,
+              10.8952,
+              13.6722
+            ],
+            "obj_rot_deg": [
+              90.0,
+              86.091,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.butterfly-stroke.spine.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "butterfly-stroke.wrist-left.left",
+          "target": "butterfly-stroke.middle-left.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.2209,
+            -0.4481,
+            0.0
+          ],
+          "local_rot_deg": [
+            183.232,
+            -1.68,
+            218.587
+          ]
+        },
+        {
+          "id": "e2",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "butterfly-stroke.wrist-right.left",
+          "target": "butterfly-stroke.middle-right.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.2215,
+            -0.4481,
+            0.0
+          ],
+          "local_rot_deg": [
+            -4.01,
+            -180.839,
+            38.475
+          ]
+        },
+        {
+          "id": "e3",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "butterfly-stroke.middle-left.left",
+          "target": "butterfly-stroke.ring-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0107,
+            0.0012,
+            0.2411
+          ],
+          "local_rot_deg": [
+            -5.102,
+            -1.707,
+            0.025
+          ]
+        },
+        {
+          "id": "e4",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "butterfly-stroke.middle-right.right",
+          "target": "butterfly-stroke.ring-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0107,
+            -0.0012,
+            0.2411
+          ],
+          "local_rot_deg": [
+            185.102,
+            -1.707,
+            -0.025
+          ]
+        },
+        {
+          "id": "e5",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "butterfly-stroke.middle-left.left",
+          "target": "butterfly-stroke.little-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0206,
+            0.0023,
+            0.4639
+          ],
+          "local_rot_deg": [
+            -10.165,
+            -2.098,
+            -0.518
+          ]
+        },
+        {
+          "id": "e6",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "butterfly-stroke.middle-right.right",
+          "target": "butterfly-stroke.little-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0206,
+            -0.0023,
+            0.4639
+          ],
+          "local_rot_deg": [
+            190.165,
+            -2.098,
+            0.518
+          ]
+        },
+        {
+          "id": "e7",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "butterfly-stroke.middle-left.left",
+          "target": "butterfly-stroke.index-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0127,
+            -0.0014,
+            -0.2865
+          ],
+          "local_rot_deg": [
+            2.531,
+            2.851,
+            0.32
+          ]
+        },
+        {
+          "id": "e8",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "butterfly-stroke.middle-right.right",
+          "target": "butterfly-stroke.index-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0127,
+            0.0014,
+            -0.2865
+          ],
+          "local_rot_deg": [
+            177.469,
+            2.851,
+            -0.32
+          ]
+        },
+        {
+          "id": "e9",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "butterfly-stroke.middle-left.left",
+          "target": "butterfly-stroke.thumb-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.01,
+            -0.0904,
+            -0.3247
+          ],
+          "local_rot_deg": [
+            87.897,
+            -3.165,
+            -23.11
+          ]
+        },
+        {
+          "id": "e10",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "butterfly-stroke.middle-right.right",
+          "target": "butterfly-stroke.thumb-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.01,
+            0.0904,
+            -0.3247
+          ],
+          "local_rot_deg": [
+            92.103,
+            -3.165,
+            23.11
+          ]
+        },
+        {
+          "id": "e11",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b4y4",
+          "source": "butterfly-stroke.arm-left.left",
+          "target": "butterfly-stroke.wrist-left.left",
+          "source_bone": "b4y4",
+          "target_bone": "origin",
+          "local_offset": [
+            8.4791,
+            -7.9667,
+            0.0629
+          ],
+          "local_rot_deg": [
+            4.903,
+            365.395,
+            -326.5
+          ]
+        },
+        {
+          "id": "e12",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b4y4",
+          "source": "butterfly-stroke.arm-right.right",
+          "target": "butterfly-stroke.wrist-right.left",
+          "source_bone": "b4y4",
+          "target_bone": "origin",
+          "local_offset": [
+            8.479,
+            -7.9657,
+            -0.0629
+          ],
+          "local_rot_deg": [
+            -183.771,
+            185.66,
+            -146.521
+          ]
+        },
+        {
+          "id": "e13",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "butterfly-stroke.wing-left.right",
+          "target": "butterfly-stroke.arm-left.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.9543,
+            -1.84,
+            -0.9302
+          ],
+          "local_rot_deg": [
+            457.937,
+            12.87,
+            -288.261
+          ]
+        },
+        {
+          "id": "e14",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "butterfly-stroke.wing-right.left",
+          "target": "butterfly-stroke.arm-right.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.9553,
+            -1.8435,
+            0.9323
+          ],
+          "local_rot_deg": [
+            -97.936,
+            -12.871,
+            71.739
+          ]
+        },
+        {
+          "id": "e15",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "butterfly-stroke.left-shoulder.left",
+          "target": "butterfly-stroke.wing-left.right",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            3.1363,
+            1.6621,
+            1.8347
+          ],
+          "local_rot_deg": [
+            90.0,
+            10.8,
+            0.0
+          ]
+        },
+        {
+          "id": "e16",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "butterfly-stroke.right-shoulder.left",
+          "target": "butterfly-stroke.wing-right.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            3.1367,
+            -2.5217,
+            1.8359
+          ],
+          "local_rot_deg": [
+            90.0,
+            10.8,
+            -360.0
+          ]
+        },
+        {
+          "id": "e17",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:o1b2",
+          "source": "butterfly-stroke.costa.left",
+          "target": "butterfly-stroke.neck.left",
+          "source_bone": "o1b2",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.794,
+            -0.9125,
+            -0.6713
+          ],
+          "local_rot_deg": [
+            270.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "e18",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "butterfly-stroke.costa.left",
+          "target": "butterfly-stroke.left-shoulder.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.2002,
+            -0.4704,
+            -2.8552
+          ],
+          "local_rot_deg": [
+            180.0,
+            266.769,
+            -180.0
+          ]
+        },
+        {
+          "id": "e19",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "butterfly-stroke.costa.left",
+          "target": "butterfly-stroke.right-shoulder.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.2002,
+            -0.4704,
+            -2.8552
+          ],
+          "local_rot_deg": [
+            180.0,
+            266.769,
+            -180.0
+          ]
+        },
+        {
+          "id": "e20",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y5y6",
+          "source": "butterfly-stroke.spine.left",
+          "target": "butterfly-stroke.costa.left",
+          "source_bone": "y5y6",
+          "target_bone": "origin",
+          "local_offset": [
+            -1.2121,
+            0.0657,
+            0.8986
+          ],
+          "local_rot_deg": [
+            -269.418,
+            0.103,
+            -46.078
+          ]
+        },
+        {
+          "id": "e21",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "butterfly-stroke.ilium-left.left",
+          "target": "butterfly-stroke.leg-left.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            0.4494,
+            -2.7243,
+            -2.608
+          ],
+          "local_rot_deg": [
+            -90.0,
+            81.216,
+            360.0
+          ]
+        },
+        {
+          "id": "e22",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "butterfly-stroke.ilium-right.left",
+          "target": "butterfly-stroke.leg-right.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            0.4562,
+            1.878,
+            -2.5617
+          ],
+          "local_rot_deg": [
+            -270.0,
+            98.784,
+            180.0
+          ]
+        },
+        {
+          "id": "e23",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y3y4",
+          "source": "butterfly-stroke.spine.left",
+          "target": "butterfly-stroke.ilium-left.left",
+          "source_bone": "y3y4",
+          "target_bone": "origin",
+          "local_offset": [
+            5.9265,
+            -3.8363,
+            -0.4295
+          ],
+          "local_rot_deg": [
+            -90.0,
+            0.0,
+            330.958
+          ]
+        },
+        {
+          "id": "e24",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y3y4",
+          "source": "butterfly-stroke.spine.left",
+          "target": "butterfly-stroke.ilium-right.left",
+          "source_bone": "y3y4",
+          "target_bone": "origin",
+          "local_offset": [
+            5.9265,
+            -3.8363,
+            -0.4295
+          ],
+          "local_rot_deg": [
+            -90.0,
+            0.0,
+            330.958
+          ]
+        },
+        {
+          "id": "e25",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "butterfly-stroke.sacrum.left",
+          "target": "butterfly-stroke.spine.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -2.1377,
+            -0.4116,
+            9.195
+          ],
+          "local_rot_deg": [
+            -270.0,
+            60.0,
+            180.0
+          ]
+        }
+      ],
+      "counts": {
+        "total_nodes": 26,
+        "movement_rigs": 26,
+        "ui_controls": 0,
+        "movement_roots": 1,
+        "root_ids": [
+          "butterfly-stroke.sacrum.left"
+        ],
+        "parent_bone_edges": 25,
+        "external_constraint_edges": 0,
+        "ui_driver_edges": 0,
+        "mid_keyframe_rigs": 0,
+        "guide_rigs": 0
+      }
+    }
+  },
+  "phase_diff": {
+    "changed_node_count": 0,
+    "changed_node_ids": [],
+    "nodes": {
+      "butterfly-stroke.arm-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.arm-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.index-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.index-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.left-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.leg-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.leg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.little-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.little-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.middle-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.middle-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.right-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.ring-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.ring-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.spine.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.thumb-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.thumb-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.wing-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.wing-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.wrist-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.wrist-right.left": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  },
+  "phase_diffs": {
+    "main": {
+      "butterfly-stroke.arm-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.arm-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.index-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.index-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.left-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.leg-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.leg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.little-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.little-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.middle-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.middle-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.right-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.ring-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.ring-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.spine.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.thumb-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.thumb-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.wing-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.wing-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.wrist-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "butterfly-stroke.wrist-right.left": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  }
+}

@@ -1,0 +1,898 @@
+{
+  "schema": "bfea_formula_v1",
+  "id": "formula-octagonal",
+  "title": {
+    "en": "Octagonal Full Formula · Kármán Twin-Vortex (J=20)",
+    "fr": "Formule octogonale complète · Double tourbillon (J=20)",
+    "zh-Hant": "八角完全版公式 · 卡門渦街雙渦機構 (J=20)"
+  },
+  "subtitle": {
+    "en": "Closed 360° star-octagon (J=20, 74 links) paired with counter-rotating mirror helicity",
+    "fr": "Octogone étoilé fermé sur 360° (J=20, 74 chaînons) avec hélicité jumelle contrarotative",
+    "zh-Hant": "完整閉合 360° 八角星形機構（J=20，74 組連桿）配對反向鏡像螺旋，呈雙渦推進動態"
+  },
+  "P": 0.0,
+  "A": 1.0,
+  "J": 20,
+  "step_deg": -45.0,
+  "twin_vortex": true,
+  "constants": {
+    "B": 2.828427,
+    "C": 6.828427,
+    "D": 9.656854,
+    "E": 16.485281
+  },
+  "joints": {
+    "a1": [
+      0.0,
+      1.0
+    ],
+    "a2": [
+      1.0,
+      -1.0
+    ],
+    "e1": [
+      -12.656854,
+      -5.828427
+    ],
+    "b": {
+      "1": [
+        -1.0,
+        1.0
+      ],
+      "2": [
+        5.828427,
+        -3.828427
+      ],
+      "3": [
+        -1.0,
+        -7.828427
+      ],
+      "4": [
+        1.828427,
+        -17.485281
+      ],
+      "5": [
+        -5.828427,
+        -15.485281
+      ],
+      "6": [
+        -10.656854,
+        -24.313708
+      ],
+      "7": [
+        -14.656854,
+        -17.485281
+      ],
+      "8": [
+        -24.313708,
+        -20.313708
+      ],
+      "9": [
+        -22.313708,
+        -12.656854
+      ],
+      "10": [
+        -31.142136,
+        -7.828427
+      ],
+      "11": [
+        -24.313708,
+        -3.828427
+      ],
+      "12": [
+        -27.142136,
+        5.828427
+      ],
+      "13": [
+        -19.485281,
+        3.828427
+      ],
+      "14": [
+        -14.656854,
+        12.656854
+      ],
+      "15": [
+        -10.656854,
+        5.828427
+      ],
+      "16": [
+        -1.0,
+        8.656854
+      ],
+      "17": [
+        -3.0,
+        1.0
+      ],
+      "18": [
+        5.828427,
+        -3.828427
+      ],
+      "19": [
+        -1.0,
+        -7.828427
+      ]
+    },
+    "y": {
+      "1": [
+        -1.0,
+        -1.0
+      ],
+      "2": [
+        3.828427,
+        -5.828427
+      ],
+      "3": [
+        -1.0,
+        -10.656854
+      ],
+      "4": [
+        -1.0,
+        -17.485281
+      ],
+      "5": [
+        -7.828427,
+        -17.485281
+      ],
+      "6": [
+        -12.656854,
+        -22.313708
+      ],
+      "7": [
+        -17.485281,
+        -17.485281
+      ],
+      "8": [
+        -24.313708,
+        -17.485281
+      ],
+      "9": [
+        -24.313708,
+        -10.656854
+      ],
+      "10": [
+        -29.142136,
+        -5.828427
+      ],
+      "11": [
+        -24.313708,
+        -1.0
+      ],
+      "12": [
+        -24.313708,
+        5.828427
+      ],
+      "13": [
+        -17.485281,
+        5.828427
+      ],
+      "14": [
+        -12.656854,
+        10.656854
+      ],
+      "15": [
+        -7.828427,
+        5.828427
+      ],
+      "16": [
+        -1.0,
+        5.828427
+      ],
+      "17": [
+        -1.0,
+        -1.0
+      ],
+      "18": [
+        3.828427,
+        -5.828427
+      ],
+      "19": [
+        -1.0,
+        -10.656854
+      ]
+    },
+    "o": {
+      "1": [
+        1.0,
+        1.0
+      ],
+      "2": [
+        5.828427,
+        -7.828427
+      ],
+      "3": [
+        -3.0,
+        -12.656854
+      ],
+      "4": [
+        -1.0,
+        -20.313708
+      ],
+      "5": [
+        -10.656854,
+        -17.485281
+      ],
+      "6": [
+        -14.656854,
+        -24.313708
+      ],
+      "7": [
+        -19.485281,
+        -15.485281
+      ],
+      "8": [
+        -27.142136,
+        -17.485281
+      ],
+      "9": [
+        -24.313708,
+        -7.828427
+      ],
+      "10": [
+        -31.142136,
+        -3.828427
+      ],
+      "11": [
+        -22.313708,
+        1.0
+      ],
+      "12": [
+        -24.313708,
+        8.656854
+      ],
+      "13": [
+        -14.656854,
+        5.828427
+      ],
+      "14": [
+        -10.656854,
+        12.656854
+      ],
+      "15": [
+        -5.828427,
+        3.828427
+      ],
+      "16": [
+        1.828427,
+        5.828427
+      ],
+      "17": [
+        -1.0,
+        -3.828427
+      ],
+      "18": [
+        5.828427,
+        -7.828427
+      ],
+      "19": [
+        -3.0,
+        -12.656854
+      ]
+    }
+  },
+  "links": [
+    {
+      "name": "a2a1",
+      "head": "a2",
+      "tail": "a1",
+      "color_group": "gold",
+      "parent": null,
+      "ik_target": null
+    },
+    {
+      "name": "a1b1",
+      "head": "a1",
+      "tail": "b1",
+      "color_group": "blue",
+      "parent": "a2a1",
+      "ik_target": null,
+      "is_crank": true
+    },
+    {
+      "name": "b1y1",
+      "head": "b1",
+      "tail": "y1",
+      "color_group": "green",
+      "parent": "a1b1",
+      "ik_target": null
+    },
+    {
+      "name": "y1a2",
+      "head": "y1",
+      "tail": "a2",
+      "color_group": "silver",
+      "parent": "b1y1",
+      "ik_target": "a2a1"
+    },
+    {
+      "name": "a2o1",
+      "head": "a2",
+      "tail": "o1",
+      "color_group": "copper",
+      "parent": "y1a2",
+      "ik_target": null
+    },
+    {
+      "name": "o1b2",
+      "head": "o1",
+      "tail": "b2",
+      "color_group": "blue",
+      "parent": "a2o1",
+      "ik_target": null
+    },
+    {
+      "name": "y1y2",
+      "head": "y1",
+      "tail": "y2",
+      "color_group": "gold",
+      "parent": "b1y1",
+      "ik_target": null
+    },
+    {
+      "name": "b2y2",
+      "head": "b2",
+      "tail": "y2",
+      "color_group": "green",
+      "parent": "o1b2",
+      "ik_target": "y2o2"
+    },
+    {
+      "name": "y2o2",
+      "head": "y2",
+      "tail": "o2",
+      "color_group": "copper",
+      "parent": "y1y2",
+      "ik_target": null
+    },
+    {
+      "name": "y2y3",
+      "head": "y2",
+      "tail": "y3",
+      "color_group": "gold",
+      "parent": "b2y2",
+      "ik_target": null
+    },
+    {
+      "name": "o2b3",
+      "head": "o2",
+      "tail": "b3",
+      "color_group": "blue",
+      "parent": "y2o2",
+      "ik_target": null
+    },
+    {
+      "name": "b3y3",
+      "head": "b3",
+      "tail": "y3",
+      "color_group": "green",
+      "parent": "o2b3",
+      "ik_target": "y3o3"
+    },
+    {
+      "name": "y3o3",
+      "head": "y3",
+      "tail": "o3",
+      "color_group": "copper",
+      "parent": "y2y3",
+      "ik_target": null
+    },
+    {
+      "name": "y3y4",
+      "head": "y3",
+      "tail": "y4",
+      "color_group": "gold",
+      "parent": "b3y3",
+      "ik_target": null
+    },
+    {
+      "name": "o3b4",
+      "head": "o3",
+      "tail": "b4",
+      "color_group": "blue",
+      "parent": "y3o3",
+      "ik_target": null
+    },
+    {
+      "name": "b4y4",
+      "head": "b4",
+      "tail": "y4",
+      "color_group": "green",
+      "parent": "o3b4",
+      "ik_target": "y4o4"
+    },
+    {
+      "name": "y4o4",
+      "head": "y4",
+      "tail": "o4",
+      "color_group": "copper",
+      "parent": "y3y4",
+      "ik_target": null
+    },
+    {
+      "name": "y4y5",
+      "head": "y4",
+      "tail": "y5",
+      "color_group": "gold",
+      "parent": "b4y4",
+      "ik_target": null
+    },
+    {
+      "name": "o4b5",
+      "head": "o4",
+      "tail": "b5",
+      "color_group": "blue",
+      "parent": "y4o4",
+      "ik_target": null
+    },
+    {
+      "name": "b5y5",
+      "head": "b5",
+      "tail": "y5",
+      "color_group": "green",
+      "parent": "o4b5",
+      "ik_target": "y5o5"
+    },
+    {
+      "name": "y5o5",
+      "head": "y5",
+      "tail": "o5",
+      "color_group": "copper",
+      "parent": "y4y5",
+      "ik_target": null
+    },
+    {
+      "name": "y5y6",
+      "head": "y5",
+      "tail": "y6",
+      "color_group": "gold",
+      "parent": "b5y5",
+      "ik_target": null
+    },
+    {
+      "name": "o5b6",
+      "head": "o5",
+      "tail": "b6",
+      "color_group": "blue",
+      "parent": "y5o5",
+      "ik_target": null
+    },
+    {
+      "name": "b6y6",
+      "head": "b6",
+      "tail": "y6",
+      "color_group": "green",
+      "parent": "o5b6",
+      "ik_target": "y6o6"
+    },
+    {
+      "name": "y6o6",
+      "head": "y6",
+      "tail": "o6",
+      "color_group": "copper",
+      "parent": "y5y6",
+      "ik_target": null
+    },
+    {
+      "name": "y6y7",
+      "head": "y6",
+      "tail": "y7",
+      "color_group": "gold",
+      "parent": "b6y6",
+      "ik_target": null
+    },
+    {
+      "name": "o6b7",
+      "head": "o6",
+      "tail": "b7",
+      "color_group": "blue",
+      "parent": "y6o6",
+      "ik_target": null
+    },
+    {
+      "name": "b7y7",
+      "head": "b7",
+      "tail": "y7",
+      "color_group": "green",
+      "parent": "o6b7",
+      "ik_target": "y7o7"
+    },
+    {
+      "name": "y7o7",
+      "head": "y7",
+      "tail": "o7",
+      "color_group": "copper",
+      "parent": "y6y7",
+      "ik_target": null
+    },
+    {
+      "name": "y7y8",
+      "head": "y7",
+      "tail": "y8",
+      "color_group": "gold",
+      "parent": "b7y7",
+      "ik_target": null
+    },
+    {
+      "name": "o7b8",
+      "head": "o7",
+      "tail": "b8",
+      "color_group": "blue",
+      "parent": "y7o7",
+      "ik_target": null
+    },
+    {
+      "name": "b8y8",
+      "head": "b8",
+      "tail": "y8",
+      "color_group": "green",
+      "parent": "o7b8",
+      "ik_target": "y8o8"
+    },
+    {
+      "name": "y8o8",
+      "head": "y8",
+      "tail": "o8",
+      "color_group": "copper",
+      "parent": "y7y8",
+      "ik_target": null
+    },
+    {
+      "name": "y8y9",
+      "head": "y8",
+      "tail": "y9",
+      "color_group": "gold",
+      "parent": "b8y8",
+      "ik_target": null
+    },
+    {
+      "name": "o8b9",
+      "head": "o8",
+      "tail": "b9",
+      "color_group": "blue",
+      "parent": "y8o8",
+      "ik_target": null
+    },
+    {
+      "name": "b9y9",
+      "head": "b9",
+      "tail": "y9",
+      "color_group": "green",
+      "parent": "o8b9",
+      "ik_target": "y9o9"
+    },
+    {
+      "name": "y9o9",
+      "head": "y9",
+      "tail": "o9",
+      "color_group": "copper",
+      "parent": "y8y9",
+      "ik_target": null
+    },
+    {
+      "name": "y9y10",
+      "head": "y9",
+      "tail": "y10",
+      "color_group": "gold",
+      "parent": "b9y9",
+      "ik_target": null
+    },
+    {
+      "name": "o9b10",
+      "head": "o9",
+      "tail": "b10",
+      "color_group": "blue",
+      "parent": "y9o9",
+      "ik_target": null
+    },
+    {
+      "name": "b10y10",
+      "head": "b10",
+      "tail": "y10",
+      "color_group": "green",
+      "parent": "o9b10",
+      "ik_target": "y10o10"
+    },
+    {
+      "name": "y10o10",
+      "head": "y10",
+      "tail": "o10",
+      "color_group": "copper",
+      "parent": "y9y10",
+      "ik_target": null
+    },
+    {
+      "name": "y10y11",
+      "head": "y10",
+      "tail": "y11",
+      "color_group": "gold",
+      "parent": "b10y10",
+      "ik_target": null
+    },
+    {
+      "name": "o10b11",
+      "head": "o10",
+      "tail": "b11",
+      "color_group": "blue",
+      "parent": "y10o10",
+      "ik_target": null
+    },
+    {
+      "name": "b11y11",
+      "head": "b11",
+      "tail": "y11",
+      "color_group": "green",
+      "parent": "o10b11",
+      "ik_target": "y11o11"
+    },
+    {
+      "name": "y11o11",
+      "head": "y11",
+      "tail": "o11",
+      "color_group": "copper",
+      "parent": "y10y11",
+      "ik_target": null
+    },
+    {
+      "name": "y11y12",
+      "head": "y11",
+      "tail": "y12",
+      "color_group": "gold",
+      "parent": "b11y11",
+      "ik_target": null
+    },
+    {
+      "name": "o11b12",
+      "head": "o11",
+      "tail": "b12",
+      "color_group": "blue",
+      "parent": "y11o11",
+      "ik_target": null
+    },
+    {
+      "name": "b12y12",
+      "head": "b12",
+      "tail": "y12",
+      "color_group": "green",
+      "parent": "o11b12",
+      "ik_target": "y12o12"
+    },
+    {
+      "name": "y12o12",
+      "head": "y12",
+      "tail": "o12",
+      "color_group": "copper",
+      "parent": "y11y12",
+      "ik_target": null
+    },
+    {
+      "name": "y12y13",
+      "head": "y12",
+      "tail": "y13",
+      "color_group": "gold",
+      "parent": "b12y12",
+      "ik_target": null
+    },
+    {
+      "name": "o12b13",
+      "head": "o12",
+      "tail": "b13",
+      "color_group": "blue",
+      "parent": "y12o12",
+      "ik_target": null
+    },
+    {
+      "name": "b13y13",
+      "head": "b13",
+      "tail": "y13",
+      "color_group": "green",
+      "parent": "o12b13",
+      "ik_target": "y13o13"
+    },
+    {
+      "name": "y13o13",
+      "head": "y13",
+      "tail": "o13",
+      "color_group": "copper",
+      "parent": "y12y13",
+      "ik_target": null
+    },
+    {
+      "name": "y13y14",
+      "head": "y13",
+      "tail": "y14",
+      "color_group": "gold",
+      "parent": "b13y13",
+      "ik_target": null
+    },
+    {
+      "name": "o13b14",
+      "head": "o13",
+      "tail": "b14",
+      "color_group": "blue",
+      "parent": "y13o13",
+      "ik_target": null
+    },
+    {
+      "name": "b14y14",
+      "head": "b14",
+      "tail": "y14",
+      "color_group": "green",
+      "parent": "o13b14",
+      "ik_target": "y14o14"
+    },
+    {
+      "name": "y14o14",
+      "head": "y14",
+      "tail": "o14",
+      "color_group": "copper",
+      "parent": "y13y14",
+      "ik_target": null
+    },
+    {
+      "name": "y14y15",
+      "head": "y14",
+      "tail": "y15",
+      "color_group": "gold",
+      "parent": "b14y14",
+      "ik_target": null
+    },
+    {
+      "name": "o14b15",
+      "head": "o14",
+      "tail": "b15",
+      "color_group": "blue",
+      "parent": "y14o14",
+      "ik_target": null
+    },
+    {
+      "name": "b15y15",
+      "head": "b15",
+      "tail": "y15",
+      "color_group": "green",
+      "parent": "o14b15",
+      "ik_target": "y15o15"
+    },
+    {
+      "name": "y15o15",
+      "head": "y15",
+      "tail": "o15",
+      "color_group": "copper",
+      "parent": "y14y15",
+      "ik_target": null
+    },
+    {
+      "name": "y15y16",
+      "head": "y15",
+      "tail": "y16",
+      "color_group": "gold",
+      "parent": "b15y15",
+      "ik_target": null
+    },
+    {
+      "name": "o15b16",
+      "head": "o15",
+      "tail": "b16",
+      "color_group": "blue",
+      "parent": "y15o15",
+      "ik_target": null
+    },
+    {
+      "name": "b16y16",
+      "head": "b16",
+      "tail": "y16",
+      "color_group": "green",
+      "parent": "o15b16",
+      "ik_target": "y16o16"
+    },
+    {
+      "name": "y16o16",
+      "head": "y16",
+      "tail": "o16",
+      "color_group": "copper",
+      "parent": "y15y16",
+      "ik_target": null
+    },
+    {
+      "name": "y16y17",
+      "head": "y16",
+      "tail": "y17",
+      "color_group": "gold",
+      "parent": "b16y16",
+      "ik_target": null
+    },
+    {
+      "name": "o16b17",
+      "head": "o16",
+      "tail": "b17",
+      "color_group": "blue",
+      "parent": "y16o16",
+      "ik_target": null
+    },
+    {
+      "name": "b17y17",
+      "head": "b17",
+      "tail": "y17",
+      "color_group": "green",
+      "parent": "o16b17",
+      "ik_target": "y17o17"
+    },
+    {
+      "name": "y17o17",
+      "head": "y17",
+      "tail": "o17",
+      "color_group": "copper",
+      "parent": "y16y17",
+      "ik_target": null
+    },
+    {
+      "name": "y17y18",
+      "head": "y17",
+      "tail": "y18",
+      "color_group": "gold",
+      "parent": "b17y17",
+      "ik_target": null
+    },
+    {
+      "name": "o17b18",
+      "head": "o17",
+      "tail": "b18",
+      "color_group": "blue",
+      "parent": "y17o17",
+      "ik_target": null
+    },
+    {
+      "name": "b18y18",
+      "head": "b18",
+      "tail": "y18",
+      "color_group": "green",
+      "parent": "o17b18",
+      "ik_target": "y18o18"
+    },
+    {
+      "name": "y18o18",
+      "head": "y18",
+      "tail": "o18",
+      "color_group": "copper",
+      "parent": "y17y18",
+      "ik_target": null
+    },
+    {
+      "name": "y18y19",
+      "head": "y18",
+      "tail": "y19",
+      "color_group": "gold",
+      "parent": "b18y18",
+      "ik_target": null
+    }
+  ],
+  "youtube_id": "1BXL2sa3kuk",
+  "math_proof": {
+    "primary": {
+      "id": "proof-62",
+      "title": {
+        "en": "Octagonal Construction (Task 6.2)",
+        "fr": "Procédé octogonal (Task 6.2)",
+        "zh-Hant": "八角連桿作圖法 (Task 6.2)"
+      },
+      "img": "assets/docs/procede_construction_octagonal_62.png",
+      "pdf": "assets/docs/Procede_de_construction_du_bras_octogonal.pdf",
+      "geogebra_url": "https://www.geogebra.org/classic/kk78r4hz"
+    },
+    "secondary": {
+      "id": "proof-61",
+      "title": {
+        "en": "Base Formula Construction (Task 6.1)",
+        "fr": "Procédé de construction (Task 6.1)",
+        "zh-Hant": "基本公式作圖法 (Task 6.1)"
+      },
+      "img": "assets/docs/procede_construction_61.png",
+      "pdf": "assets/docs/Procede_de_construction.pdf",
+      "geogebra_url": "https://www.geogebra.org/classic/efgrrkhh"
+    },
+    "silver_ratio_note": {
+      "en": "Silver Ratio δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C (Cardioid-like coupler trajectory)",
+      "fr": "Nombre d'argent δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C (courbe de bielle proche d'une cardioïde)",
+      "zh-Hant": "白銀比 δ_S = 1 + √2 · C = δ_S·B, D = √2·C, E = δ_S·C（連桿軌跡趨近心臟線 Cardioid）"
+    }
+  }
+}

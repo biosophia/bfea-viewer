@@ -1,0 +1,3342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<title>VARIPON / BFEA — Holistic &amp; Voluntary Movement Node Viewer</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+
+  body {
+    --bg: var(--background, #0d1117);
+    --surface: var(--card, #161b22);
+    --surface-2: var(--content, #1c222b);
+    --surface-glass: rgba(22, 27, 34, 0.88);
+    --border-col: var(--border, rgba(148, 163, 184, 0.22));
+    --card-bdr: var(--card-border, rgba(148, 163, 184, 0.18));
+    --fg: var(--foreground, #e6edf3);
+    --fg-muted: var(--muted-foreground, #8b949e);
+    --prim: var(--primary, #38bdf8);
+    --prim-fg: var(--primary-foreground, #082f49);
+    --acc: var(--accent, #f59e0b);
+
+    --col-standard: #38bdf8;
+    --col-wing: #a855f7;
+    --col-limb: #10b981;
+    --col-guide: #94a3b8;
+    --col-ui: #f43f5e;
+    --col-parent: rgba(148, 163, 184, 0.48);
+    --col-ik: #f97316;
+    --col-damped: #ec4899;
+    --col-track: #eab308;
+    --col-copyloc: #14b8a6;
+    --col-diff: #fbbf24;
+    --col-gold: #f59e0b;
+    --col-blue: #38bdf8;
+    --col-green: #10b981;
+    --col-silver: #cbd5e1;
+    --col-copper: #fb923c;
+
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    font-size: 13px;
+    line-height: 1.45;
+    overflow: hidden;
+  }
+
+  html.light body, body.theme-light {
+    --bg: var(--background, #f4f6f9);
+    --surface: var(--card, #ffffff);
+    --surface-2: var(--content, #eef2f6);
+    --surface-glass: rgba(255, 255, 255, 0.92);
+    --border-col: var(--border, rgba(15, 23, 42, 0.14));
+    --card-bdr: var(--card-border, rgba(15, 23, 42, 0.12));
+    --fg: var(--foreground, #0f172a);
+    --fg-muted: var(--muted-foreground, #475569);
+    --prim: var(--primary, #0284c7);
+    --prim-fg: var(--primary-foreground, #ffffff);
+    --acc: var(--accent, #d97706);
+
+    --col-standard: #0284c7;
+    --col-wing: #7e22ce;
+    --col-limb: #059669;
+    --col-guide: #64748b;
+    --col-ui: #e11d48;
+    --col-parent: rgba(71, 85, 105, 0.42);
+    --col-ik: #ea580c;
+    --col-damped: #db2777;
+    --col-track: #ca8a04;
+    --col-copyloc: #0d9488;
+    --col-diff: #d97706;
+    --col-gold: #d97706;
+    --col-blue: #0284c7;
+    --col-green: #059669;
+    --col-silver: #64748b;
+    --col-copper: #c2410c;
+  }
+
+  .app-shell { display: flex; flex-direction: column; width: 100%; height: 100vh; min-height: 540px; }
+
+  /* Header */
+  .top-header {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 10px; padding: 8px 14px; background: var(--surface); border-bottom: 1px solid var(--border-col); z-index: 25;
+  }
+  .brand-area { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .brand-badge {
+    display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px;
+    border-radius: 7px; background: linear-gradient(135deg, var(--col-standard), var(--col-wing));
+    color: #fff; font-weight: 800; font-size: 11px; letter-spacing: -0.03em; flex-shrink: 0; cursor: pointer;
+  }
+  .brand-title { font-weight: 700; font-size: 14px; white-space: nowrap; }
+  .brand-sub { font-size: 11.5px; color: var(--fg-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+
+  .seg-group { display: inline-flex; background: var(--surface-2); border: 1px solid var(--border-col); border-radius: 8px; padding: 2px; gap: 2px; }
+  .seg-btn {
+    border: none; background: transparent; color: var(--fg-muted); font-size: 11.5px; font-weight: 600;
+    padding: 4px 9px; border-radius: 6px; cursor: pointer; transition: background 0.15s, color 0.15s; white-space: nowrap;
+  }
+  .seg-btn:hover { color: var(--fg); }
+  .seg-btn.active { background: var(--prim); color: var(--prim-fg); }
+
+  .pill-btn {
+    display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--border-col);
+    background: var(--surface-2); color: var(--fg-muted); font-size: 11.5px; font-weight: 600;
+    padding: 4px 9px; border-radius: 999px; cursor: pointer; transition: all 0.15s; white-space: nowrap;
+  }
+  .pill-btn:hover { color: var(--fg); border-color: var(--fg-muted); }
+  .pill-btn.active { color: var(--fg); border-color: var(--prim); background: rgba(56, 189, 248, 0.14); }
+  .pill-btn.diff-active { color: var(--col-diff); border-color: var(--col-diff); background: rgba(251, 191, 36, 0.14); }
+
+  /* Sub-toolbar */
+  .sub-toolbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 8px; padding: 6px 14px; background: var(--surface); border-bottom: 1px solid var(--border-col); z-index: 22;
+  }
+  .toolbar-left { display: flex; align-items: center; gap: 6px; overflow-x: auto; max-width: 100%; }
+  .layout-tabs { display: flex; align-items: center; gap: 4px; overflow-x: auto; }
+  .layout-tab {
+    border: 1px solid var(--border-col); background: transparent; color: var(--fg-muted);
+    font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 7px; cursor: pointer; white-space: nowrap; transition: all 0.15s;
+  }
+  .layout-tab:hover { color: var(--fg); background: var(--surface-2); }
+  .layout-tab.active { background: var(--surface-2); color: var(--prim); border-color: var(--prim); }
+  .layer-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+
+  .bundle-ctrl {
+    display: none; align-items: center; gap: 6px; font-size: 11.5px; color: var(--fg-muted);
+    padding: 2px 8px; background: var(--surface-2); border: 1px solid var(--border-col); border-radius: 999px;
+  }
+  .bundle-ctrl.visible { display: inline-flex; }
+  .bundle-ctrl input[type="range"] { width: 72px; accent-color: var(--prim); }
+
+  /* 3-Pane Body */
+  .main-body { position: relative; flex: 1 1 auto; display: flex; min-height: 0; overflow: hidden; }
+
+  /* Left Antigravity-Style Sidebar */
+  .left-sidebar {
+    width: 274px; flex-shrink: 0; background: var(--surface); border-right: 1px solid var(--border-col);
+    display: flex; flex-direction: column; min-height: 0; overflow-y: auto; padding: 8px 10px; gap: 8px; z-index: 18;
+  }
+  .left-sidebar.collapsed { display: none; }
+
+  @media (max-width: 960px) {
+    .left-sidebar {
+      position: absolute; left: 0; top: 0; bottom: 0; width: min(285px, 88vw);
+      box-shadow: 8px 0 24px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  .sb-folder {
+    background: var(--surface-2); border: 1px solid var(--card-bdr); border-radius: 9px; overflow: hidden;
+    flex-shrink: 0;
+  }
+  .sb-folder-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    padding: 7px 9px; cursor: pointer; user-select: none; font-size: 11.5px; font-weight: 700;
+    color: var(--fg); border-bottom: 1px solid transparent;
+  }
+  .sb-folder.open .sb-folder-head { border-bottom-color: var(--card-bdr); }
+  .sb-folder-body { display: none; padding: 5px; }
+  .sb-folder.open .sb-folder-body { display: block; }
+
+  .sb-sort-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 2px 4px 6px;
+  }
+  .sb-item {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 6px;
+    padding: 6px 7px; border-radius: 7px; cursor: pointer; transition: background 0.14s, border-color 0.14s;
+    border: 1px solid transparent; margin-bottom: 2px;
+  }
+  .sb-item:hover { background: var(--surface); border-color: var(--border-col); }
+  .sb-item.active { background: var(--surface); border-color: var(--prim); }
+
+  .sb-item-main { min-width: 0; flex: 1 1 auto; }
+  .sb-item-title { font-size: 11.8px; font-weight: 600; color: var(--fg); line-height: 1.3; }
+  .sb-item-meta { font-size: 10.5px; color: var(--fg-muted); margin-top: 2px; display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+
+  .tag-pill {
+    display: inline-block; font-size: 9.5px; font-weight: 700; padding: 1px 5px; border-radius: 999px;
+    border: 1px solid var(--border-col); background: var(--surface-2); color: var(--fg-muted); white-space: nowrap;
+  }
+  .tag-live { border-color: var(--col-limb); color: var(--col-limb); background: rgba(16, 185, 129, 0.12); }
+  .tag-new { border-color: var(--col-diff); color: var(--col-diff); background: rgba(251, 191, 36, 0.14); }
+  .tag-intro { border-color: #22d3ee; color: #22d3ee; background: rgba(34, 211, 238, 0.14); }
+  .tag-theorem { border-color: var(--col-gold); color: var(--col-gold); background: rgba(245, 158, 11, 0.14); }
+  .tag-essay { border-color: var(--col-wing); color: var(--col-wing); background: rgba(168, 85, 247, 0.14); }
+  .tag-webgl { border-color: var(--prim); color: var(--prim); background: rgba(56, 189, 248, 0.14); }
+  .wp-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; margin-top: 4px; }
+
+  .quote-box {
+    margin-top: 8px; padding: 7px 10px; border-left: 3px solid var(--col-gold);
+    background: var(--surface); border-radius: 0 7px 7px 0; font-size: 11.2px;
+    line-height: 1.48; color: var(--fg); font-style: italic;
+  }
+  .epoch-pill {
+    font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+    padding: 1px 5px; border-radius: 4px; border: 1px solid var(--border-col); color: var(--fg-muted);
+  }
+
+  .wp-subhead {
+    display: flex; align-items: center; justify-content: space-between; padding: 5px 7px;
+    font-size: 11px; font-weight: 700; color: var(--fg-muted); cursor: pointer; border-radius: 6px;
+  }
+  .wp-subhead:hover { background: var(--surface); color: var(--fg); }
+
+  /* Center Canvas */
+  .canvas-wrap {
+    position: relative; flex: 1 1 auto; min-width: 0; overflow: hidden;
+    background: radial-gradient(circle at 50% 45%, rgba(56, 189, 248, 0.055), transparent 64%), var(--bg);
+  }
+  #graph-svg { width: 100%; height: 100%; display: block; cursor: grab; user-select: none; }
+  #graph-svg:active { cursor: grabbing; }
+
+  .canvas-hud { position: absolute; left: 12px; top: 12px; display: flex; flex-direction: column; gap: 6px; pointer-events: none; max-width: 360px; }
+  .hud-card {
+    pointer-events: auto; background: var(--surface-glass); backdrop-filter: blur(8px);
+    border: 1px solid var(--card-bdr); border-radius: 9px; padding: 7px 10px; font-size: 11.5px; color: var(--fg-muted);
+  }
+  .hud-card strong { color: var(--fg); }
+
+  .canvas-zoom-box { position: absolute; left: 12px; bottom: 12px; display: flex; gap: 4px; z-index: 10; }
+  .icon-btn {
+    border: 1px solid var(--border-col); background: var(--surface-glass); backdrop-filter: blur(6px);
+    color: var(--fg); border-radius: 7px; padding: 5px 9px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .icon-btn:hover { border-color: var(--prim); color: var(--prim); }
+
+  /* Right Inspector */
+  .inspector {
+    width: 348px; flex-shrink: 0; background: var(--surface); border-left: 1px solid var(--border-col);
+    display: flex; flex-direction: column; min-height: 0; overflow-y: auto; padding: 12px 14px; gap: 12px; z-index: 17;
+  }
+  .inspector.collapsed { display: none; }
+  @media (max-width: 960px) {
+    .inspector { position: absolute; right: 0; top: 0; bottom: 0; width: min(350px, 92vw); box-shadow: -8px 0 24px rgba(0, 0, 0, 0.35); }
+  }
+
+  .insp-card { background: var(--surface-2); border: 1px solid var(--card-bdr); border-radius: 10px; padding: 10px 12px; }
+  .insp-title { font-size: 13.5px; font-weight: 700; word-break: break-word; }
+  .insp-sub { font-size: 11.5px; color: var(--fg-muted); margin-top: 3px; }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px;
+    font-size: 11px; font-weight: 600; border: 1px solid var(--border-col); background: var(--surface); color: var(--fg);
+  }
+  .kv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 8px; }
+  .kv-cell { background: var(--surface); border: 1px solid var(--card-bdr); border-radius: 7px; padding: 5px 7px; }
+  .kv-label { font-size: 10px; color: var(--fg-muted); text-transform: uppercase; }
+  .kv-val { font-size: 12px; font-weight: 700; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .sec-head { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--fg-muted); margin-bottom: 6px; }
+
+  .conn-item {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 5px 7px;
+    border-radius: 6px; background: var(--surface); border: 1px solid var(--card-bdr); margin-bottom: 5px; cursor: pointer; font-size: 11.5px;
+  }
+  .conn-item:hover { border-color: var(--prim); }
+  .conn-main { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+  .conn-meta { font-size: 10.5px; color: var(--fg-muted); font-family: ui-monospace, monospace; flex-shrink: 0; }
+
+  .bone-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  .bone-chip {
+    font-size: 10.5px; font-family: ui-monospace, monospace; padding: 2px 6px; border-radius: 5px;
+    background: var(--surface); border: 1px solid var(--card-bdr); color: var(--fg-muted);
+  }
+  .bone-chip.crank { border-color: var(--prim); color: var(--prim); font-weight: 700; }
+
+  .primary-cta {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: 100%; margin-top: 9px;
+    border: none; border-radius: 8px; padding: 7px 12px; background: var(--prim); color: var(--prim-fg);
+    font-size: 12px; font-weight: 700; cursor: pointer; text-decoration: none;
+  }
+  .link-row { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+  .ext-link {
+    display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 7px;
+    border: 1px solid var(--border-col); background: var(--surface); color: var(--fg);
+    font-size: 11.5px; font-weight: 600; text-decoration: none;
+  }
+  .ext-link:hover { border-color: var(--prim); color: var(--prim); }
+  .yt-wrap {
+    position: relative; width: 100%; aspect-ratio: 16 / 9; margin-top: 6px;
+    border-radius: 8px; overflow: hidden; border: 1px solid var(--card-bdr); background: #000;
+  }
+  .yt-wrap iframe {
+    position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block;
+  }
+  .yt-poster {
+    position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; margin-top: 6px;
+    border-radius: 8px; overflow: hidden; border: 1px solid var(--card-bdr); background: #0b0f17;
+    text-decoration: none;
+  }
+  .yt-poster img {
+    width: 100%; height: 100%; object-fit: cover; display: block; filter: brightness(0.86);
+    transition: transform 0.2s ease, filter 0.2s ease;
+  }
+  .yt-poster:hover img { transform: scale(1.02); filter: brightness(1); }
+  .yt-play-btn {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: 52px; height: 36px; border-radius: 10px;
+    background: rgba(220, 38, 38, 0.92); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  }
+  .yt-note { font-size: 10.5px; line-height: 1.4; margin-top: 6px; }
+
+  /* Bottom Timeline + License Footer */
+  .bottom-dock { background: var(--surface); border-top: 1px solid var(--border-col); z-index: 22; }
+  .timeline-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 6px 14px; }
+  .tl-play { border: none; background: var(--prim); color: var(--prim-fg); font-weight: 700; font-size: 12px; padding: 5px 12px; border-radius: 7px; cursor: pointer; min-width: 78px; }
+  .tl-slider-wrap { flex: 1 1 200px; display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .tl-slider { flex: 1 1 auto; accent-color: var(--prim); min-width: 100px; }
+  .tl-readout { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 700; white-space: nowrap; }
+  .ui-live-pill {
+    display: inline-flex; align-items: center; gap: 8px; padding: 3px 10px; border-radius: 999px;
+    background: var(--surface-2); border: 1px solid var(--card-bdr); font-size: 11.5px; font-family: ui-monospace, monospace; white-space: nowrap;
+  }
+
+  .license-footer {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 4px 14px 5px; border-top: 1px solid var(--card-bdr); font-size: 10.8px; color: var(--fg-muted);
+  }
+  .license-footer a { color: var(--prim); text-decoration: none; }
+  .license-footer a:hover { text-decoration: underline; }
+
+  /* SVG Graph Elements */
+  .edge-line { fill: none; transition: opacity 0.18s; cursor: pointer; }
+  .edge-line:hover { stroke-width: 3.2px !important; }
+  .node-group { cursor: pointer; transition: opacity 0.18s; }
+  .node-label {
+    font-size: 11px; font-weight: 600; fill: var(--fg); paint-order: stroke;
+    stroke: var(--bg); stroke-width: 3.5px; stroke-linejoin: round; pointer-events: none;
+  }
+  .sector-arc { fill: none; stroke-width: 10px; stroke-linecap: round; opacity: 0.28; }
+  .sector-label { font-size: 11.5px; font-weight: 700; fill: var(--fg-muted); letter-spacing: 0.03em; }
+  .guide-ring { fill: none; stroke: var(--border-col); stroke-dasharray: 4 4; }
+
+  .legend-row { display: flex; align-items: center; gap: 7px; font-size: 11.5px; margin-bottom: 4px; }
+  .legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .legend-line { width: 22px; height: 0; border-top: 2.5px solid; flex-shrink: 0; }
+
+  /* Modal */
+  .modal-backdrop { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.58); display: none; align-items: center; justify-content: center; z-index: 50; padding: 16px; }
+  .modal-backdrop.open { display: flex; }
+  .modal-box { width: min(760px, 96vw); max-height: 84vh; background: var(--surface); border: 1px solid var(--border-col); border-radius: 12px; display: flex; flex-direction: column; overflow: hidden; }
+  .modal-head { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--border-col); font-weight: 700; }
+  .modal-pre { margin: 0; padding: 12px 14px; overflow: auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; color: var(--fg); background: var(--bg); flex: 1 1 auto; }
+
+  /* Built-in Editorial Document Reader Modal */
+  .doc-modal-box {
+    width: min(880px, 95vw); max-height: 90vh; background: var(--surface); border: 1px solid var(--border-col);
+    border-radius: 13px; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+  }
+  .doc-tabs {
+    display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding: 8px 16px;
+    background: var(--bg); border-bottom: 1px solid var(--border-col); flex-shrink: 0;
+  }
+  .doc-tab {
+    border: 1px solid var(--border-col); background: var(--surface-2); color: var(--fg-muted);
+    border-radius: 7px; padding: 5px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .doc-tab:hover { color: var(--fg); border-color: var(--prim); }
+  .doc-tab.active { background: var(--prim); color: #06131f; border-color: var(--prim); font-weight: 700; }
+  .doc-body {
+    flex: 1 1 auto; overflow-y: auto; padding: 22px 28px 28px; background: var(--bg); color: var(--fg);
+  }
+  .doc-article { max-width: 720px; margin: 0 auto; line-height: 1.75; }
+  .doc-h1 { font-size: 22px; font-weight: 800; line-height: 1.3; margin: 0 0 6px; color: var(--fg); }
+  .doc-h2 { font-size: 18px; font-weight: 800; margin: 26px 0 10px; padding-top: 10px; border-top: 1px solid var(--border-col); color: var(--fg); }
+  .doc-meta {
+    display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+    font-size: 12px; color: var(--fg-muted); margin-bottom: 18px; padding-bottom: 10px; border-bottom: 1px solid var(--border-col);
+  }
+  .doc-h3 { font-size: 15.5px; font-weight: 700; margin: 20px 0 8px; color: var(--col-gold); }
+  .doc-p { font-size: 14.5px; margin: 0 0 13px; color: var(--fg); }
+  .doc-list { margin: 8px 0 14px 20px; padding: 0; font-size: 14px; line-height: 1.68; color: var(--fg); }
+  .doc-list li { margin-bottom: 5px; }
+  .doc-quote {
+    margin: 14px 0; padding: 11px 16px; border-left: 3px solid var(--col-gold);
+    background: var(--surface-2); border-radius: 0 8px 8px 0; font-size: 14px; line-height: 1.72; color: var(--fg); font-style: italic;
+    white-space: pre-line;
+  }
+  .doc-figure {
+    margin: 14px 0 18px; padding: 10px; background: var(--surface); border: 1px solid var(--card-bdr);
+    border-radius: 10px; text-align: center;
+  }
+  .doc-img {
+    max-width: 100%; width: auto; max-height: 480px; border-radius: 7px; display: block; margin: 0 auto;
+    cursor: zoom-in; background: var(--surface-2);
+  }
+  .doc-figcaption { font-size: 12px; color: var(--fg-muted); margin-top: 8px; line-height: 1.45; }
+  .doc-gallery {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 14px 0 18px;
+  }
+  .doc-gallery .doc-figure { margin: 0; }
+  .doc-gallery .doc-img { max-height: 300px; }
+  .doc-inline-actions {
+    display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 8px;
+  }
+  .doc-link-card {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    margin: 10px 0 14px; padding: 9px 12px; border-radius: 9px;
+    background: var(--surface); border: 1px solid var(--card-bdr);
+  }
+  .doc-link-main { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--fg); min-width: 0; }
+  .img-lightbox {
+    position: fixed; inset: 0; background: rgba(0, 0, 0, 0.88); display: none; flex-direction: column;
+    align-items: center; justify-content: center; z-index: 90; padding: 24px; cursor: zoom-out;
+  }
+  .img-lightbox.open { display: flex; }
+  .img-lightbox img {
+    max-width: 94vw; max-height: 82vh; border-radius: 8px; box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+    border: 1px solid rgba(255,255,255,0.18); background: #111;
+  }
+  .img-lightbox-cap { color: #e2e8f0; font-size: 13px; margin-top: 12px; max-width: 760px; text-align: center; }
+  @media print {
+    html, body { height: auto !important; overflow: visible !important; background: #ffffff !important; color: #111827 !important; }
+    .app-shell, #json-modal, #img-lightbox { display: none !important; }
+    #doc-modal.open {
+      position: static !important; display: block !important; background: #ffffff !important; padding: 0 !important;
+    }
+    .doc-modal-box {
+      width: 100% !important; max-width: none !important; max-height: none !important;
+      border: none !important; box-shadow: none !important; background: #ffffff !important; color: #111827 !important; overflow: visible !important;
+    }
+    .modal-head, .doc-tabs, .doc-body .insp-card, .doc-inline-actions, .yt-wrap, .yt-poster { display: none !important; }
+    .doc-body { overflow: visible !important; background: #ffffff !important; color: #111827 !important; padding: 0 !important; }
+    .doc-article { max-width: none !important; }
+    .doc-h1, .doc-h2, .doc-p, .doc-list { color: #111827 !important; }
+    .doc-h2 { border-top-color: #cbd5e1 !important; }
+    .doc-meta, .doc-figcaption { color: #475569 !important; border-bottom-color: #cbd5e1 !important; }
+    .doc-h3 { color: #92400e !important; }
+    .doc-quote { background: #f8fafc !important; color: #1e293b !important; border-left-color: #b45309 !important; }
+    .doc-figure { background: #ffffff !important; border-color: #e2e8f0 !important; break-inside: avoid; page-break-inside: avoid; }
+    .doc-img { max-height: 15cm !important; }
+    .doc-link-card { background: #f8fafc !important; border-color: #cbd5e1 !important; color: #111827 !important; }
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <!-- Header -->
+  <header class="top-header">
+    <div class="brand-area">
+      <div class="brand-badge" id="btn-home-badge" title="Holistic Cosmos">BFEA</div>
+      <div style="min-width:0">
+        <div class="brand-title" id="ui-brand-title">VARIPON · BFEA Holistic Movement Atlas</div>
+        <div class="brand-sub" id="ui-brand-sub">Unified Mathematical Formula &amp; Voluntary Movement Node Explorer</div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <div class="seg-group" id="lang-switch">
+        <button class="seg-btn active" data-lang="en">EN</button>
+        <button class="seg-btn" data-lang="fr">FR</button>
+        <button class="seg-btn" data-lang="zh-Hant">繁體</button>
+      </div>
+      <button class="pill-btn" id="btn-toggle-sidebar">Sidebar</button>
+      <button class="pill-btn" id="btn-toggle-insp">Inspector</button>
+      <button class="pill-btn" id="btn-theme">Theme</button>
+    </div>
+  </header>
+
+  <!-- Context Sub-Toolbar -->
+  <div class="sub-toolbar">
+    <div class="toolbar-left" id="toolbar-left"></div>
+    <div class="layer-controls" id="toolbar-right"></div>
+  </div>
+
+  <!-- 3-Pane Workspace -->
+  <div class="main-body">
+    <!-- Left Sidebar -->
+    <aside class="left-sidebar" id="left-sidebar">
+      <div class="sb-folder open" id="folder-pinned">
+        <div class="sb-folder-head" id="head-pinned">
+          <span id="lbl-pinned-formulas">📌 Theorem &amp; Formulas</span>
+          <span class="caret">▾</span>
+        </div>
+        <div class="sb-folder-body" id="list-pinned"></div>
+      </div>
+
+      <div class="sb-folder open" id="folder-models">
+        <div class="sb-folder-head" id="head-models">
+          <span id="lbl-models-folder">🕒 Voluntary Movement Models</span>
+          <span class="caret">▾</span>
+        </div>
+        <div class="sb-folder-body">
+          <div class="sb-sort-row">
+            <div class="seg-group" id="sort-switch" style="width:100%;">
+              <button class="seg-btn active" data-sort="recent" style="flex:1" id="btn-sort-recent">Recent</button>
+              <button class="seg-btn" data-sort="wp" style="flex:1" id="btn-sort-wp">By WP</button>
+            </div>
+          </div>
+          <div id="list-models"></div>
+        </div>
+      </div>
+
+      <div class="sb-folder open" id="folder-webgl">
+        <div class="sb-folder-head" id="head-webgl">
+          <span id="lbl-webgl-folder">🧊 3D WebGL Lab (Three.js)</span>
+          <span class="caret">▾</span>
+        </div>
+        <div class="sb-folder-body" id="list-webgl"></div>
+      </div>
+    </aside>
+
+    <!-- Main Canvas -->
+    <div class="canvas-wrap">
+      <svg id="graph-svg" viewBox="-520 -420 1040 840" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <marker id="arrow-parent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--col-parent)"></path></marker>
+          <marker id="arrow-ik" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="var(--col-ik)"></path></marker>
+          <marker id="arrow-damped" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="var(--col-damped)"></path></marker>
+          <marker id="arrow-track" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="var(--col-track)"></path></marker>
+          <marker id="arrow-copyloc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="var(--col-copyloc)"></path></marker>
+          <marker id="arrow-ui" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="var(--col-ui)"></path></marker>
+          <marker id="arrow-lineage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--prim)"></path></marker>
+          <marker id="arrow-feedback" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 9 5 L 0 9 z" fill="var(--col-diff)"></path></marker>
+        </defs>
+        <g id="viewport-g">
+          <g id="layer-backdrop"></g>
+          <g id="layer-edges"></g>
+          <g id="layer-nodes"></g>
+        </g>
+      </svg>
+
+      <div class="canvas-hud"><div class="hud-card" id="layout-hint"></div></div>
+      <div class="canvas-zoom-box">
+        <button class="icon-btn" id="btn-zoom-in">＋</button>
+        <button class="icon-btn" id="btn-zoom-out">－</button>
+        <button class="icon-btn" id="btn-zoom-reset">Fit</button>
+      </div>
+    </div>
+
+    <!-- Right Inspector -->
+    <aside class="inspector" id="inspector-panel">
+      <div id="inspector-content"></div>
+    </aside>
+  </div>
+
+  <!-- Timeline & License Dock -->
+  <footer class="bottom-dock">
+    <div class="timeline-bar">
+      <button class="tl-play" id="btn-play">▶ Play</button>
+      <div class="seg-group" id="speed-switch">
+        <button class="seg-btn" data-speed="0.5">0.5x</button>
+        <button class="seg-btn active" data-speed="1">1x</button>
+        <button class="seg-btn" data-speed="2">2x</button>
+      </div>
+      <div class="tl-slider-wrap">
+        <input type="range" class="tl-slider" id="frame-slider" min="0" max="360" step="0.5" value="0" />
+        <span class="tl-readout" id="frame-readout">θ = 0.0°</span>
+      </div>
+      <div class="ui-live-pill" id="ui-live-pill">
+        <span style="color:var(--prim); font-weight:700;" id="ui-live-tag">Holistic Cosmos</span>
+        <span id="ui-slider-readout">41 Tasks · 10 WPs</span>
+      </div>
+    </div>
+    <div class="license-footer">
+      <span id="footer-license">Software: MIT License · Procedurally Generated Content: CC BY 3.0 · © 2026 Yutaka Sawai (Varipon)</span>
+      <span>
+        <a href="https://github.com/varipon" target="_blank" rel="noopener">github.com/varipon</a> ·
+        <a href="https://varipon.com/" target="_blank" rel="noopener">varipon.com</a>
+      </span>
+    </div>
+  </footer>
+</div>
+
+<!-- Built-in Document Reader Modal -->
+<div class="modal-backdrop" id="doc-modal">
+  <div class="doc-modal-box">
+    <div class="modal-head">
+      <span id="doc-modal-title">VARIPON Archive</span>
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <div class="seg-group" id="doc-lang-switch">
+          <button class="seg-btn active" data-lang="en">EN</button>
+          <button class="seg-btn" data-lang="fr">FR</button>
+          <button class="seg-btn" data-lang="zh-Hant">繁體中文</button>
+        </div>
+        <button class="pill-btn" id="btn-doc-print">🖨 Print / Save PDF</button>
+        <button class="pill-btn" id="btn-doc-close">Close</button>
+      </div>
+    </div>
+    <div class="doc-tabs" id="doc-tabs"></div>
+    <div class="doc-body" id="doc-body"></div>
+  </div>
+</div>
+
+<!-- JSON IR Modal -->
+<div class="modal-backdrop" id="json-modal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <span id="modal-title">bfea_graph_v1 — JSON IR</span>
+      <div style="display:flex; gap:6px;">
+        <button class="pill-btn" id="btn-copy-json">Copy</button>
+        <button class="pill-btn" id="btn-dl-json">Download</button>
+        <button class="pill-btn" id="btn-close-modal">Close</button>
+      </div>
+    </div>
+    <pre class="modal-pre" id="json-modal-pre"></pre>
+  </div>
+</div>
+
+<!-- Image Zoom Lightbox -->
+<div class="img-lightbox" id="img-lightbox">
+  <img id="img-lightbox-img" src="" alt="" />
+  <div class="img-lightbox-cap" id="img-lightbox-cap"></div>
+</div>
+
+<script id="bfea-bootstrap" type="application/json">__BFEA_BOOTSTRAP_PLACEHOLDER__</script>
+
+<script>
+(function() {
+  "use strict";
+
+  // ------------------------------------------------------------
+  // 1. Strict Trilingual I18N Dictionary (EN / FR / zh-Hant ONLY)
+  // ------------------------------------------------------------
+  const I18N = {
+    en: {
+      brandTitle: "VARIPON · BFEA Holistic Movement Atlas",
+      brandSub: "Mathematical Formula & Voluntary Movement Node Explorer",
+      sidebarBtn: "Sidebar",
+      inspectorBtn: "Inspector",
+      themeBtn: "Theme",
+      fitBtn: "Fit",
+      pinnedFolder: "Foundations & Formulas",
+      modelsFolder: "Voluntary Movement Models",
+      webglFolder: "3D WebGL Lab (Three.js)",
+      sortRecent: "Recent",
+      sortWP: "By WP",
+      liveBadge: "LIVE",
+      refBadge: "REF",
+      introBadge: "INTRO",
+      theoremBadge: "THEOREM",
+      essayBadge: "ESSAY",
+      archiveBadge: "ARCHIVE",
+      githubBadge: "GITHUB",
+      webglBadge: "WEBGL",
+      newBadge: "NEW",
+      backCosmos: "← Holistic Cosmos",
+      allWPs: "All WP1–10",
+      epochPre: "Pre-Formula (WP1–5)",
+      epochBreak: "WP6 Formula",
+      epochPost: "Post-Formula (WP7–10)",
+      epochPreLabel: "PRE",
+      epochBreakLabel: "WP6",
+      epochPostLabel: "POST",
+      lineageFlow: "Discovery Lineage",
+      crossLinks: "Cross-Plan Bridges",
+      svgExport: "Export SVG",
+      jsonIr: "JSON IR",
+      phaseDiff: "Phase Diff",
+      bundling: "Bundling",
+      togParent: "Parent",
+      togExt: "Constraints",
+      togUI: "UI Driver",
+      togFoldHands: "Fold Fingers (10→2)",
+      togLabels: "Labels",
+      layoutRadial: "① Compass Radial",
+      layoutCircular: "② Circular Bundling",
+      layoutPhase: "③ Phase Ring (θ)",
+      layoutTree: "④ Orthogonal Tree",
+      layoutInherit: "⑤ Formula Cladogram",
+      kinematicView: "Kinematic Mechanism",
+      boneGraphView: "Bone / IK Node Graph",
+      trails: "Motion Trails",
+      restTemplate: "Rest Template (50%)",
+      play: "▶ Play",
+      pause: "⏸ Pause",
+      copy: "Copy",
+      download: "Download",
+      close: "Close",
+      launchViewer: "▶ Launch Interactive Node Viewer",
+      launchFormula: "▶ Launch Kinematic Formula Viewer",
+      openGithub: "GitHub Repository",
+      openTurbulence: "Lo-Th / Turbulence",
+      readDocument: "📖 Open Built-in Reader & PDF",
+      printPdf: "🖨 Print / Save PDF",
+      docArchiveNote: "Built-in Trilingual Archive (Offline Ready)",
+      watchVideo: "Watch Motion Video",
+      yearLabel: "Year",
+      videoEmbedTitle: "Motion Video (YouTube)",
+      openYoutube: "Open on YouTube",
+      mathProofTitle: "Construction Formula & GeoGebra",
+      viewFormulaImg: "📐 View Formula",
+      openPdfProof: "📄 PDF",
+      openGeogebra: "🔷 GeoGebra Demo",
+      ytFileNote: "Local file:// preview — inline player activates automatically on HTTPS (GitHub Pages) or http://localhost.",
+      discoveryArcTitle: "Discovery Arc (WP1 → WP10)",
+      discoveryArcSummary: "WP1 (Theorem & Kármán vortex pursuit) → WP2–5 (Humans, Multi-Legs, Fishes, Birds) → Anamnesis → WP6 (Unified Formula) → WP7 (Serpents) → WP8 (Fish Fins) → WP9 (Divine Flight ↺ WP6.1a) → WP10 (Molecular Motors).",
+      roadmapTitle: "Three.js Revival Roadmap",
+      hintCosmos: "<strong>Holistic Cosmos (WP1–WP10):</strong> Center = Fundamental Theorem & Formula nucleus; inner ring = 10 Work Plans; outer orbits = 45 tasks. Directional arrows trace discovery from WP1–5 through Anamnesis (WP6) to WP7–10 &amp; WP9↺WP6.1a feedback.",
+      hintRadial: "<strong>Compass Radial:</strong> 12 o'clock = Spine & Head, Right = Grip & 10 Fingers, Left = Left Arm & Guide, Bottom = Pelvis, Legs & Feet. Solid = parent, dashed = IK/Track, red = UI Driver.",
+      hintCircular: "<strong>Circular + Edge Bundling:</strong> Anatomical sectors arranged around the circle; inner curves bundle closed-chain constraints across branches.",
+      hintPhase: "<strong>Phase Ring:</strong> Perimeter angle = crank rotation θ(f) mod 360°. Press Play to watch rotating cranks orbit while stationary nodes stay anchored.",
+      hintTree: "<strong>Orthogonal Tree (DAG):</strong> Four independent roots (PostureCenter, Sacrum, Foot L, Foot R) + UI expanded left-to-right.",
+      hintInherit: "<strong>Formula Cladogram:</strong> Center = Formula base class; Ring 1 = architectural families; Ring 2 = all 37 part classes.",
+      hintFormulaKin: "<strong>Analytical 4-Bar Kinematics:</strong> Driven by crank a1b1 (0°→360°). Octagonal Full (J=20) closes a full 360° twin-vortex star-octagon, overlaid onto the 50% initial rest template.",
+      hintFormulaGraph: "<strong>Internal Bone & IK Topology:</strong> Structural parent chain and internal closed-loop 2-bone IK targets inside Formula.",
+      summaryCosmos: "Holistic Overview",
+      summaryModel: "Model Summary",
+      summaryFormula: "Formula Constants",
+      legendNodes: "Formula Categories",
+      legendEdges: "Connection & Constraint Types",
+      catStandard: "Standard 4-Bar (StandardLinkage)",
+      catWing: "3-Axis Gimbal Wing (Scale 0.5)",
+      catLimb: "Gimbal Limb Control (non-a2a1)",
+      catGuide: "Guide Rig (build_links=False)",
+      catUI: "UI Control (UI.VoluntaryMovement)",
+      catMidKf: "Piecewise Mid-Keyframes",
+      edgeParent: "Bone Parent (setParent / ParentConnector)",
+      edgeIK: "External IK (Grip & Grounding)",
+      edgeDamped: "Damped Track (Wrist & Posture)",
+      edgeTrack: "Track To (Shoulder Guide)",
+      edgeUI: "UI Slider Driver (Dynamic Influence)",
+      nodesCount: "Nodes",
+      rootsCount: "Roots",
+      parentCount: "Parents",
+      extCount: "Constraints",
+      midCount: "Mid-KF",
+      diffCount: "Phase Diff",
+      crankFCurve: "Crank F-Curve (a1b1 Z-axis)",
+      pureLinear: "Pure linear phase (start → end)",
+      internalStruct: "Internal Linkage Structure",
+      connections: "Connections & Constraints",
+      edgeInspector: "Edge Inspector",
+      jumpSource: "Jump to Source",
+      jumpTarget: "Jump to Target",
+      usedByModels: "Models Using This Formula",
+      licenseFooter: "Software: MIT License · Procedurally Generated Content: CC BY 3.0 · © 2026 Yutaka Sawai (Varipon)"
+    },
+    fr: {
+      brandTitle: "VARIPON · Atlas holistique BFEA",
+      brandSub: "Formule mathématique et explorateur de mouvements volontaires",
+      sidebarBtn: "Menu",
+      inspectorBtn: "Inspecteur",
+      themeBtn: "Thème",
+      fitBtn: "Ajuster",
+      pinnedFolder: "Fondements & Formules",
+      modelsFolder: "Modèles de mouvement volontaire",
+      webglFolder: "Labo WebGL 3D (Three.js)",
+      sortRecent: "Récents",
+      sortWP: "Par Plan",
+      liveBadge: "ACTIF",
+      refBadge: "RÉF",
+      introBadge: "INTRO",
+      theoremBadge: "THÉORÈME",
+      essayBadge: "ESSAI",
+      archiveBadge: "ARCHIVE",
+      githubBadge: "GITHUB",
+      webglBadge: "WEBGL",
+      newBadge: "NOUVEAU",
+      backCosmos: "← Cosmos holistique",
+      allWPs: "Tous WP1–10",
+      epochPre: "Pré-Formule (WP1–5)",
+      epochBreak: "Formule WP6",
+      epochPost: "Post-Formule (WP7–10)",
+      epochPreLabel: "PRÉ",
+      epochBreakLabel: "WP6",
+      epochPostLabel: "POST",
+      lineageFlow: "Lignée évolutive",
+      crossLinks: "Liens inter-plans",
+      svgExport: "Exporter SVG",
+      jsonIr: "JSON IR",
+      phaseDiff: "Différence",
+      bundling: "Faisceaux",
+      togParent: "Parenté",
+      togExt: "Contraintes",
+      togUI: "Pilote UI",
+      togFoldHands: "Replier doigts (10→2)",
+      togLabels: "Étiquettes",
+      layoutRadial: "① Radial orienté",
+      layoutCircular: "② Regroupement circulaire",
+      layoutPhase: "③ Anneau de phase (θ)",
+      layoutTree: "④ Arbre orthogonal",
+      layoutInherit: "⑤ Cladogramme Formula",
+      kinematicView: "Mécanisme cinématique",
+      boneGraphView: "Graphe Os / IK",
+      trails: "Trajectoires",
+      restTemplate: "Gabarit initial (50%)",
+      play: "▶ Lecture",
+      pause: "⏸ Pause",
+      copy: "Copier",
+      download: "Télécharger",
+      close: "Fermer",
+      launchViewer: "▶ Ouvrir la vue nodale interactive",
+      launchFormula: "▶ Ouvrir le simulateur Formula",
+      openGithub: "Dépôt GitHub",
+      openTurbulence: "Lo-Th / Turbulence",
+      readDocument: "📖 Ouvrir le lecteur & PDF",
+      printPdf: "🖨 Imprimer / PDF",
+      docArchiveNote: "Archive trilingue intégrée (sans lien externe)",
+      watchVideo: "Voir la vidéo",
+      yearLabel: "Année",
+      videoEmbedTitle: "Vidéo de mouvement (YouTube)",
+      openYoutube: "Ouvrir sur YouTube",
+      mathProofTitle: "Procédé de construction & GeoGebra",
+      viewFormulaImg: "📐 Voir la formule",
+      openPdfProof: "📄 PDF",
+      openGeogebra: "🔷 Démo GeoGebra",
+      ytFileNote: "Aperçu local file:// — le lecteur intégré s'active automatiquement en HTTPS (GitHub Pages) ou http://localhost.",
+      discoveryArcTitle: "Arc de découverte (WP1 → WP10)",
+      discoveryArcSummary: "WP1 (Théorème & quête de Kármán) → WP2–5 (Humains, Multipèdes, Poissons, Oiseaux) → Anamnèse → WP6 (Formule unifiée) → WP7 (Serpents) → WP8 (Nageoires) → WP9 (Vol divin ↺ WP6.1a) → WP10 (Machines moléculaires).",
+      roadmapTitle: "Feuille de route Three.js",
+      hintCosmos: "<strong>Cosmos holistique (WP1–WP10) :</strong> Centre = Théorème fondamental &amp; Formule ; anneau interne = 10 Plans ; orbite externe = 45 tâches. Les flèches retracent l'évolution via l'Anamnèse (WP6) jusqu'au WP10.",
+      hintRadial: "<strong>Radial orienté :</strong> 12h = Colonne & Tête, Droite = Grip & 10 doigts, Gauche = Bras gauche & Guide, Bas = Bassin, Jambes & Pieds.",
+      hintCircular: "<strong>Circulaire + faisceaux :</strong> Secteurs anatomiques sur le cercle ; les courbes internes regroupent les contraintes en chaîne fermée.",
+      hintPhase: "<strong>Anneau de phase :</strong> Angle polaire = rotation de manivelle θ(f) mod 360°. Lancez la lecture pour voir orbiter les articulations actives.",
+      hintTree: "<strong>Arbre orthogonal (DAG) :</strong> Quatre racines indépendantes (PostureCenter, Sacrum, Foot L, Foot R) + UI déployées de gauche à droite.",
+      hintInherit: "<strong>Cladogramme Formula :</strong> Centre = classe de base Formula ; Anneau 1 = familles architecturales ; Anneau 2 = 37 classes.",
+      hintFormulaKin: "<strong>Cinématique analytique 4-barres :</strong> Entraînée par a1b1 (0°→360°). L'octogonale complète (J=20) forme un octogone fermé sur 360° en double tourbillon, superposé au gabarit initial à 50%.",
+      hintFormulaGraph: "<strong>Topologie interne Os & IK :</strong> Chaîne parentale et cibles IK internes à 2 os dans Formula.",
+      summaryCosmos: "Vue d'ensemble holistique",
+      summaryModel: "Résumé du modèle",
+      summaryFormula: "Constantes de Formula",
+      legendNodes: "Catégories Formula",
+      legendEdges: "Liaisons et contraintes",
+      catStandard: "4-barres standard (StandardLinkage)",
+      catWing: "Cardan 3 axes GimbalWing (Échelle 0.5)",
+      catLimb: "Contrôle GimbalLimb (sans a2a1)",
+      catGuide: "Armature guide (build_links=False)",
+      catUI: "Contrôle UI (UI.VoluntaryMovement)",
+      catMidKf: "Images-clés intermédiaires",
+      edgeParent: "Parenté d'os (setParent / ParentConnector)",
+      edgeIK: "IK externe (Prise & Appui au sol)",
+      edgeDamped: "Damped Track (Poignet & Posture)",
+      edgeTrack: "Track To (Guide d'épaule)",
+      edgeUI: "Pilote UI (Influence dynamique)",
+      nodesCount: "Nœuds",
+      rootsCount: "Racines",
+      parentCount: "Parents",
+      extCount: "Contraintes",
+      midCount: "Mi-clés",
+      diffCount: "Diff.",
+      crankFCurve: "Courbe F manivelle (a1b1 Z)",
+      pureLinear: "Phase linéaire pure (début → fin)",
+      internalStruct: "Structure interne de liaison",
+      connections: "Connexions et contraintes",
+      edgeInspector: "Inspecteur de lien",
+      jumpSource: "Aller à Source",
+      jumpTarget: "Aller à Cible",
+      usedByModels: "Modèles utilisant cette formule",
+      licenseFooter: "Logiciel : Licence MIT · Contenu généré : CC BY 3.0 · © 2026 Yutaka Sawai (Varipon)"
+    },
+    "zh-Hant": {
+      brandTitle: "VARIPON · BFEA 整體隨意運動圖譜",
+      brandSub: "統一數理公式與生物力學節點系統瀏覽器",
+      sidebarBtn: "側邊欄",
+      inspectorBtn: "詳細面板",
+      themeBtn: "明暗主題",
+      fitBtn: "全圖適配",
+      pinnedFolder: "核心文獻、定理與釘選公式",
+      modelsFolder: "隨意運動數理模型",
+      webglFolder: "3D WebGL 實驗室 (Three.js)",
+      sortRecent: "最新更新",
+      sortWP: "依工作計畫",
+      liveBadge: "可互動",
+      refBadge: "參考",
+      introBadge: "導論",
+      theoremBadge: "定理",
+      essayBadge: "隨筆",
+      archiveBadge: "典藏",
+      githubBadge: "GITHUB",
+      webglBadge: "WEBGL",
+      newBadge: "最新",
+      backCosmos: "← 返回整體宇宙視圖",
+      allWPs: "全部 WP1–10",
+      epochPre: "公式前發明期 (WP1–5)",
+      epochBreak: "WP6 統一公式",
+      epochPost: "公式後拓展期 (WP7–10)",
+      epochPreLabel: "前期",
+      epochBreakLabel: "突破",
+      epochPostLabel: "拓展",
+      lineageFlow: "演化脈絡流",
+      crossLinks: "跨計畫關聯",
+      svgExport: "匯出 SVG",
+      jsonIr: "JSON IR",
+      phaseDiff: "相位差異",
+      bundling: "束線強度",
+      togParent: "親子連結",
+      togExt: "外部約束",
+      togUI: "UI 驅動",
+      togFoldHands: "摺疊十指 (10→2)",
+      togLabels: "顯示標籤",
+      layoutRadial: "① 方位放射狀",
+      layoutCircular: "② 圓周階層束線",
+      layoutPhase: "③ 相位圓環 (θ)",
+      layoutTree: "④ 標準階層樹",
+      layoutInherit: "⑤ 公式繼承譜系樹",
+      kinematicView: "連桿運動學機構",
+      boneGraphView: "骨架／IK 節點圖",
+      trails: "運動軌跡",
+      restTemplate: "初始八角模板 (50%)",
+      play: "▶ 播放",
+      pause: "⏸ 暫停",
+      copy: "複製",
+      download: "下載",
+      close: "關閉",
+      launchViewer: "▶ 開啟互動節點瀏覽器",
+      launchFormula: "▶ 開啟數理公式運動學模擬",
+      openGithub: "GitHub 倉庫",
+      openTurbulence: "Lo-Th / Turbulence",
+      readDocument: "📖 開啟內建閱讀器／PDF",
+      printPdf: "🖨 列印／儲存 PDF",
+      docArchiveNote: "本機典藏三語全文（零外部依賴）",
+      watchVideo: "觀看模擬影片",
+      yearLabel: "年份",
+      videoEmbedTitle: "運動模擬影片 (YouTube)",
+      openYoutube: "於 YouTube 開啟",
+      mathProofTitle: "數理作圖公式與 GeoGebra 示範",
+      viewFormulaImg: "📐 檢視作圖公式",
+      openPdfProof: "📄 PDF",
+      openGeogebra: "🔷 GeoGebra 互動示範",
+      ytFileNote: "本機 file:// 預覽模式 — 於 HTTPS（GitHub Pages）或 http://localhost 開啟時將自動啟用內嵌播放。",
+      discoveryArcTitle: "研究發現脈絡 (WP1 → WP10)",
+      discoveryArcSummary: "WP1（基本定理與卡門渦街試錯）→ WP2–5（人、多足、魚、鳥）→ 想起（Anamnesis）→ WP6（統一公式）→ WP7（蛇行）→ WP8（魚鰭波）→ WP9（神聖飛翔 ↺ 回饋 6.1a）→ WP10（分子機器 ATP 合成酶／肌球蛋白）。",
+      roadmapTitle: "Three.js 重啟路線圖",
+      hintCosmos: "<strong>整體宇宙視圖 (WP1–WP10)：</strong>中心為隨意運動基本定理與 Formula 核心，內環為十大工作計畫，外環匯聚 45 項運動模型，箭頭標示自 WP1–5 經 Anamnesis（WP6）推展至 WP7–10 及 WP9↺WP6.1a 回饋之演化脈絡。",
+      hintRadial: "<strong>方位放射狀：</strong>十二點鐘方向為脊椎與頭部、右側為雙手握桿與十指、左側為左臂與導引、下方為骨盆與下肢。實線為親子連結，虛線為外部約束。",
+      hintCircular: "<strong>圓周階層束線：</strong>依解剖區域環狀排列，內部束線曲線清楚呈現跨支鏈之閉運動鏈約束迴路。",
+      hintPhase: "<strong>相位圓環：</strong>圓周角度對應各部位曲柄瞬時轉角 θ(f) mod 360°。按下播放可見旋轉關節沿圓周公轉，靜止部位保持錨定。",
+      hintTree: "<strong>標準階層樹 (DAG)：</strong>由四組獨立根節點（PostureCenter、Sacrum、左足、右足）與 UI 由左向右展開階層。",
+      hintInherit: "<strong>公式繼承譜系樹：</strong>中心為基底類別 Formula，第一環為數理架構分類，第二環為全部 37 個部位類別。",
+      hintFormulaKin: "<strong>平面四連桿解析運動學：</strong>由曲柄 a1b1 等速驅動（0°→360°）。八角完全版（J=20）閉合呈現完整 360° 卡門雙渦星形八角機構，並於底層疊印 50% 靜止初始模板供對照。",
+      hintFormulaGraph: "<strong>公式內部骨架與 IK 拓撲：</strong>呈現 Formula 內建之骨骼父子序列與二節閉環逆向運動學約束。",
+      summaryCosmos: "整體系統總覽",
+      summaryModel: "模型摘要",
+      summaryFormula: "公式幾何常數",
+      legendNodes: "公式架構分類",
+      legendEdges: "連結與約束類型",
+      catStandard: "標準四連桿 (StandardLinkage)",
+      catWing: "三軸萬向翼 (GimbalWing · 0.5)",
+      catLimb: "萬向四肢控制 (GimbalLimb · 無a2a1)",
+      catGuide: "導引專用骨架 (build_links=False)",
+      catUI: "UI 控制骨架 (UI.VoluntaryMovement)",
+      catMidKf: "具分段中割關鍵影格",
+      edgeParent: "骨骼親子連結 (setParent / ParentConnector)",
+      edgeIK: "外部 IK 約束 (雙手握桿與地面支撐)",
+      edgeDamped: "Damped Track (腕部朝向與軀幹姿態)",
+      edgeTrack: "Track To (雙肩導引追蹤)",
+      edgeUI: "UI 滑桿驅動 (動態影響權重)",
+      nodesCount: "節點數",
+      rootsCount: "獨立根",
+      parentCount: "親子線",
+      extCount: "外部約束",
+      midCount: "中割點",
+      diffCount: "差異數",
+      crankFCurve: "曲柄旋轉曲線 (a1b1 Z軸)",
+      pureLinear: "純粹線性相位 (起點 → 終點)",
+      internalStruct: "內部連桿結構",
+      connections: "連接關係與外部約束",
+      edgeInspector: "連線詳細檢視",
+      jumpSource: "跳至起點節點",
+      jumpTarget: "跳至目標節點",
+      usedByModels: "採用此公式之模型",
+      licenseFooter: "軟體授權：MIT License · 程式生成內容：CC BY 3.0 · © 2026 Yutaka Sawai (Varipon)"
+    }
+  };
+
+  function tr(key) {
+    return (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || key;
+  }
+  function locText(obj) {
+    if (!obj) return "";
+    if (typeof obj === "string") return obj;
+    return obj[state.lang] || obj.en || "";
+  }
+
+  // ------------------------------------------------------------
+  // 2. Bootstrap & Data Hydration
+  // ------------------------------------------------------------
+  function hydrateCompactDriverShot(c) {
+    const phases = {
+      downswing: { key: "downswing", label: "Downswing", model_id: "2.10.1.3.1", frame_start: 0, frame_end: 491, nodes: [], edges: [] },
+      backswing: { key: "backswing", label: "Backswing", model_id: "2.10.1.3.2", frame_start: 0, frame_end: 521, nodes: [], edges: [] }
+    };
+    const rootIds = ["swing.foot-left.left", "swing.foot-right.left", "swing.posture-center.left", "swing.sacrum.left"];
+    for (const row of c.nodes) {
+      if (row[2] === "ui_control") {
+        const [id, var_name, node_kind, class_name, formula_category, sliders, dsFc, bsFc] = row;
+        const bones = c.bone_sets.b17;
+        for (const [pk, fc] of [["downswing", dsFc], ["backswing", bsFc]]) {
+          phases[pk].nodes.push({
+            id, var_name, node_kind, builder_group: "ui_control", anatomical_group: "ui_control",
+            class_name, base_class: "UIControl", formula_category, is_guide: false, build_links: false, joint_link_scale_factor: 1.0,
+            move: "ui", part: "voluntary-movement", helicity: "none",
+            params: { A: 1.0, P: 0.0, P_over_A: 0.0, start_deg: 0, end_deg: 0, delta_deg: 0, frame_start: 0, frame_end: phases[pk].frame_end, mid_keyframes: [], sliders, fcurves: fc },
+            internal: { bone_count: bones.length, bones, has_crank_a1b1: false, internal_ik_count: 0, internal_iks: [] }
+          });
+        }
+      } else {
+        const [id, var_name, builder_group, anatomical_group, class_name, base_class, formula_category, is_g, b_links, j_fac, move, part, helicity, A, P, dsP, bsP, bKey, iks] = row;
+        const bones = c.bone_sets[bKey] || [];
+        const pOverA = Math.abs(A) > 1e-12 ? Math.round((P / A) * 1e6) / 1e6 : 0;
+        for (const [pk, pSpec] of [["downswing", dsP], ["backswing", bsP]]) {
+          const [sd, ed, mks] = pSpec;
+          phases[pk].nodes.push({
+            id, var_name, node_kind: "movement_rig", builder_group, anatomical_group, class_name, base_class, formula_category,
+            is_guide: !!is_g, build_links: !!b_links, joint_link_scale_factor: j_fac, move, part, helicity,
+            params: {
+              A, P, P_over_A: pOverA, start_deg: sd, end_deg: ed, delta_deg: Math.round((ed - sd) * 1e4) / 1e4,
+              frame_start: 0, frame_end: phases[pk].frame_end,
+              mid_keyframes: mks.map(m => ({ frame: m[0], angle_deg: m[1] }))
+            },
+            internal: { bone_count: bones.length, bones, has_crank_a1b1: bones.includes("a1b1"), internal_ik_count: iks.length, internal_iks: iks }
+          });
+        }
+      }
+    }
+    for (const er of c.edges) {
+      if (er[0] === "p") {
+        const [, id, source, target, source_bone, local_offset, local_rot_deg] = er;
+        const eObj = { id, edge_kind: "parent_bone", type: "PARENT_BONE", name: `parent:${source_bone}`, source, target, source_bone, target_bone: "origin", local_offset, local_rot_deg };
+        phases.downswing.edges.push(eObj); phases.backswing.edges.push({ ...eObj });
+      } else if (er[0] === "e") {
+        const [, id, type, name, source, target, source_bone, target_bone, influence, pole_target, pole_subtarget, pole_angle_deg] = er;
+        const eObj = { id, edge_kind: "external_constraint", type, name, source, target, source_bone, target_bone, influence };
+        if (pole_target) { eObj.pole_target = pole_target; eObj.pole_subtarget = pole_subtarget; eObj.pole_angle_deg = pole_angle_deg; }
+        phases.downswing.edges.push(eObj); phases.backswing.edges.push({ ...eObj });
+      } else {
+        const [, id, source, target, source_bone, target_bone, target_constraint, expression, track_length, dsKfs, bsKfs] = er;
+        for (const [pk, kfs] of [["downswing", dsKfs], ["backswing", bsKfs]]) {
+          phases[pk].edges.push({ id, edge_kind: "ui_driver", type: "UI_DRIVER", name: `UI Slider -> ${target_constraint}`, source, target, source_bone, target_bone, target_constraint, property: "influence", expression, track_length, keyframes: kfs });
+        }
+      }
+    }
+    for (const pk of ["downswing", "backswing"]) {
+      const ph = phases[pk];
+      ph.counts = {
+        total_nodes: ph.nodes.length,
+        movement_rigs: ph.nodes.filter(n => n.node_kind === "movement_rig").length,
+        ui_controls: ph.nodes.filter(n => n.node_kind === "ui_control").length,
+        movement_roots: rootIds.length,
+        root_ids: rootIds,
+        parent_bone_edges: ph.edges.filter(e => e.edge_kind === "parent_bone").length,
+        external_constraint_edges: ph.edges.filter(e => e.edge_kind === "external_constraint").length,
+        ui_driver_edges: ph.edges.filter(e => e.edge_kind === "ui_driver").length,
+        mid_keyframe_rigs: ph.nodes.filter(n => n.params.mid_keyframes.length > 0).length,
+        guide_rigs: ph.nodes.filter(n => n.is_guide).length
+      };
+    }
+    const dsMap = new Map(phases.downswing.nodes.map(n => [n.id, n]));
+    const bsMap = new Map(phases.backswing.nodes.map(n => [n.id, n]));
+    const diffNodes = {}, changedIds = [];
+    for (const [nid, dn] of dsMap.entries()) {
+      const bn = bsMap.get(nid);
+      if (dn.node_kind === "ui_control") {
+        const animDiff = JSON.stringify(dn.params.fcurves) !== JSON.stringify(bn.params.fcurves);
+        diffNodes[nid] = { changed: animDiff, summary_tags: animDiff ? ["ui-animated"] : [] };
+        if (animDiff) changedIds.push(nid);
+      } else {
+        const dp = dn.params, bp = bn.params;
+        const dStart = dp.start_deg - bp.start_deg, dEnd = dp.end_deg - bp.end_deg, dSpan = dp.delta_deg - bp.delta_deg;
+        const midDiff = JSON.stringify(dp.mid_keyframes) !== JSON.stringify(bp.mid_keyframes);
+        const changed = Math.abs(dStart) > 1e-4 || Math.abs(dEnd) > 1e-4 || Math.abs(dSpan) > 1e-4 || midDiff;
+        const tags = [];
+        if (midDiff) tags.push("mid-keyframe");
+        if (Math.abs(dStart) > 1e-4) tags.push("start-shift");
+        if (Math.abs(dSpan) > 1e-4) tags.push("span-change");
+        diffNodes[nid] = { changed, has_mid_keyframes_diff: midDiff, summary_tags: tags };
+        if (changed) changedIds.push(nid);
+      }
+    }
+    return {
+      schema: "bfea_graph_v1",
+      project: "VARIPON / BFEA Voluntary Movement Models",
+      model_family: "2.10.1.3 Integrated - Swinging : Driver shot",
+      default_phase: "downswing",
+      phase_order: ["downswing", "backswing"],
+      phases,
+      phase_diff: { changed_node_count: changedIds.length, changed_node_ids: changedIds, nodes: diffNodes }
+    };
+  }
+
+  function hydrateCompactModel(c) {
+    const phases = {};
+    const phaseOrder = c.phase_order || Object.keys(c.phases);
+    for (const pk of phaseOrder) {
+      const cp = c.phases[pk];
+      const rootIds = cp.root_ids || [];
+      const nodes = cp.nodes.map(row => {
+        const [id, var_name, builder_group, anatomical_group, class_name, base_class, formula_category, is_g, b_links, j_fac, move, part, helicity, A, P, sd, ed, mks, obj_loc, obj_rot_deg, bKey, iks] = row;
+        const bones = (c.bone_sets && c.bone_sets[bKey]) || [];
+        const pOverA = Math.abs(A) > 1e-12 ? Math.round((P / A) * 1e6) / 1e6 : 0;
+        return {
+          id, var_name, node_kind: "movement_rig", builder_group, anatomical_group, class_name, base_class, formula_category,
+          is_guide: !!is_g, build_links: !!b_links, joint_link_scale_factor: j_fac, move, part, helicity,
+          params: {
+            A, P, P_over_A: pOverA, start_deg: sd, end_deg: ed, delta_deg: Math.round((ed - sd) * 1e4) / 1e4,
+            frame_start: cp.frame_start, frame_end: cp.frame_end,
+            mid_keyframes: (mks || []).map(m => ({ frame: m[0], angle_deg: m[1] })),
+            obj_loc: obj_loc || [0, 0, 0],
+            obj_rot_deg: obj_rot_deg || [0, 0, 0]
+          },
+          internal: { bone_count: bones.length, bones, has_crank_a1b1: bones.includes("a1b1"), internal_ik_count: iks.length, internal_iks: iks }
+        };
+      });
+      const edges = cp.edges.map(er => {
+        if (er[0] === "p") {
+          const [, id, source, target, source_bone, local_offset, local_rot_deg] = er;
+          return { id, edge_kind: "parent_bone", type: "PARENT_BONE", name: `parent:${source_bone}`, source, target, source_bone, target_bone: "origin", local_offset, local_rot_deg };
+        }
+        const [, id, type, name, source, target, source_bone, target_bone, influence, pole_target, pole_subtarget, pole_angle_deg] = er;
+        const eObj = { id, edge_kind: "external_constraint", type, name, source, target, source_bone, target_bone, influence };
+        if (pole_target) { eObj.pole_target = pole_target; eObj.pole_subtarget = pole_subtarget; eObj.pole_angle_deg = pole_angle_deg; }
+        return eObj;
+      });
+      phases[pk] = {
+        key: cp.key, label: cp.label, model_id: cp.model_id,
+        frame_start: cp.frame_start, frame_end: cp.frame_end,
+        nodes, edges,
+        counts: {
+          total_nodes: nodes.length,
+          movement_rigs: nodes.length,
+          ui_controls: 0,
+          movement_roots: rootIds.length,
+          root_ids: rootIds,
+          parent_bone_edges: edges.filter(e => e.edge_kind === "parent_bone").length,
+          external_constraint_edges: edges.filter(e => e.edge_kind === "external_constraint").length,
+          ui_driver_edges: 0,
+          mid_keyframe_rigs: nodes.filter(n => n.params.mid_keyframes.length > 0).length,
+          guide_rigs: nodes.filter(n => n.is_guide).length
+        }
+      };
+    }
+    return {
+      schema: "bfea_graph_v1",
+      project: "VARIPON / BFEA Voluntary Movement Models",
+      id: c.id,
+      model_family: c.model_family,
+      default_phase: c.default_phase || phaseOrder[0],
+      phase_order: phaseOrder,
+      phases,
+      phase_diff: c.phase_diff || { changed_node_count: 0, changed_node_ids: [], nodes: {} },
+      phase_diffs: c.phase_diffs || {}
+    };
+  }
+
+  const BOOTSTRAP = JSON.parse(document.getElementById("bfea-bootstrap").textContent.trim());
+  const CATALOG = BOOTSTRAP.catalog;
+  const FORMULAS = BOOTSTRAP.formulas;
+  const DOCUMENTS = BOOTSTRAP.documents || {};
+  const MODELS = {};
+  for (const [mid, comp] of Object.entries(BOOTSTRAP.compact_models || {})) {
+    MODELS[mid] = (comp && comp.format === "generic_v1")
+      ? hydrateCompactModel(comp)
+      : hydrateCompactDriverShot(comp);
+  }
+
+  // State
+  const state = {
+    lang: "en",
+    mode: "cosmos",            // 'cosmos' | 'model' | 'formula'
+    activeModelId: null,       // '2.10.1.3'
+    activeFormulaId: null,     // 'formula-canonical' | 'formula-octagonal'
+    activeDocId: null,
+    activeDocChapterId: null,
+    selectedCosmosId: null,    // model id or formula id or wp id in cosmos mode
+    hoverFormulaId: null,
+    hoverCosmosId: null,
+    wpFilter: "ALL",
+    showLineage: true,
+    showCrossLinks: true,
+    sortMode: "recent",        // 'recent' | 'wp'
+    wpSubOpen: Object.fromEntries(CATALOG.work_plans.map(w => [w.id, true])),
+
+    // Model mode state
+    phaseKey: "downswing",
+    layout: "radial",
+    frame: 0,
+    bundleStrength: 0.72,
+    showParent: true,
+    showExt: true,
+    showUI: true,
+    foldHands: false,
+    showLabels: true,
+    diffHighlight: false,
+    selectedNodeId: null,
+    selectedEdgeId: null,
+    hoverNodeId: null,
+
+    // Formula mode state
+    formulaView: "kinematic",  // 'kinematic' | 'graph'
+    formulaDeg: 0,
+    showTrails: true,
+    showRestTemplate: true,
+
+    // Shared canvas & playback
+    playing: false,
+    speed: 1,
+    zoom: 1,
+    panX: 0,
+    panY: 0,
+    animPos: {},
+    animTimer: null,
+    playLastTs: null
+  };
+
+  const CATEGORY_COLORS = {
+    StandardLinkage: "var(--col-standard)",
+    GimbalWing: "var(--col-wing)",
+    GimbalLimb: "var(--col-limb)",
+    Guide: "var(--col-guide)",
+    UIControl: "var(--col-ui)"
+  };
+
+  const FORMULA_LINK_COLORS = {
+    gold: "var(--col-gold)",
+    blue: "var(--col-blue)",
+    green: "var(--col-green)",
+    silver: "var(--col-silver)",
+    copper: "var(--col-copper)"
+  };
+
+  const SECTOR_DEFS = [
+    { key: "trunk", label: "Trunk & Spine", color: "#38bdf8" },
+    { key: "head_neck", label: "Head & Neck", color: "#60a5fa" },
+    { key: "right_arm_grip", label: "Right Arm & Grip", color: "#a855f7" },
+    { key: "hand_right", label: "Right Hand (5)", color: "#818cf8" },
+    { key: "hand_left", label: "Left Hand (5)", color: "#34d399" },
+    { key: "left_arm", label: "Left Arm & Guide", color: "#10b981" },
+    { key: "pelvis_legs_left", label: "Pelvis & Leg L", color: "#f59e0b" },
+    { key: "foot_left", label: "Foot L (Ground)", color: "#f97316" },
+    { key: "foot_right", label: "Foot R (Ground)", color: "#fb923c" },
+    { key: "pelvis_legs_right", label: "Pelvis & Leg R", color: "#fbbf24" },
+    { key: "ui_control", label: "UI Control", color: "#f43f5e" }
+  ];
+
+  const FOLDED_HAND_LEFT = new Set(["swing.index-left.left", "swing.little-left.left", "swing.ring-left.left", "swing.thumb-left.left"]);
+  const FOLDED_HAND_RIGHT = new Set(["swing.index-right.right", "swing.little-right.right", "swing.ring-right.right", "swing.thumb-right.right"]);
+
+  // ------------------------------------------------------------
+  // 3. Analytical 2D Formula Kinematic Solver
+  // ------------------------------------------------------------
+  function dist2D(p1, p2) { return Math.hypot(p2[0] - p1[0], p2[1] - p1[1]); }
+  function rotVec(v, rad) {
+    const c = Math.cos(rad), s = Math.sin(rad);
+    return [v[0] * c - v[1] * s, v[0] * s + v[1] * c];
+  }
+  function cross2D(ax, ay, bx, by) { return ax * by - ay * bx; }
+
+  function solveCircleIntersection(c1, r1, c2, r2, refCenter1, refTarget, refCenter2) {
+    const dx = c2[0] - c1[0], dy = c2[1] - c1[1];
+    let d = Math.hypot(dx, dy);
+    const minD = Math.abs(r1 - r2) + 1e-6;
+    const maxD = (r1 + r2) - 1e-6;
+    if (d < 1e-9) { d = 1e-6; }
+    const dClamped = Math.max(minD, Math.min(maxD, d));
+    const ux = dx / d, uy = dy / d;
+    const a = (r1 * r1 - r2 * r2 + dClamped * dClamped) / (2 * dClamped);
+    const hSq = Math.max(0, r1 * r1 - a * a);
+    const h = Math.sqrt(hSq);
+    const px = c1[0] + a * ux, py = c1[1] + a * uy;
+    const candA = [px + h * (-uy), py + h * ux];
+    const candB = [px - h * (-uy), py - h * ux];
+
+    const refSign = cross2D(
+      refTarget[0] - refCenter1[0], refTarget[1] - refCenter1[1],
+      refCenter2[0] - refTarget[0], refCenter2[1] - refTarget[1]
+    );
+    const signA = cross2D(candA[0] - c1[0], candA[1] - c1[1], c2[0] - candA[0], c2[1] - candA[1]);
+    return (signA * refSign >= 0) ? candA : candB;
+  }
+
+  function solveFormulaPose(formula, crankDeg) {
+    const jRest = formula.joints;
+    const a1 = jRest.a1.slice();
+    const a2 = jRest.a2.slice();
+    const bRest = jRest.b, yRest = jRest.y, oRest = jRest.o;
+
+    const rad = (crankDeg * Math.PI) / 180;
+    const b = {}, y = {}, o = {};
+
+    // Crank a1b1 rotates around a1
+    const v_a1b1 = [bRest["1"][0] - a1[0], bRest["1"][1] - a1[1]];
+    const v_a1b1_rot = rotVec(v_a1b1, rad);
+    b["1"] = [a1[0] + v_a1b1_rot[0], a1[1] + v_a1b1_rot[1]];
+
+    // Stage 1 IK: y[1] from b[1] and a[2]
+    const L_b1y1 = dist2D(bRest["1"], yRest["1"]);
+    const L_y1a2 = dist2D(yRest["1"], a2);
+    y["1"] = solveCircleIntersection(b["1"], L_b1y1, a2, L_y1a2, bRest["1"], yRest["1"], a2);
+
+    // Rigid extension on y1a2 -> a2o1 -> o1b2 around a2
+    const ang_y1a2_rest = Math.atan2(a2[1] - yRest["1"][1], a2[0] - yRest["1"][0]);
+    const ang_y1a2_cur = Math.atan2(a2[1] - y["1"][1], a2[0] - y["1"][0]);
+    const dAng_y1a2 = ang_y1a2_cur - ang_y1a2_rest;
+
+    const r_a2o1 = rotVec([oRest["1"][0] - a2[0], oRest["1"][1] - a2[1]], dAng_y1a2);
+    o["1"] = [a2[0] + r_a2o1[0], a2[1] + r_a2o1[1]];
+
+    // Rigid extension on b1y1 -> y1y2 around y1
+    const ang_b1y1_rest = Math.atan2(yRest["1"][1] - bRest["1"][1], yRest["1"][0] - bRest["1"][0]);
+    const ang_b1y1_cur = Math.atan2(y["1"][1] - b["1"][1], y["1"][0] - b["1"][0]);
+    const dAng_b1y1 = ang_b1y1_cur - ang_b1y1_rest;
+
+    const r_y1y2 = rotVec([yRest["2"][0] - yRest["1"][0], yRest["2"][1] - yRest["1"][1]], dAng_b1y1);
+    y["2"] = [y["1"][0] + r_y1y2[0], y["1"][1] + r_y1y2[1]];
+
+    // Recursive stages j = 2 .. J - 2 (each has 2-bone IK on o[j-1]b[j] -> b[j]y[j] targeting y[j])
+    for (let j = 2; j <= formula.J - 2; j++) {
+      const js = String(j), jPrev = String(j - 1), jNext = String(j + 1);
+      const L_ob = dist2D(oRest[jPrev], bRest[js]);
+      const L_by = dist2D(bRest[js], yRest[js]);
+      b[js] = solveCircleIntersection(o[jPrev], L_ob, y[js], L_by, oRest[jPrev], bRest[js], yRest[js]);
+
+      // y[j]o[j] follows parent y[j-1]y[j]
+      const ang_yy_rest = Math.atan2(yRest[js][1] - yRest[jPrev][1], yRest[js][0] - yRest[jPrev][0]);
+      const ang_yy_cur = Math.atan2(y[js][1] - y[jPrev][1], y[js][0] - y[jPrev][0]);
+      const r_yo = rotVec([oRest[js][0] - yRest[js][0], oRest[js][1] - yRest[js][1]], ang_yy_cur - ang_yy_rest);
+      o[js] = [y[js][0] + r_yo[0], y[js][1] + r_yo[1]];
+
+      // y[j]y[j+1] follows parent b[j]y[j]
+      const ang_by_rest = Math.atan2(yRest[js][1] - bRest[js][1], yRest[js][0] - bRest[js][0]);
+      const ang_by_cur = Math.atan2(y[js][1] - b[js][1], y[js][0] - b[js][0]);
+      const r_yyNext = rotVec([yRest[jNext][0] - yRest[js][0], yRest[jNext][1] - yRest[js][1]], ang_by_cur - ang_by_rest);
+      y[jNext] = [y[js][0] + r_yyNext[0], y[js][1] + r_yyNext[1]];
+    }
+
+    return { a1, a2, e1: jRest.e1, b, y, o };
+  }
+
+  function getJointCoord(pose, key) {
+    if (key === "a1") return pose.a1;
+    if (key === "a2") return pose.a2;
+    if (key === "e1") return pose.e1;
+    const prefix = key[0], idx = key.slice(1);
+    return pose[prefix] && pose[prefix][idx];
+  }
+
+  // ------------------------------------------------------------
+  // 4. Model Graph Helpers & 5 Layouts
+  // ------------------------------------------------------------
+  function getActiveModel() { return MODELS[state.activeModelId]; }
+  function getPhase() { return getActiveModel().phases[state.phaseKey]; }
+
+  function evalCrankAngle(node, frame) {
+    if (!node || node.node_kind === "ui_control") return 0;
+    const p = node.params;
+    const pts = [{ frame: p.frame_start, angle_deg: p.start_deg }, ...(p.mid_keyframes || []), { frame: p.frame_end, angle_deg: p.end_deg }].sort((a, b) => a.frame - b.frame);
+    if (frame <= pts[0].frame) return pts[0].angle_deg;
+    if (frame >= pts[pts.length - 1].frame) return pts[pts.length - 1].angle_deg;
+    for (let i = 0; i < pts.length - 1; i++) {
+      const a = pts[i], b = pts[i + 1];
+      if (frame >= a.frame && frame <= b.frame) {
+        const span = b.frame - a.frame;
+        return Math.abs(span) < 1e-9 ? b.angle_deg : a.angle_deg + ((frame - a.frame) / span) * (b.angle_deg - a.angle_deg);
+      }
+    }
+    return p.end_deg;
+  }
+
+  function evalUIInfluence(phase, frame) {
+    const uiEdge = phase.edges.find(e => e.edge_kind === "ui_driver");
+    if (!uiEdge) return { x: 0, influence: 1 };
+    const kfs = (uiEdge.keyframes || []).slice().sort((a, b) => a.frame - b.frame);
+    if (!kfs.length) return { x: 0, influence: 1 };
+    let x = kfs[0].value;
+    if (frame >= kfs[kfs.length - 1].frame) x = kfs[kfs.length - 1].value;
+    else {
+      for (let i = 0; i < kfs.length - 1; i++) {
+        const a = kfs[i], b = kfs[i + 1];
+        if (frame >= a.frame && frame <= b.frame) {
+          const span = b.frame - a.frame;
+          x = a.value + (span > 1e-9 ? (frame - a.frame) / span : 0) * (b.value - a.value);
+          break;
+        }
+      }
+    }
+    return { x, influence: Math.max(0, Math.min(1, 1 - x / (uiEdge.track_length || 10))) };
+  }
+
+  function isFoldableFinger(node) {
+    if (!node || node.node_kind !== "movement_rig") return false;
+    const p = `${node.part || ""} ${node.id || ""}`.toLowerCase();
+    return /\b(index|ring|little|thumb)\b/.test(p) || /(?:^|[.-])(index|ring|little|thumb)(?:[-.]|$)/.test(p);
+  }
+
+  function isMiddleFinger(node) {
+    if (!node || node.node_kind !== "movement_rig") return false;
+    const p = `${node.part || ""} ${node.id || ""}`.toLowerCase();
+    return /\bmiddle\b/.test(p) || /(?:^|[.-])middle(?:[-.]|$)/.test(p);
+  }
+
+  function getVisibleModelGraph() {
+    const phase = getPhase();
+    const hidden = new Set();
+    if (state.foldHands) {
+      if (state.activeModelId === "2.10.1.3") {
+        FOLDED_HAND_LEFT.forEach(id => hidden.add(id));
+        FOLDED_HAND_RIGHT.forEach(id => hidden.add(id));
+      } else {
+        phase.nodes.forEach(n => { if (isFoldableFinger(n)) hidden.add(n.id); });
+      }
+    }
+    const nodes = phase.nodes.filter(n => !hidden.has(n.id) && (state.showUI || n.node_kind !== "ui_control"));
+    const nodeSet = new Set(nodes.map(n => n.id));
+    const edges = phase.edges.filter(e => {
+      if (!nodeSet.has(e.source) || !nodeSet.has(e.target)) return false;
+      if (e.edge_kind === "parent_bone") return state.showParent;
+      if (e.edge_kind === "external_constraint") return state.showExt;
+      if (e.edge_kind === "ui_driver") return state.showUI;
+      return true;
+    });
+    return { phase, nodes, edges };
+  }
+
+  function deg2rad(d) { return (d * Math.PI) / 180; }
+  function polar(deg, r) { const rad = deg2rad(deg); return { x: Math.cos(rad) * r, y: Math.sin(rad) * r }; }
+  function shortLabel(node) {
+    if (node.node_kind === "ui_control") return "UI.VoluntaryMovement";
+    let base = node.part;
+    const segM = node.id && node.id.match(/\.(\d+)\./);
+    if (segM) base = `S${segM[1]} ${base}`;
+    if (node.helicity === "left" && !base.endsWith("-left")) base += " (L)";
+    else if (node.helicity === "right" && !base.endsWith("-right")) base += " (R)";
+    if (state.foldHands && isMiddleFinger(node)) base += " [+4]";
+    return base;
+  }
+
+  function computeModelLayout(layoutName, phase, nodes) {
+    const pos = {}, nodeMap = new Map(nodes.map(n => [n.id, n]));
+    const parentChildren = {}, childParent = {};
+    for (const e of phase.edges) {
+      if (e.edge_kind === "parent_bone" && nodeMap.has(e.source) && nodeMap.has(e.target)) {
+        (parentChildren[e.source] = parentChildren[e.source] || []).push(e.target);
+        childParent[e.target] = e.source;
+      }
+    }
+    const depthOf = {};
+    const getDepth = (id, seen = new Set()) => {
+      if (depthOf[id] !== undefined) return depthOf[id];
+      if (!childParent[id] || seen.has(id)) return (depthOf[id] = 0);
+      seen.add(id);
+      return (depthOf[id] = 1 + getDepth(childParent[id], seen));
+    };
+    nodes.forEach(n => getDepth(n.id));
+
+    if (layoutName === "radial") {
+      if (state.activeModelId === "2.10.1.3") {
+        const coordsDegR = {
+          "swing.posture-center.left": [-92, 72], "swing.spine.left": [-92, 138], "swing.costa.left": [-92, 206], "swing.neck.left": [-92, 276], "swing.head.left": [-92, 344],
+          "swing.right-shoulder.right": [-36, 178], "swing.forewing-center.right": [-18, 232], "swing.center-arm.right": [-6, 286], "swing.right-arm.right": [-50, 256],
+          "swing.wrist-left.right": [-20, 344], "swing.middle-left.left": [-22, 405], "swing.index-left.left": [-36, 456], "swing.ring-left.left": [-25, 466], "swing.little-left.left": [-14, 466], "swing.thumb-left.left": [-3, 452],
+          "swing.wrist-right.right": [10, 344], "swing.middle-right.right": [12, 405], "swing.index-right.right": [2, 462], "swing.ring-right.right": [13, 470], "swing.little-right.right": [24, 464], "swing.thumb-right.right": [33, 444],
+          "swing.left-shoulder.right": [-148, 198], "swing.left-shoulder-guide.right": [-174, 272], "swing.left-arm.right": [-140, 288],
+          "swing.ilium-center.left": [92, 128], "swing.sacrum.left": [126, 74],
+          "swing.ilium-left.left": [132, 196], "swing.ilium-left-guide.left": [162, 256], "swing.hindwing-left.right": [126, 272], "swing.leg-left.left": [118, 346],
+          "swing.heel-left.left": [156, 366], "swing.foot-left.left": [174, 306],
+          "swing.ilium-right.left": [58, 196], "swing.hindwing-right.left": [64, 272], "swing.leg-right.left": [72, 346],
+          "swing.heel-right.left": [44, 386], "swing.foot-right.left": [30, 326],
+          "UI.VoluntaryMovement": [-134, 108]
+        };
+        for (const n of nodes) pos[n.id] = coordsDegR[n.id] ? polar(coordsDegR[n.id][0], coordsDegR[n.id][1]) : { x: 0, y: 0 };
+        return { pos, meta: { hub: true, rings: [115, 220, 340, 445] } };
+      }
+      const sectorAnchors = {
+        spine_head: { center: -90, span: 68 },
+        right_grip: { center: -5, span: 98 },
+        pelvis_legs: { center: 90, span: 96 },
+        left_arm: { center: -175, span: 98 },
+        ui_control: { center: -135, span: 20 }
+      };
+      const bySector = {};
+      for (const n of nodes) (bySector[n.anatomical_group] = bySector[n.anatomical_group] || []).push(n);
+      for (const [grp, list] of Object.entries(bySector)) {
+        const cfg = sectorAnchors[grp] || { center: 0, span: 60 };
+        list.sort((a, b) => (depthOf[a.id] - depthOf[b.id]) || a.id.localeCompare(b.id));
+        const byDepth = {};
+        list.forEach(n => { const d = depthOf[n.id]; (byDepth[d] = byDepth[d] || []).push(n); });
+        const dKeys = Object.keys(byDepth).map(Number).sort((a, b) => a - b);
+        const maxD = Math.max(...dKeys, 1);
+        dKeys.forEach(d => {
+          const ringList = byDepth[d];
+          const rBase = ringList.length > 6 ? 120 + d * 68 : 108 + (d / maxD) * 310;
+          const span = Math.min(cfg.span, Math.max(24, ringList.length * 16));
+          ringList.forEach((n, idx) => {
+            const frac = ringList.length === 1 ? 0.5 : idx / (ringList.length - 1);
+            const deg = cfg.center - span / 2 + frac * span;
+            const r = rBase + (ringList.length > 4 ? (idx % 2) * 28 : 0);
+            pos[n.id] = polar(deg, r);
+          });
+        });
+      }
+      return { pos, meta: { hub: true, rings: [115, 220, 340, 445] } };
+    }
+    if (layoutName === "circular") {
+      const orderGroups = SECTOR_DEFS.map(s => s.key);
+      const sorted = nodes.slice().sort((a, b) => (orderGroups.indexOf(a.anatomical_group) - orderGroups.indexOf(b.anatomical_group)) || a.id.localeCompare(b.id));
+      const sectorWeights = [];
+      let prevG = null;
+      sorted.forEach(n => {
+        if (prevG !== null && n.anatomical_group !== prevG) sectorWeights.push({ gap: true, group: n.anatomical_group });
+        sectorWeights.push({ node: n, group: n.anatomical_group });
+        prevG = n.anatomical_group;
+      });
+      const totalSlots = Math.max(sectorWeights.length + 2, 3), R = 305, sectorRanges = {};
+      sectorWeights.forEach((item, i) => {
+        const angleDeg = -90 + (i / totalSlots) * 360;
+        if (item.node) {
+          pos[item.node.id] = { ...polar(angleDeg, R), angleDeg };
+          if (!sectorRanges[item.group]) sectorRanges[item.group] = { min: angleDeg, max: angleDeg };
+          else sectorRanges[item.group].max = angleDeg;
+        }
+      });
+      return { pos, meta: { circularRadius: R, sectorRanges } };
+    }
+    if (layoutName === "phase") {
+      const buckets = {}, angleMap = {};
+      for (const n of nodes) {
+        if (n.node_kind === "ui_control") { pos[n.id] = { x: 0, y: 0, angleDeg: 0 }; continue; }
+        const modDeg = ((evalCrankAngle(n, state.frame) % 360) + 360) % 360;
+        angleMap[n.id] = modDeg;
+        const key = Math.round(modDeg * 2);
+        (buckets[key] = buckets[key] || []).push(n);
+      }
+      for (const list of Object.values(buckets)) {
+        list.sort((a, b) => (depthOf[a.id] - depthOf[b.id]) || a.id.localeCompare(b.id));
+        const count = list.length;
+        list.forEach((n, idx) => {
+          const baseDeg = angleMap[n.id] - 90;
+          const spreadDeg = count > 1 ? (idx - (count - 1) / 2) * 5.2 : 0;
+          const r = 135 + Math.min(depthOf[n.id], 5) * 42 + (idx % 2) * 26;
+          pos[n.id] = { ...polar(baseDeg + spreadDeg, r), angleDeg: baseDeg + spreadDeg };
+        });
+      }
+      return { pos, meta: { phaseCompass: true, rings: [135, 220, 305, 380] } };
+    }
+    if (layoutName === "tree") {
+      const roots = nodes.filter(n => !childParent[n.id]).map(n => n.id);
+      if (!roots.length && nodes.length) roots.push(nodes[0].id);
+      const leafCount = {}, visitedCount = new Set();
+      const countLeaves = id => {
+        if (visitedCount.has(id)) return 1;
+        visitedCount.add(id);
+        const ch = (parentChildren[id] || []).filter(c => nodeMap.has(c) && !visitedCount.has(c));
+        if (!ch.length) return (leafCount[id] = 1);
+        return (leafCount[id] = ch.reduce((s, c) => s + countLeaves(c), 0));
+      };
+      roots.forEach(countLeaves);
+      nodes.forEach(n => { if (!visitedCount.has(n.id)) { roots.push(n.id); countLeaves(n.id); } });
+      const totalLeaves = roots.reduce((s, r) => s + (leafCount[r] || 1), 0);
+      let cursorY = -360;
+      const placed = new Set();
+      const placeSubtree = (id, depth, spanH) => {
+        placed.add(id);
+        const ch = (parentChildren[id] || []).filter(c => nodeMap.has(c) && !placed.has(c));
+        const x = -420 + depth * 132;
+        if (!ch.length) { pos[id] = { x, y: cursorY + spanH / 2 }; cursorY += spanH; return pos[id].y; }
+        const totalC = ch.reduce((s, c) => s + (leafCount[c] || 1), 0);
+        const childYs = ch.map(c => placeSubtree(c, depth + 1, spanH * ((leafCount[c] || 1) / Math.max(totalC, 1))));
+        const avgY = (childYs[0] + childYs[childYs.length - 1]) / 2;
+        pos[id] = { x, y: avgY };
+        return avgY;
+      };
+      for (const r of roots) if (!placed.has(r)) placeSubtree(r, 0, 720 * ((leafCount[r] || 1) / Math.max(totalLeaves, 1)));
+      return { pos, meta: { treeMode: true } };
+    }
+    if (layoutName === "inheritance") {
+      const families = [
+        { id: "StandardLinkage", label: "StandardLinkageFormula" },
+        { id: "GimbalWing", label: "GimbalWingFormula" },
+        { id: "GimbalLimb", label: "GimbalLimbFormula" },
+        { id: "Guide", label: "Guide / Alignment" },
+        { id: "UIControl", label: "UI Control" }
+      ];
+      const byFam = {}; families.forEach(f => (byFam[f.id] = []));
+      for (const n of nodes) (byFam[n.formula_category] = byFam[n.formula_category] || []).push(n);
+      let curAngle = -105;
+      const famCenters = {};
+      for (const fam of families) {
+        const list = byFam[fam.id] || [];
+        if (!list.length) continue;
+        const share = (list.length / Math.max(nodes.length, 1)) * 336;
+        const midA = curAngle + share / 2;
+        famCenters[fam.id] = { ...polar(midA, 155), label: fam.label };
+        list.sort((a, b) => a.class_name.localeCompare(b.class_name));
+        list.forEach((n, idx) => {
+          const a = curAngle + ((idx + 0.5) / list.length) * share;
+          pos[n.id] = { ...polar(a, 320 + (idx % 2) * 34), angleDeg: a };
+        });
+        curAngle += share + 5;
+      }
+      return { pos, meta: { inheritance: true, famCenters, rings: [155, 336] } };
+    }
+    return { pos, meta: {} };
+  }
+
+  // ------------------------------------------------------------
+  // 5. DOM & SVG Rendering across 3 Modes (Cosmos / Model / Formula)
+  // ------------------------------------------------------------
+  const svgEl = document.getElementById("graph-svg");
+  const viewportG = document.getElementById("viewport-g");
+  const layerBackdrop = document.getElementById("layer-backdrop");
+  const layerEdges = document.getElementById("layer-edges");
+  const layerNodes = document.getElementById("layer-nodes");
+  let currentLayoutMeta = {};
+
+  function svgCreate(tag, attrs = {}) {
+    const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, String(v));
+    return el;
+  }
+  function applyViewportTransform() { viewportG.setAttribute("transform", `translate(${state.panX} ${state.panY}) scale(${state.zoom})`); }
+
+  // 5A. Holistic Cosmos Renderer (WP1-WP10 Evolution + Discovery Lineage)
+  function matchesWpFilter(wpObj) {
+    if (state.wpFilter === "ALL") return true;
+    if (state.wpFilter === "PRE") return wpObj.epoch === "pre";
+    if (state.wpFilter === "BREAK") return wpObj.epoch === "breakthrough";
+    if (state.wpFilter === "POST") return wpObj.epoch === "post";
+    return wpObj.id === state.wpFilter;
+  }
+
+  function computeCosmosPositions() {
+    const wps = CATALOG.work_plans;
+    const allowedWps = new Set(wps.filter(matchesWpFilter).map(w => w.id));
+    const filteredModels = CATALOG.models.filter(m => allowedWps.has(m.wp));
+    const byWp = {};
+    wps.forEach(w => (byWp[w.id] = []));
+    for (const m of filteredModels) (byWp[m.wp] = byWp[m.wp] || []).push(m);
+
+    const activeWps = wps.filter(w => (byWp[w.id] || []).length > 0);
+    const gapDeg = activeWps.length > 1 ? (activeWps.length > 5 ? 5.5 : 12) : 0;
+    const availDeg = 360 - gapDeg * activeWps.length;
+    const weights = activeWps.map(w => Math.max(2.2, (byWp[w.id] || []).length));
+    const sumW = weights.reduce((a, b) => a + b, 0) || 1;
+
+    let curDeg = -158;
+    const wpSectors = [], wpHubMap = {}, modelPos = {};
+    activeWps.forEach((wp, wIdx) => {
+      const list = byWp[wp.id];
+      const span = (weights[wIdx] / sumW) * availDeg;
+      const startA = curDeg, endA = curDeg + span, midA = (startA + endA) / 2;
+      const hub = polar(midA, 154);
+      const sec = { wp, startA, endA, midA, hub, count: list.length };
+      wpSectors.push(sec);
+      wpHubMap[wp.id] = sec;
+      list.forEach((m, idx) => {
+        const a = startA + ((idx + 0.5) / list.length) * span;
+        const r = filteredModels.length > 24 ? (280 + (idx % 3) * 34) : (298 + (idx % 2) * 32);
+        modelPos[m.id] = { ...polar(a, r), angleDeg: a, r, model: m, wp };
+      });
+      curDeg = endA + gapDeg;
+    });
+    return { wpSectors, wpHubMap, modelPos, filteredModels };
+  }
+
+  function renderCosmos() {
+    document.getElementById("layout-hint").innerHTML = tr("hintCosmos");
+    const { wpSectors, wpHubMap, modelPos, filteredModels } = computeCosmosPositions();
+    const resFormulaId = state.hoverFormulaId || (state.selectedCosmosId && CATALOG.pinned_formulas.some(f => f.id === state.selectedCosmosId) ? state.selectedCosmosId : null);
+    const resFormula = resFormulaId ? CATALOG.pinned_formulas.find(f => f.id === resFormulaId) : null;
+
+    layerBackdrop.innerHTML = "";
+    layerEdges.innerHTML = "";
+    layerNodes.innerHTML = "";
+
+    // Concentric orbital rings
+    const rings = filteredModels.length > 24 ? [154, 280, 314, 348] : [154, 298, 330];
+    rings.forEach(r => layerBackdrop.appendChild(svgCreate("circle", { cx: 0, cy: 0, r, class: "guide-ring" })));
+
+    // Rotating subtle octagon wireframe behind Theorem / Formula nucleus
+    const octPts = [];
+    for (let i = 0; i < 8; i++) {
+      const p = polar(i * 45 + state.formulaDeg * 0.25, 72);
+      octPts.push(`${p.x.toFixed(1)},${p.y.toFixed(1)}`);
+    }
+    layerBackdrop.appendChild(svgCreate("polygon", {
+      points: octPts.join(" "), fill: "none", stroke: "var(--col-gold)", "stroke-width": 1.3, opacity: 0.42, "stroke-dasharray": "4 3"
+    }));
+
+    // Discovery Lineage Arcs across active Work Plans (WP1->WP5->Anamnesis WP6->WP7->WP8->WP9->WP10 & WP9->WP6 feedback)
+    if (state.showLineage && CATALOG.lineage_links) {
+      for (const lk of CATALOG.lineage_links) {
+        const s = wpHubMap[lk.source], t = wpHubMap[lk.target];
+        if (!s || !t) continue;
+        const sx = s.hub.x, sy = s.hub.y, tx = t.hub.x, ty = t.hub.y;
+        let ctrlScale = 0.72, stroke = "var(--prim)", dash = "", width = 1.6, op = 0.52, marker = "url(#arrow-lineage)";
+        if (lk.kind === "anamnesis") {
+          stroke = "var(--col-gold)"; dash = "5 3"; width = 2.4; op = 0.88; ctrlScale = 0.55;
+        } else if (lk.kind === "feedback") {
+          stroke = "var(--col-diff)"; dash = "6 3"; width = 2.5; op = 0.92; ctrlScale = 0.34; marker = "url(#arrow-feedback)";
+        } else if (lk.kind === "pre_formula") {
+          stroke = t.wp.color; dash = "2 3"; width = 1.4; op = 0.56; ctrlScale = 0.65;
+        } else if (lk.kind === "post_formula") {
+          stroke = t.wp.color; width = 1.9; op = 0.72; ctrlScale = 1.08;
+        }
+        const cx = ((sx + tx) * 0.5) * ctrlScale, cy = ((sy + ty) * 0.5) * ctrlScale;
+        layerEdges.appendChild(svgCreate("path", {
+          d: `M ${sx.toFixed(1)} ${sy.toFixed(1)} Q ${cx.toFixed(1)} ${cy.toFixed(1)}, ${tx.toFixed(1)} ${ty.toFixed(1)}`,
+          fill: "none", stroke, "stroke-width": width, "stroke-dasharray": dash, "marker-end": marker, opacity: op
+        }));
+      }
+    }
+
+    // Work Plan sector arcs, spokes & hubs
+    for (const sec of wpSectors) {
+      const R = 154, p1 = polar(sec.startA, R), p2 = polar(sec.endA, R);
+      const large = (sec.endA - sec.startA) > 180 ? 1 : 0;
+      layerBackdrop.appendChild(svgCreate("path", {
+        d: `M ${p1.x.toFixed(1)} ${p1.y.toFixed(1)} A ${R} ${R} 0 ${large} 1 ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`,
+        class: "sector-arc", stroke: sec.wp.color
+      }));
+      layerEdges.appendChild(svgCreate("line", {
+        x1: 0, y1: 0, x2: sec.hub.x.toFixed(1), y2: sec.hub.y.toFixed(1),
+        stroke: sec.wp.color, "stroke-width": sec.wp.epoch === "breakthrough" ? 2.6 : 1.7, opacity: sec.wp.epoch === "breakthrough" ? 0.62 : 0.32
+      }));
+
+      for (const mp of Object.values(modelPos)) {
+        if (mp.wp.id !== sec.wp.id) continue;
+        const resonates = !resFormula || resFormula.resonates_with.includes("all") || resFormula.resonates_with.includes(mp.model.id) || resFormula.resonates_with.includes(mp.wp.id) || (mp.model.formulas || []).includes(resFormula.id);
+        const mx = (sec.hub.x + mp.x) * 0.5, my = (sec.hub.y + mp.y) * 0.5;
+        layerEdges.appendChild(svgCreate("path", {
+          d: `M ${sec.hub.x.toFixed(1)} ${sec.hub.y.toFixed(1)} Q ${(mx * 0.94).toFixed(1)} ${(my * 0.94).toFixed(1)}, ${mp.x.toFixed(1)} ${mp.y.toFixed(1)}`,
+          fill: "none",
+          stroke: resFormula && resonates ? "var(--col-diff)" : sec.wp.color,
+          "stroke-width": resFormula && resonates ? 2.0 : 1.1,
+          opacity: resFormula ? (resonates ? 0.86 : 0.1) : 0.36
+        }));
+      }
+
+      // WP Hub Node
+      const isWpSel = state.selectedCosmosId === sec.wp.id;
+      const wg = svgCreate("g", { class: "node-group", transform: `translate(${sec.hub.x.toFixed(1)}, ${sec.hub.y.toFixed(1)})` });
+      wg.appendChild(svgCreate("rect", {
+        x: -36, y: -12, width: 72, height: 24, rx: 12,
+        fill: "var(--surface)", stroke: sec.wp.color,
+        "stroke-width": isWpSel || sec.wp.epoch === "breakthrough" ? 2.4 : 1.7
+      }));
+      const wt = svgCreate("text", { x: 0, y: 3.5, "text-anchor": "middle", "font-size": "10", "font-weight": "800", fill: "var(--fg)" });
+      wt.textContent = `${sec.wp.code} (${sec.count})`;
+      wg.appendChild(wt);
+      wg.addEventListener("click", ev => {
+        ev.stopPropagation();
+        state.selectedCosmosId = sec.wp.id;
+        renderInspector();
+        renderCosmos();
+      });
+      layerNodes.appendChild(wg);
+    }
+
+    // Cross-Plan Bridge (e.g. Dung Beetle Gait 3.3 <-> Flight 9.1)
+    if (state.showCrossLinks && modelPos["3.3"] && modelPos["9.1"]) {
+      const a = modelPos["3.3"], b = modelPos["9.1"];
+      layerEdges.appendChild(svgCreate("path", {
+        d: `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} Q 0 0, ${b.x.toFixed(1)} ${b.y.toFixed(1)}`,
+        fill: "none", stroke: "var(--col-ik)", "stroke-width": 2.0, "stroke-dasharray": "6 4", opacity: 0.78
+      }));
+    }
+
+    // Center Fundamental Theorem + Formula Nucleus
+    const cg = svgCreate("g", { class: "node-group", transform: "translate(0,0)" });
+    cg.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: 40, fill: "var(--surface)", stroke: "var(--prim)", "stroke-width": 2.6 }));
+    cg.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: 30, fill: "none", stroke: "var(--col-gold)", "stroke-width": 1.6, "stroke-dasharray": "3 2" }));
+    const ct1 = svgCreate("text", { x: 0, y: -3, "text-anchor": "middle", "font-size": "9.5", "font-weight": "800", fill: "var(--col-gold)" });
+    ct1.textContent = "Theorem";
+    const ct2 = svgCreate("text", { x: 0, y: 10, "text-anchor": "middle", "font-size": "11", "font-weight": "800", fill: "var(--fg)" });
+    ct2.textContent = "Formula";
+    cg.appendChild(ct1);
+    cg.appendChild(ct2);
+    cg.addEventListener("click", ev => {
+      ev.stopPropagation();
+      state.selectedCosmosId = "fundamental-theorem";
+      syncChrome();
+      renderCosmos();
+      renderInspector();
+    });
+    layerNodes.appendChild(cg);
+
+    // Outer Model Nodes
+    const compactFont = filteredModels.length > 24;
+    for (const m of filteredModels) {
+      const mp = modelPos[m.id]; if (!mp) continue;
+      const isLive = m.status === "interactive";
+      const isSel = state.selectedCosmosId === m.id;
+      const resonates = !resFormula || resFormula.resonates_with.includes("all") || resFormula.resonates_with.includes(m.id) || resFormula.resonates_with.includes(mp.wp.id) || (m.formulas || []).includes(resFormula.id);
+      const r = isLive ? 13 : (compactFont ? 8.5 : 10);
+
+      const mg = svgCreate("g", {
+        class: "node-group",
+        transform: `translate(${mp.x.toFixed(1)}, ${mp.y.toFixed(1)})`,
+        opacity: resonates ? 1 : 0.18
+      });
+
+      if (isLive || isSel) {
+        mg.appendChild(svgCreate("circle", {
+          cx: 0, cy: 0, r: r + 4.5, fill: "none",
+          stroke: isSel ? "var(--prim)" : "var(--col-diff)", "stroke-width": 1.9, "stroke-dasharray": isLive ? "" : "3 2"
+        }));
+      }
+      mg.appendChild(svgCreate("circle", {
+        cx: 0, cy: 0, r,
+        fill: isLive ? "var(--surface)" : "var(--surface-2)",
+        stroke: mp.wp.color, "stroke-width": isLive ? 2.6 : 1.7
+      }));
+      if (isLive) {
+        mg.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: 4, fill: m.formula_target ? "var(--col-gold)" : "var(--col-limb)" }));
+      }
+      if (m.is_new) {
+        mg.appendChild(svgCreate("circle", { cx: r * 0.72, cy: -r * 0.72, r: 3.6, fill: "var(--col-diff)", stroke: "var(--surface)", "stroke-width": 1.1 }));
+      }
+
+      const norm = ((mp.angleDeg % 360) + 360) % 360;
+      const rad = deg2rad(mp.angleDeg), off = r + 6;
+      const lx = Math.cos(rad) * off, ly = Math.sin(rad) * off + 3.2;
+      const anchor = (norm > 95 && norm < 265) ? "end" : (norm <= 85 || norm >= 275 ? "start" : "middle");
+      const lb = svgCreate("text", { x: lx.toFixed(1), y: ly.toFixed(1), "text-anchor": anchor, class: "node-label", "font-size": compactFont ? "9.5" : "10.8" });
+      lb.textContent = `${m.id} ${locText(m.title).slice(0, compactFont ? 20 : 28)}`;
+      mg.appendChild(lb);
+
+      mg.addEventListener("click", ev => {
+        ev.stopPropagation();
+        if (MODELS[m.id]) openModel(m.id);
+        else if (m.formula_target) openFormula(m.formula_target);
+        else { state.selectedCosmosId = m.id; renderInspector(); renderCosmos(); }
+      });
+      layerNodes.appendChild(mg);
+    }
+  }
+
+  // 5B. Model Node Viewer Renderer
+  function computeEdgePath(e, posMap) {
+    const s = posMap[e.source], t = posMap[e.target];
+    if (!s || !t) return "";
+    if (state.layout === "circular") {
+      const pull = 1 - (e.edge_kind === "parent_bone" ? state.bundleStrength * 0.92 : state.bundleStrength * 0.72);
+      return `M ${s.x.toFixed(1)} ${s.y.toFixed(1)} C ${(s.x * pull).toFixed(1)} ${(s.y * pull).toFixed(1)}, ${(t.x * pull).toFixed(1)} ${(t.y * pull).toFixed(1)}, ${t.x.toFixed(1)} ${t.y.toFixed(1)}`;
+    }
+    if (state.layout === "tree" && e.edge_kind === "parent_bone") {
+      const mx = (s.x + t.x) * 0.5;
+      return `M ${s.x.toFixed(1)} ${s.y.toFixed(1)} C ${mx.toFixed(1)} ${s.y.toFixed(1)}, ${mx.toFixed(1)} ${t.y.toFixed(1)}, ${t.x.toFixed(1)} ${t.y.toFixed(1)}`;
+    }
+    const dx = t.x - s.x, dy = t.y - s.y, dist = Math.hypot(dx, dy) || 1;
+    const curveScale = e.edge_kind === "parent_bone" ? 0.08 : (state.layout === "tree" ? 0.34 : 0.24);
+    const sign = (e.id.charCodeAt(e.id.length - 1) % 2 === 0 || e.edge_kind === "ui_driver") ? 1 : -1;
+    const cx = (s.x + t.x) * 0.5 + (-dy / dist) * dist * curveScale * sign;
+    const cy = (s.y + t.y) * 0.5 + (dx / dist) * dist * curveScale * sign;
+    return `M ${s.x.toFixed(1)} ${s.y.toFixed(1)} Q ${cx.toFixed(1)} ${cy.toFixed(1)}, ${t.x.toFixed(1)} ${t.y.toFixed(1)}`;
+  }
+
+  function getEdgeStyle(e, uiInf) {
+    if (e.edge_kind === "parent_bone") return { stroke: "var(--col-parent)", width: 1.5, dash: "", marker: "url(#arrow-parent)", opacity: 0.78 };
+    if (e.edge_kind === "ui_driver") return { stroke: "var(--col-ui)", width: (1.6 + 2.2 * uiInf.influence).toFixed(2), dash: "6 3", marker: "url(#arrow-ui)", opacity: (0.32 + 0.68 * uiInf.influence).toFixed(2) };
+    const map = {
+      IK: { stroke: "var(--col-ik)", width: 2.2, dash: "7 3.5", marker: "url(#arrow-ik)", opacity: 0.92 },
+      DAMPED_TRACK: { stroke: "var(--col-damped)", width: 2.0, dash: "4 3", marker: "url(#arrow-damped)", opacity: 0.9 },
+      TRACK_TO: { stroke: "var(--col-track)", width: 2.0, dash: "2 3", marker: "url(#arrow-track)", opacity: 0.9 },
+      COPY_LOCATION: { stroke: "var(--col-copyloc)", width: 2.1, dash: "9 3 2 3", marker: "url(#arrow-copyloc)", opacity: 0.92 },
+      COPY_ROTATION: { stroke: "var(--col-wing)", width: 2.0, dash: "5 3", marker: "url(#arrow-copyloc)", opacity: 0.9 },
+      STRETCH_TO: { stroke: "var(--col-standard)", width: 2.0, dash: "3 3", marker: "url(#arrow-ik)", opacity: 0.88 }
+    };
+    return map[e.type] || { stroke: "var(--col-ik)", width: 2, dash: "5 3", marker: "url(#arrow-ik)", opacity: 0.85 };
+  }
+
+  function renderModelBackdrop(layoutMeta, posMap, nodes) {
+    layerBackdrop.innerHTML = "";
+    if (layoutMeta.rings) for (const r of layoutMeta.rings) layerBackdrop.appendChild(svgCreate("circle", { cx: 0, cy: 0, r, class: "guide-ring" }));
+    if (layoutMeta.hub) {
+      const hub = svgCreate("g");
+      hub.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: 28, fill: "var(--surface-2)", stroke: "var(--prim)", "stroke-width": 1.6 }));
+      const t = svgCreate("text", { x: 0, y: 4, "text-anchor": "middle", "font-size": "10.5", "font-weight": "700", fill: "var(--fg)" });
+      t.textContent = state.activeModelId === "2.10.1.3" ? "Driver Shot" : (state.activeModelId || "BFEA");
+      hub.appendChild(t); layerBackdrop.appendChild(hub);
+      const rids = (getPhase().counts && getPhase().counts.root_ids) || [];
+      for (const rid of rids) {
+        if (posMap[rid]) layerBackdrop.appendChild(svgCreate("line", { x1: 0, y1: 0, x2: posMap[rid].x, y2: posMap[rid].y, stroke: "var(--border-col)", "stroke-dasharray": "3 4", "stroke-width": 1 }));
+      }
+    }
+    if (layoutMeta.sectorRanges) {
+      const R = layoutMeta.circularRadius + 46;
+      for (const sdef of SECTOR_DEFS) {
+        const rng = layoutMeta.sectorRanges[sdef.key]; if (!rng) continue;
+        const a1 = rng.min - 4, a2 = rng.max + 4, p1 = polar(a1, R), p2 = polar(a2, R);
+        layerBackdrop.appendChild(svgCreate("path", { d: `M ${p1.x.toFixed(1)} ${p1.y.toFixed(1)} A ${R} ${R} 0 ${(a2 - a1) > 180 ? 1 : 0} 1 ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`, class: "sector-arc", stroke: sdef.color }));
+        const mid = (a1 + a2) / 2, lp = polar(mid, R + 20), norm = ((mid % 360) + 360) % 360;
+        const lb = svgCreate("text", { x: lp.x.toFixed(1), y: (lp.y + 4).toFixed(1), "text-anchor": (norm > 95 && norm < 265) ? "end" : (norm <= 85 || norm >= 275 ? "start" : "middle"), class: "sector-label" });
+        lb.textContent = sdef.label; layerBackdrop.appendChild(lb);
+      }
+    }
+    if (layoutMeta.phaseCompass) {
+      for (const deg of [0, 45, 90, 135, 180, 225, 270, 315]) {
+        const p1 = polar(deg - 90, 115), p2 = polar(deg - 90, 392);
+        layerBackdrop.appendChild(svgCreate("line", { x1: p1.x, y1: p1.y, x2: p2.x, y2: p2.y, stroke: "var(--border-col)", "stroke-width": deg % 90 === 0 ? 1.2 : 0.6, "stroke-dasharray": "3 5" }));
+        if (deg % 90 === 0) {
+          const lp = polar(deg - 90, 408), lb = svgCreate("text", { x: lp.x, y: lp.y + 4, "text-anchor": "middle", class: "sector-label" });
+          lb.textContent = `${deg}°`; layerBackdrop.appendChild(lb);
+        }
+      }
+    }
+    if (layoutMeta.inheritance) {
+      const cHub = svgCreate("g");
+      cHub.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: 30, fill: "var(--surface-2)", stroke: "var(--prim)", "stroke-width": 2 }));
+      const ct = svgCreate("text", { x: 0, y: 4, "text-anchor": "middle", "font-size": "12", "font-weight": "800", fill: "var(--fg)" });
+      ct.textContent = "Formula"; cHub.appendChild(ct); layerBackdrop.appendChild(cHub);
+      for (const [fid, fInfo] of Object.entries(layoutMeta.famCenters)) {
+        const fCol = CATEGORY_COLORS[fid] || "var(--prim)";
+        layerBackdrop.appendChild(svgCreate("path", { d: `M 0 0 Q ${fInfo.x * 0.5} ${fInfo.y * 0.5}, ${fInfo.x} ${fInfo.y}`, fill: "none", stroke: fCol, "stroke-width": 2.2, opacity: 0.65 }));
+        for (const n of nodes) if (n.formula_category === fid && posMap[n.id]) {
+          const np = posMap[n.id];
+          layerBackdrop.appendChild(svgCreate("path", { d: `M ${fInfo.x} ${fInfo.y} Q ${(fInfo.x + np.x) * 0.5} ${(fInfo.y + np.y) * 0.5}, ${np.x} ${np.y}`, fill: "none", stroke: fCol, "stroke-width": 1.1, opacity: 0.42 }));
+        }
+        const fNode = svgCreate("g");
+        fNode.appendChild(svgCreate("rect", { x: fInfo.x - 62, y: fInfo.y - 13, width: 124, height: 26, rx: 13, fill: "var(--surface)", stroke: fCol, "stroke-width": 1.8 }));
+        const ft = svgCreate("text", { x: fInfo.x, y: fInfo.y + 4, "text-anchor": "middle", "font-size": "10.5", "font-weight": "700", fill: "var(--fg)" });
+        ft.textContent = fInfo.label; fNode.appendChild(ft); layerBackdrop.appendChild(fNode);
+      }
+    }
+  }
+
+  function getActiveDiffMap(model) {
+    if (!model) return {};
+    if (model.phase_diffs && model.default_phase && state.phaseKey !== model.default_phase && model.phase_diffs[state.phaseKey]) {
+      return model.phase_diffs[state.phaseKey];
+    }
+    return (model.phase_diff && model.phase_diff.nodes) || {};
+  }
+
+  function drawModelFrame(posMap, layoutMeta) {
+    const model = getActiveModel();
+    const { phase, nodes, edges } = getVisibleModelGraph();
+    const uiInf = evalUIInfluence(phase, state.frame);
+    const diffMap = getActiveDiffMap(model);
+    const focusId = state.hoverNodeId || state.selectedNodeId;
+    const neighborSet = new Set();
+    if (focusId) {
+      neighborSet.add(focusId);
+      for (const e of edges) { if (e.source === focusId) neighborSet.add(e.target); if (e.target === focusId) neighborSet.add(e.source); }
+    }
+    renderModelBackdrop(layoutMeta, posMap, nodes);
+
+    layerEdges.innerHTML = "";
+    for (const e of edges) {
+      if (state.layout === "inheritance" && e.edge_kind === "parent_bone") continue;
+      const d = computeEdgePath(e, posMap); if (!d) continue;
+      const st = getEdgeStyle(e, uiInf);
+      const isRel = !focusId || e.source === focusId || e.target === focusId;
+      const isSel = state.selectedEdgeId === e.id;
+      const path = svgCreate("path", { d, class: "edge-line", stroke: st.stroke, "stroke-width": isSel ? Number(st.width) + 1.5 : st.width, "stroke-dasharray": st.dash, "marker-end": st.marker, opacity: isSel ? 1 : (isRel ? st.opacity : 0.12) });
+      path.addEventListener("click", ev => { ev.stopPropagation(); state.selectedEdgeId = e.id; state.selectedNodeId = null; renderInspector(); drawModelFrame(state.animPos, currentLayoutMeta); });
+      layerEdges.appendChild(path);
+    }
+
+    layerNodes.innerHTML = "";
+    for (const n of nodes) {
+      const p = posMap[n.id]; if (!p) continue;
+      const catColor = CATEGORY_COLORS[n.formula_category] || "var(--col-standard)";
+      const isSelected = state.selectedNodeId === n.id, isNeighbor = !focusId || neighborSet.has(n.id);
+      const nDiff = diffMap[n.id], hasMidKf = n.params.mid_keyframes && n.params.mid_keyframes.length > 0;
+      const isDiffLit = state.diffHighlight && nDiff && nDiff.changed, isRoot = phase.counts.root_ids.includes(n.id);
+      const g = svgCreate("g", { class: "node-group", "data-node-id": n.id, transform: `translate(${p.x.toFixed(1)}, ${p.y.toFixed(1)})`, opacity: isNeighbor ? (state.diffHighlight && !isDiffLit ? 0.38 : 1) : 0.18 });
+      const r = n.node_kind === "ui_control" ? 15 : (isRoot ? 14 : (n.is_guide ? 10 : 11.5));
+
+      if (isDiffLit || isSelected) g.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: r + 5, fill: "none", stroke: isSelected ? "var(--prim)" : "var(--col-diff)", "stroke-width": isSelected ? 2.4 : 2.0, "stroke-dasharray": isSelected ? "" : "3 2" }));
+      if (n.node_kind === "ui_control") {
+        g.appendChild(svgCreate("rect", { x: -r, y: -r, width: r * 2, height: r * 2, rx: 4, fill: "var(--surface)", stroke: catColor, "stroke-width": 2.4 }));
+      } else {
+        g.appendChild(svgCreate("circle", { cx: 0, cy: 0, r, fill: "var(--surface)", stroke: catColor, "stroke-width": isRoot ? 2.8 : 2.1, "stroke-dasharray": n.is_guide ? "3 2" : "" }));
+        if (n.internal.has_crank_a1b1) {
+          const tip = polar(evalCrankAngle(n, state.frame) - 90, r - 2.5);
+          g.appendChild(svgCreate("line", { x1: 0, y1: 0, x2: tip.x.toFixed(1), y2: tip.y.toFixed(1), stroke: catColor, "stroke-width": 1.8, "stroke-linecap": "round" }));
+          g.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: 2, fill: catColor }));
+        } else g.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: 3.5, fill: catColor, opacity: 0.75 }));
+      }
+      if (hasMidKf) g.appendChild(svgCreate("circle", { cx: r * 0.72, cy: -r * 0.72, r: 3.8, fill: "var(--col-diff)", stroke: "var(--surface)", "stroke-width": 1.2 }));
+      if (state.showLabels) {
+        let lx = 0, ly = r + 13, anchor = "middle";
+        if (state.layout === "circular" || state.layout === "inheritance") {
+          const a = p.angleDeg !== undefined ? p.angleDeg : 0, norm = ((a % 360) + 360) % 360, rad = deg2rad(a), off = r + 7;
+          lx = Math.cos(rad) * off; ly = Math.sin(rad) * off + 3.5;
+          anchor = (norm > 95 && norm < 265) ? "end" : (norm <= 85 || norm >= 275 ? "start" : "middle");
+        } else if (state.layout === "tree") { lx = 0; ly = r + 12; }
+        const lb = svgCreate("text", { x: lx.toFixed(1), y: ly.toFixed(1), "text-anchor": anchor, class: "node-label" });
+        lb.textContent = state.layout === "inheritance" ? n.class_name : shortLabel(n);
+        g.appendChild(lb);
+      }
+      g.addEventListener("click", ev => { ev.stopPropagation(); state.selectedNodeId = n.id; state.selectedEdgeId = null; renderInspector(); drawModelFrame(state.animPos, currentLayoutMeta); });
+      layerNodes.appendChild(g);
+    }
+  }
+
+  function transitionModelLayout(animate = true) {
+    const { phase, nodes } = getVisibleModelGraph();
+    const res = computeModelLayout(state.layout, phase, nodes);
+    currentLayoutMeta = res.meta;
+    const hintKey = { radial: "hintRadial", circular: "hintCircular", phase: "hintPhase", tree: "hintTree", inheritance: "hintInherit" }[state.layout];
+    document.getElementById("layout-hint").innerHTML = tr(hintKey);
+    const bCtrl = document.getElementById("bundle-ctrl");
+    if (bCtrl) bCtrl.classList.toggle("visible", state.layout === "circular");
+
+    if (!animate || Object.keys(state.animPos).length === 0) {
+      state.animPos = {}; for (const [k, v] of Object.entries(res.pos)) state.animPos[k] = { ...v };
+      drawModelFrame(state.animPos, currentLayoutMeta); return;
+    }
+    if (state.animTimer) cancelAnimationFrame(state.animTimer);
+    const startPos = {};
+    for (const n of nodes) startPos[n.id] = state.animPos[n.id] ? { ...state.animPos[n.id] } : { ...(res.pos[n.id] || { x: 0, y: 0 }) };
+    const t0 = performance.now(), dur = 360;
+    function step(now) {
+      const u = Math.min(1, (now - t0) / dur), ease = 1 - Math.pow(1 - u, 3);
+      for (const n of nodes) {
+        const s = startPos[n.id], t = res.pos[n.id]; if (!t) continue;
+        state.animPos[n.id] = { x: s.x + (t.x - s.x) * ease, y: s.y + (t.y - s.y) * ease, angleDeg: t.angleDeg };
+      }
+      drawModelFrame(state.animPos, currentLayoutMeta);
+      if (u < 1) state.animTimer = requestAnimationFrame(step);
+    }
+    state.animTimer = requestAnimationFrame(step);
+  }
+
+  // 5C. Formula Kinematic & Graph Renderer
+  const formulaTrailCache = {};
+
+  function getFormulaTrailData(f) {
+    if (formulaTrailCache[f.id]) return formulaTrailCache[f.id];
+    const samples = 48;
+    const ptsL = {}, ptsR = {};
+    for (let j = 1; j <= f.J - 1; j++) {
+      const js = String(j);
+      ptsL[js] = [];
+      if (f.twin_vortex) ptsR[js] = [];
+    }
+    for (let k = 0; k <= samples; k++) {
+      const deg = (k / samples) * 360;
+      const pL = solveFormulaPose(f, deg);
+      for (let j = 1; j <= f.J - 1; j++) {
+        const js = String(j);
+        ptsL[js].push(pL.y[js]);
+      }
+      if (f.twin_vortex) {
+        const pR = solveFormulaPose(f, -deg);
+        for (let j = 1; j <= f.J - 1; j++) {
+          const js = String(j);
+          ptsR[js].push(pR.y[js]);
+        }
+      }
+    }
+    return (formulaTrailCache[f.id] = { ptsL, ptsR });
+  }
+
+  function renderFormulaView() {
+    const f = FORMULAS[state.activeFormulaId];
+    if (!f) return;
+
+    layerBackdrop.innerHTML = "";
+    layerEdges.innerHTML = "";
+    layerNodes.innerHTML = "";
+
+    if (state.formulaView === "graph") {
+      document.getElementById("layout-hint").innerHTML = tr("hintFormulaGraph");
+      // Radial/tree representation of internal links & IK targets
+      const R = 300, nLinks = f.links.length;
+      const pos = {};
+      f.links.forEach((lk, i) => {
+        const a = -90 + (i / nLinks) * 360;
+        pos[lk.name] = { ...polar(a, R), angleDeg: a, link: lk };
+      });
+      layerBackdrop.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: R, class: "guide-ring" }));
+      for (const lk of f.links) {
+        if (lk.parent && pos[lk.parent]) {
+          const s = pos[lk.parent], t = pos[lk.name];
+          layerEdges.appendChild(svgCreate("path", {
+            d: `M ${s.x.toFixed(1)} ${s.y.toFixed(1)} Q ${(s.x + t.x) * 0.28} ${(s.y + t.y) * 0.28}, ${t.x.toFixed(1)} ${t.y.toFixed(1)}`,
+            class: "edge-line", stroke: "var(--col-parent)", "stroke-width": 1.6, "marker-end": "url(#arrow-parent)"
+          }));
+        }
+        if (lk.ik_target && pos[lk.ik_target]) {
+          const s = pos[lk.name], t = pos[lk.ik_target];
+          layerEdges.appendChild(svgCreate("path", {
+            d: `M ${s.x.toFixed(1)} ${s.y.toFixed(1)} Q 0 0, ${t.x.toFixed(1)} ${t.y.toFixed(1)}`,
+            class: "edge-line", stroke: "var(--col-ik)", "stroke-width": 2.0, "stroke-dasharray": "6 3", "marker-end": "url(#arrow-ik)"
+          }));
+        }
+      }
+      for (const lk of f.links) {
+        const p = pos[lk.name];
+        const col = FORMULA_LINK_COLORS[lk.color_group] || "var(--prim)";
+        const g = svgCreate("g", { class: "node-group", transform: `translate(${p.x.toFixed(1)}, ${p.y.toFixed(1)})` });
+        g.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: lk.is_crank ? 14 : 10.5, fill: "var(--surface)", stroke: col, "stroke-width": lk.is_crank ? 3 : 2 }));
+        if (state.showLabels) {
+          const norm = ((p.angleDeg % 360) + 360) % 360, rad = deg2rad(p.angleDeg), off = 18;
+          const lb = svgCreate("text", {
+            x: (Math.cos(rad) * off).toFixed(1), y: (Math.sin(rad) * off + 3.5).toFixed(1),
+            "text-anchor": (norm > 95 && norm < 265) ? "end" : (norm <= 85 || norm >= 275 ? "start" : "middle"), class: "node-label"
+          });
+          lb.textContent = lk.is_crank ? `${lk.name} (Crank)` : lk.name;
+          g.appendChild(lb);
+        }
+        layerNodes.appendChild(g);
+      }
+      return;
+    }
+
+    // Kinematic Mechanism View
+    document.getElementById("layout-hint").innerHTML = tr("hintFormulaKin");
+    const poseL = solveFormulaPose(f, state.formulaDeg);
+    const dense = f.J > 12;
+    const mirrorX = 8.0; // Symmetry plane between Left & Right Kármán twin vortices
+    const refY = dense ? -32.0 : f.joints.e1[1];
+    const scale = f.twin_vortex ? (dense ? 4.65 : 13.5) : 19.5;
+    const offX = f.twin_vortex ? 0 : 130;
+    const offY = f.twin_vortex ? (dense ? 10 : 12) : -130;
+
+    const toScreenL = f.twin_vortex
+      ? (pt => ({ x: (pt[0] - mirrorX) * scale + offX, y: -(pt[1] - refY) * scale + offY }))
+      : (pt => ({ x: pt[0] * scale + offX, y: -pt[1] * scale + offY }));
+    const toScreenR = pt => ({ x: (mirrorX - pt[0]) * scale + offX, y: -(pt[1] - refY) * scale + offY });
+
+    // Background grid & symmetry axis
+    if (f.twin_vortex) {
+      const axX = offX;
+      layerBackdrop.appendChild(svgCreate("line", { x1: axX, y1: -375, x2: axX, y2: 375, stroke: "var(--border-col)", "stroke-dasharray": "6 4", "stroke-width": 1.4 }));
+      const lblL = svgCreate("text", { x: axX - 24, y: -350, "text-anchor": "end", class: "sector-label" });
+      lblL.textContent = "Left Helicity (+θ)";
+      const lblR = svgCreate("text", { x: axX + 24, y: -350, "text-anchor": "start", class: "sector-label" });
+      lblR.textContent = "Right Helicity (-θ) · Kármán Twin";
+      layerBackdrop.appendChild(lblL);
+      layerBackdrop.appendChild(lblR);
+    }
+
+    // 50% Rest-Pose Template Overlay (θ = 0° initial clean octagon / rest geometry)
+    function drawRestTemplate(restPose, mapFn) {
+      const tg = svgCreate("g", { class: "rest-template", opacity: "0.48" });
+      const ce1 = mapFn(restPose.e1);
+      tg.appendChild(svgCreate("circle", { cx: ce1.x.toFixed(1), cy: ce1.y.toFixed(1), r: 5, fill: "none", stroke: "var(--col-gold)", "stroke-width": 1.2, "stroke-dasharray": "2 2" }));
+      for (const lk of f.links) {
+        const pH = getJointCoord(restPose, lk.head), pT = getJointCoord(restPose, lk.tail);
+        if (!pH || !pT) continue;
+        const s = mapFn(pH), t = mapFn(pT);
+        const col = FORMULA_LINK_COLORS[lk.color_group] || "var(--prim)";
+        tg.appendChild(svgCreate("line", {
+          x1: s.x.toFixed(1), y1: s.y.toFixed(1), x2: t.x.toFixed(1), y2: t.y.toFixed(1),
+          stroke: col, "stroke-width": lk.is_crank ? 3.4 : 2.1, "stroke-linecap": "round"
+        }));
+      }
+      const restJoints = [["a1", restPose.a1, "var(--col-ui)"], ["a2", restPose.a2, "var(--col-gold)"]];
+      for (const [k, v] of Object.entries(restPose.y)) restJoints.push([`y${k}`, v, "var(--col-gold)"]);
+      for (const [k, v] of Object.entries(restPose.b)) restJoints.push([`b${k}`, v, "var(--col-green)"]);
+      for (const [k, v] of Object.entries(restPose.o)) restJoints.push([`o${k}`, v, "var(--col-copper)"]);
+      for (const [, pt, col] of restJoints) {
+        const sp = mapFn(pt);
+        tg.appendChild(svgCreate("circle", { cx: sp.x.toFixed(1), cy: sp.y.toFixed(1), r: 2.3, fill: "var(--surface)", stroke: col, "stroke-width": 1.2 }));
+      }
+      layerBackdrop.appendChild(tg);
+    }
+
+    if (state.showRestTemplate) {
+      const restPose = solveFormulaPose(f, 0);
+      drawRestTemplate(restPose, toScreenL);
+      if (f.twin_vortex) drawRestTemplate(restPose, toScreenR);
+    }
+
+    // Motion Trails of y[j] tips across 0..360° (cached)
+    if (state.showTrails) {
+      const trails = getFormulaTrailData(f);
+      for (let j = 1; j <= f.J - 1; j++) {
+        const js = String(j);
+        const ptsL = trails.ptsL[js].map(pt => { const s = toScreenL(pt); return `${s.x.toFixed(1)},${s.y.toFixed(1)}`; });
+        layerBackdrop.appendChild(svgCreate("polygon", { points: ptsL.join(" "), fill: "none", stroke: "var(--col-gold)", "stroke-width": dense ? 0.75 : 0.9, opacity: 0.25, "stroke-dasharray": "2 3" }));
+        if (f.twin_vortex) {
+          const ptsR = trails.ptsR[js].map(pt => { const s = toScreenR(pt); return `${s.x.toFixed(1)},${s.y.toFixed(1)}`; });
+          layerBackdrop.appendChild(svgCreate("polygon", { points: ptsR.join(" "), fill: "none", stroke: "var(--col-gold)", "stroke-width": dense ? 0.75 : 0.9, opacity: 0.25, "stroke-dasharray": "2 3" }));
+        }
+      }
+    }
+
+    function drawChain(pose, mapFn, tag) {
+      for (const lk of f.links) {
+        const pH = getJointCoord(pose, lk.head), pT = getJointCoord(pose, lk.tail);
+        if (!pH || !pT) continue;
+        const s = mapFn(pH), t = mapFn(pT);
+        const col = FORMULA_LINK_COLORS[lk.color_group] || "var(--prim)";
+        layerEdges.appendChild(svgCreate("line", {
+          x1: s.x.toFixed(1), y1: s.y.toFixed(1), x2: t.x.toFixed(1), y2: t.y.toFixed(1),
+          stroke: col, "stroke-width": lk.is_crank ? (dense ? 3.8 : 4.2) : (dense ? 2.1 : 2.6), "stroke-linecap": "round", opacity: 0.94
+        }));
+      }
+      // Draw key joints
+      const entries = [["a1", pose.a1, "var(--col-ui)"], ["a2", pose.a2, "var(--col-gold)"], ["e1", pose.e1, "var(--fg-muted)"]];
+      for (const [k, v] of Object.entries(pose.y)) entries.push([`y${k}`, v, "var(--col-gold)"]);
+      for (const [k, v] of Object.entries(pose.b)) entries.push([`b${k}`, v, "var(--col-green)"]);
+      for (const [k, v] of Object.entries(pose.o)) entries.push([`o${k}`, v, "var(--col-copper)"]);
+      for (const [jname, pt, col] of entries) {
+        const sp = mapFn(pt);
+        const g = svgCreate("g", { transform: `translate(${sp.x.toFixed(1)}, ${sp.y.toFixed(1)})` });
+        const jr = (jname === "a1" || jname === "e1") ? (dense ? 4.2 : 5) : (dense ? 2.7 : 3.6);
+        g.appendChild(svgCreate("circle", { cx: 0, cy: 0, r: jr, fill: "var(--surface)", stroke: col, "stroke-width": dense ? 1.5 : 1.8 }));
+        const showThisLbl = state.showLabels && (jname === "a1" || jname === "a2" || jname === "e1" || (jname.startsWith("y") && (!dense || parseInt(jname.slice(1), 10) % 2 === 0 || jname === "y1")));
+        if (showThisLbl) {
+          const lb = svgCreate("text", { x: 5, y: -4, class: "node-label", "font-size": dense ? "9" : "10" });
+          lb.textContent = jname + (tag ? `(${tag})` : "");
+          g.appendChild(lb);
+        }
+        layerNodes.appendChild(g);
+      }
+    }
+
+    drawChain(poseL, toScreenL, f.twin_vortex ? "L" : "");
+    if (f.twin_vortex) {
+      const poseR = solveFormulaPose(f, -state.formulaDeg);
+      drawChain(poseR, toScreenR, "R");
+    }
+  }
+
+  // ------------------------------------------------------------
+  // 6. Sidebars, Toolbar & Inspector Builders
+  // ------------------------------------------------------------
+  function renderSidebar() {
+    const pinnedEl = document.getElementById("list-pinned");
+    pinnedEl.innerHTML = "";
+    for (const pf of CATALOG.pinned_formulas) {
+      const isActive = (state.mode === "formula" && state.activeFormulaId === pf.id) || (state.mode === "cosmos" && state.selectedCosmosId === pf.id);
+      const dotColor = pf.kind === "theorem" ? "var(--col-gold)" : (pf.kind === "intro" ? "#22d3ee" : (pf.kind === "essay" ? "var(--col-wing)" : (pf.status === "interactive" ? "var(--prim)" : "var(--col-wing)")));
+      const pillClass = pf.kind === "theorem" ? "tag-theorem" : (pf.kind === "intro" ? "tag-intro" : (pf.kind === "essay" ? "tag-essay" : (pf.status === "interactive" ? "tag-live" : "")));
+      const pillLabel = pf.kind === "theorem" ? tr("theoremBadge") : (pf.kind === "intro" ? tr("introBadge") : (pf.kind === "essay" ? tr("essayBadge") : (pf.status === "interactive" ? tr("liveBadge") : tr("refBadge"))));
+      const item = document.createElement("div");
+      item.className = "sb-item" + (isActive ? " active" : "");
+      item.innerHTML = `
+        <span class="wp-dot" style="background:${dotColor}"></span>
+        <div class="sb-item-main">
+          <div class="sb-item-title">${locText(pf.title)}</div>
+          <div class="sb-item-meta">
+            <span class="tag-pill ${pillClass}">${pillLabel}</span>
+            <span class="tag-pill">${pf.badge}</span>
+          </div>
+        </div>
+      `;
+      item.addEventListener("mouseenter", () => {
+        if (state.mode === "cosmos") { state.hoverFormulaId = pf.id; renderCosmos(); }
+      });
+      item.addEventListener("mouseleave", () => {
+        if (state.mode === "cosmos") { state.hoverFormulaId = null; renderCosmos(); }
+      });
+      item.addEventListener("click", () => {
+        if (pf.status === "interactive") openFormula(pf.id);
+        else {
+          state.mode = "cosmos";
+          state.selectedCosmosId = pf.id;
+          syncChrome();
+          renderCosmos();
+          renderInspector();
+        }
+      });
+      pinnedEl.appendChild(item);
+    }
+
+    const modelsEl = document.getElementById("list-models");
+    modelsEl.innerHTML = "";
+
+    function makeModelRow(m) {
+      const wp = CATALOG.work_plans.find(w => w.id === m.wp);
+      const isActive = (state.mode === "model" && state.activeModelId === m.id) || (state.mode === "formula" && m.formula_target && state.activeFormulaId === m.formula_target) || (state.mode === "cosmos" && state.selectedCosmosId === m.id);
+      const row = document.createElement("div");
+      row.className = "sb-item" + (isActive ? " active" : "");
+      row.innerHTML = `
+        <span class="wp-dot" style="background:${wp ? wp.color : "var(--prim)"}"></span>
+        <div class="sb-item-main">
+          <div class="sb-item-title">${m.id} · ${locText(m.title)}</div>
+          <div class="sb-item-meta">
+            <span>${m.updated_at}</span>
+            ${m.is_new ? `<span class="tag-pill tag-new">${tr("newBadge")}</span>` : ""}
+            ${m.status === "interactive" ? `<span class="tag-pill tag-live">${tr("liveBadge")}</span>` : ""}
+            ${m.github_url ? `<span class="tag-pill">${tr("githubBadge")}</span>` : ""}
+          </div>
+        </div>
+      `;
+      row.addEventListener("click", () => {
+        if (MODELS[m.id]) openModel(m.id);
+        else if (m.formula_target) openFormula(m.formula_target);
+        else {
+          state.mode = "cosmos";
+          state.selectedCosmosId = m.id;
+          syncChrome();
+          renderCosmos();
+          renderInspector();
+        }
+      });
+      return row;
+    }
+
+    if (state.sortMode === "recent") {
+      const sorted = CATALOG.models.slice().sort((a, b) => {
+        const yDiff = (parseInt(b.updated_at, 10) || 0) - (parseInt(a.updated_at, 10) || 0);
+        if (yDiff !== 0) return yDiff;
+        if (Boolean(b.is_new) !== Boolean(a.is_new)) return b.is_new ? 1 : -1;
+        if ((b.status === "interactive") !== (a.status === "interactive")) return b.status === "interactive" ? 1 : -1;
+        return a.id.localeCompare(b.id);
+      });
+      for (const m of sorted) modelsEl.appendChild(makeModelRow(m));
+    } else {
+      for (const wp of CATALOG.work_plans) {
+        const subHead = document.createElement("div");
+        subHead.className = "wp-subhead";
+        const isOpen = state.wpSubOpen[wp.id];
+        const eTag = wp.epoch === "breakthrough" ? tr("epochBreakLabel") : (wp.epoch === "post" ? tr("epochPostLabel") : tr("epochPreLabel"));
+        subHead.innerHTML = `<span style="color:${wp.color}; display:flex; align-items:center; gap:5px;"><span>${locText(wp.title)}</span><span class="epoch-pill">${eTag}</span></span><span>${isOpen ? "▾" : "▸"}</span>`;
+        subHead.addEventListener("click", () => { state.wpSubOpen[wp.id] = !state.wpSubOpen[wp.id]; renderSidebar(); });
+        modelsEl.appendChild(subHead);
+        if (isOpen) {
+          for (const m of CATALOG.models.filter(x => x.wp === wp.id)) modelsEl.appendChild(makeModelRow(m));
+        }
+      }
+    }
+
+    const webglEl = document.getElementById("list-webgl");
+    if (webglEl && CATALOG.webgl_lab) {
+      const wg = CATALOG.webgl_lab;
+      const isActive = state.mode === "cosmos" && state.selectedCosmosId === "webgl-lab";
+      webglEl.innerHTML = "";
+      const card = document.createElement("div");
+      card.className = "sb-item" + (isActive ? " active" : "");
+      card.innerHTML = `
+        <span class="wp-dot" style="background:var(--prim)"></span>
+        <div class="sb-item-main">
+          <div class="sb-item-title">${locText(wg.title)}</div>
+          <div class="sb-item-meta">
+            <span class="tag-pill tag-webgl">${tr("webglBadge")}</span>
+            <span class="tag-pill">${wg.badge}</span>
+          </div>
+        </div>
+      `;
+      card.addEventListener("click", () => {
+        state.mode = "cosmos";
+        state.selectedCosmosId = "webgl-lab";
+        syncChrome();
+        renderCosmos();
+        renderInspector();
+      });
+      webglEl.appendChild(card);
+    }
+  }
+
+  function renderToolbars() {
+    const left = document.getElementById("toolbar-left");
+    const right = document.getElementById("toolbar-right");
+    left.innerHTML = "";
+    right.innerHTML = "";
+
+    if (state.mode === "cosmos") {
+      const wpBtns = [
+        ["ALL", tr("allWPs")],
+        ["PRE", tr("epochPre")],
+        ["BREAK", tr("epochBreak")],
+        ["POST", tr("epochPost")]
+      ];
+      for (const [wid, label] of wpBtns) {
+        const b = document.createElement("button");
+        b.className = "layout-tab" + (state.wpFilter === wid ? " active" : "");
+        b.textContent = label;
+        b.addEventListener("click", () => { state.wpFilter = wid; renderToolbars(); renderCosmos(); });
+        left.appendChild(b);
+      }
+      const bLin = document.createElement("button");
+      bLin.className = "pill-btn" + (state.showLineage ? " active" : "");
+      bLin.textContent = "⟲ " + tr("lineageFlow");
+      bLin.addEventListener("click", () => { state.showLineage = !state.showLineage; renderToolbars(); renderCosmos(); });
+      right.appendChild(bLin);
+
+      const bCross = document.createElement("button");
+      bCross.className = "pill-btn" + (state.showCrossLinks ? " active" : "");
+      bCross.textContent = tr("crossLinks");
+      bCross.addEventListener("click", () => { state.showCrossLinks = !state.showCrossLinks; renderToolbars(); renderCosmos(); });
+      right.appendChild(bCross);
+    } else if (state.mode === "model") {
+      const back = document.createElement("button");
+      back.className = "pill-btn";
+      back.textContent = tr("backCosmos");
+      back.addEventListener("click", openCosmos);
+      left.appendChild(back);
+
+      const layouts = [
+        ["radial", tr("layoutRadial")], ["circular", tr("layoutCircular")],
+        ["phase", tr("layoutPhase")], ["tree", tr("layoutTree")], ["inheritance", tr("layoutInherit")]
+      ];
+      for (const [lid, label] of layouts) {
+        const b = document.createElement("button");
+        b.className = "layout-tab" + (state.layout === lid ? " active" : "");
+        b.textContent = label;
+        b.addEventListener("click", () => { state.layout = lid; renderToolbars(); transitionModelLayout(true); });
+        left.appendChild(b);
+      }
+
+      // Phase / Step switch + Diff (for multi-phase or multi-step models)
+      const model = getActiveModel();
+      const phase = getPhase();
+      const phaseKeys = model.phase_order || Object.keys(model.phases);
+      if (phaseKeys.length > 1) {
+        const pSeg = document.createElement("div");
+        pSeg.className = "seg-group";
+        for (const pk of phaseKeys) {
+          const po = model.phases[pk];
+          const sb = document.createElement("button");
+          sb.className = "seg-btn" + (state.phaseKey === pk ? " active" : "");
+          sb.textContent = phaseKeys.length === 2 ? `${po.label} (0–${po.frame_end}f)` : po.label;
+          sb.addEventListener("click", () => { state.phaseKey = pk; state.frame = (po && po.frame_start) || 0; updateTimelineUI(); renderToolbars(); transitionModelLayout(true); renderInspector(); });
+          pSeg.appendChild(sb);
+        }
+        right.appendChild(pSeg);
+      }
+
+      const bCtrl = document.createElement("label");
+      bCtrl.id = "bundle-ctrl";
+      bCtrl.className = "bundle-ctrl" + (state.layout === "circular" ? " visible" : "");
+      bCtrl.innerHTML = `<span>${tr("bundling")}</span><input type="range" id="bundle-slider" min="0" max="0.95" step="0.05" value="${state.bundleStrength}" /><span>${state.bundleStrength.toFixed(2)}</span>`;
+      bCtrl.querySelector("input").addEventListener("input", e => {
+        state.bundleStrength = parseFloat(e.target.value);
+        bCtrl.querySelectorAll("span")[1].textContent = state.bundleStrength.toFixed(2);
+        drawModelFrame(state.animPos, currentLayoutMeta);
+      });
+      right.appendChild(bCtrl);
+
+      const hasUI = (phase.counts && phase.counts.ui_controls > 0);
+      const hasFingers = phase.nodes.some(n => isFoldableFinger(n));
+      const toggles = [
+        ["showParent", tr("togParent"), () => drawModelFrame(state.animPos, currentLayoutMeta)],
+        ["showExt", tr("togExt"), () => drawModelFrame(state.animPos, currentLayoutMeta)]
+      ];
+      if (hasUI) toggles.push(["showUI", tr("togUI"), () => transitionModelLayout(true)]);
+      if (hasFingers) toggles.push(["foldHands", tr("togFoldHands"), () => transitionModelLayout(true)]);
+      toggles.push(["showLabels", tr("togLabels"), () => drawModelFrame(state.animPos, currentLayoutMeta)]);
+      for (const [prop, label, cb] of toggles) {
+        const tb = document.createElement("button");
+        tb.className = "pill-btn" + (state[prop] ? " active" : "");
+        tb.textContent = label;
+        tb.addEventListener("click", () => { state[prop] = !state[prop]; renderToolbars(); cb(); });
+        right.appendChild(tb);
+      }
+
+      if (phaseKeys.length > 1) {
+        const bDiff = document.createElement("button");
+        bDiff.className = "pill-btn" + (state.diffHighlight ? " diff-active" : "");
+        bDiff.textContent = "⚡ " + tr("phaseDiff");
+        bDiff.addEventListener("click", () => { state.diffHighlight = !state.diffHighlight; renderToolbars(); drawModelFrame(state.animPos, currentLayoutMeta); });
+        right.appendChild(bDiff);
+      }
+    } else if (state.mode === "formula") {
+      const back = document.createElement("button");
+      back.className = "pill-btn";
+      back.textContent = tr("backCosmos");
+      back.addEventListener("click", openCosmos);
+      left.appendChild(back);
+
+      for (const [fid, fObj] of Object.entries(FORMULAS)) {
+        const b = document.createElement("button");
+        b.className = "layout-tab" + (state.activeFormulaId === fid ? " active" : "");
+        b.textContent = locText(fObj.title);
+        b.addEventListener("click", () => openFormula(fid));
+        left.appendChild(b);
+      }
+
+      const vSeg = document.createElement("div");
+      vSeg.className = "seg-group";
+      for (const [vk, vl] of [["kinematic", tr("kinematicView")], ["graph", tr("boneGraphView")]]) {
+        const sb = document.createElement("button");
+        sb.className = "seg-btn" + (state.formulaView === vk ? " active" : "");
+        sb.textContent = vl;
+        sb.addEventListener("click", () => { state.formulaView = vk; renderToolbars(); renderFormulaView(); });
+        vSeg.appendChild(sb);
+      }
+      right.appendChild(vSeg);
+
+      if (state.formulaView === "kinematic") {
+        const br = document.createElement("button");
+        br.className = "pill-btn" + (state.showRestTemplate ? " active" : "");
+        br.textContent = tr("restTemplate");
+        br.addEventListener("click", () => { state.showRestTemplate = !state.showRestTemplate; renderToolbars(); renderFormulaView(); });
+        right.appendChild(br);
+
+        const bt = document.createElement("button");
+        bt.className = "pill-btn" + (state.showTrails ? " active" : "");
+        bt.textContent = tr("trails");
+        bt.addEventListener("click", () => { state.showTrails = !state.showTrails; renderToolbars(); renderFormulaView(); });
+        right.appendChild(bt);
+      }
+      const bl = document.createElement("button");
+      bl.className = "pill-btn" + (state.showLabels ? " active" : "");
+      bl.textContent = tr("togLabels");
+      bl.addEventListener("click", () => { state.showLabels = !state.showLabels; renderToolbars(); renderFormulaView(); });
+      right.appendChild(bl);
+    }
+
+    // Export SVG & JSON IR buttons
+    const bSvg = document.createElement("button");
+    bSvg.className = "pill-btn";
+    bSvg.textContent = tr("svgExport");
+    bSvg.addEventListener("click", exportSVG);
+    right.appendChild(bSvg);
+
+    const bJson = document.createElement("button");
+    bJson.className = "pill-btn";
+    bJson.textContent = tr("jsonIr");
+    bJson.addEventListener("click", openJsonModal);
+    right.appendChild(bJson);
+  }
+
+  function buildSparklineSVG(node, frame) {
+    const p = node.params;
+    const pts = [{ frame: p.frame_start, angle_deg: p.start_deg }, ...(p.mid_keyframes || []), { frame: p.frame_end, angle_deg: p.end_deg }].sort((a, b) => a.frame - b.frame);
+    const W = 296, H = 74, padX = 12, padY = 10, minF = p.frame_start, maxF = Math.max(p.frame_end, p.frame_start + 1);
+    const ys = pts.map(k => k.angle_deg); let minY = Math.min(...ys), maxY = Math.max(...ys);
+    if (Math.abs(maxY - minY) < 1e-4) { minY -= 10; maxY += 10; }
+    const sx = f => padX + ((f - minF) / (maxF - minF)) * (W - padX * 2);
+    const sy = v => H - padY - ((v - minY) / (maxY - minY)) * (H - padY * 2);
+    const poly = pts.map(k => `${sx(k.frame).toFixed(1)},${sy(k.angle_deg).toFixed(1)}`).join(" ");
+    const curX = sx(frame).toFixed(1), curY = sy(evalCrankAngle(node, frame)).toFixed(1);
+    const dots = pts.map((k, i) => {
+      const isMid = i > 0 && i < pts.length - 1;
+      return `<circle cx="${sx(k.frame).toFixed(1)}" cy="${sy(k.angle_deg).toFixed(1)}" r="${isMid ? 4 : 3}" fill="${isMid ? "var(--col-diff)" : "var(--prim)"}" />`;
+    }).join("");
+    return `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" style="display:block; background:var(--surface); border:1px solid var(--card-bdr); border-radius:7px;"><polyline points="${poly}" fill="none" stroke="var(--prim)" stroke-width="2" /><line x1="${curX}" y1="4" x2="${curX}" y2="${H - 4}" stroke="var(--fg-muted)" stroke-dasharray="3 2" stroke-width="1.2" />${dots}<circle cx="${curX}" cy="${curY}" r="3.5" fill="var(--fg)" /></svg>`;
+  }
+
+  function extractYoutubeId(model) {
+    if (!model) return null;
+    if (model.youtube_id) return model.youtube_id;
+    const u = model.video_url || "";
+    const m = u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([A-Za-z0-9_-]{11})/);
+    return m ? m[1] : null;
+  }
+
+  function escapeAttr(str) {
+    return String(str || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
+  function canEmbedYoutube() {
+    try {
+      return (window.location.protocol === "http:" || window.location.protocol === "https:") && window.location.origin !== "null";
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function buildYoutubeCardHtml(model) {
+    const ytId = extractYoutubeId(model);
+    if (!ytId) return "";
+    const title = escapeAttr(`${model.id || ""} ${locText(model.title)}`);
+    const playerHtml = canEmbedYoutube()
+      ? `<div class="yt-wrap"><iframe src="https://www.youtube.com/embed/${ytId}?rel=0" title="${title}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>`
+      : `<a class="yt-poster" href="https://youtu.be/${ytId}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${ytId}/hqdefault.jpg" alt="${title}" loading="lazy" /><span class="yt-play-btn" aria-hidden="true">▶</span></a><div class="insp-sub yt-note">${tr("ytFileNote")}</div>`;
+    return `
+      <div class="insp-card">
+        <div class="sec-head">${tr("videoEmbedTitle")}</div>
+        ${playerHtml}
+        <div class="link-row">
+          <a class="ext-link" href="https://youtu.be/${ytId}" target="_blank" rel="noopener">▶ ${tr("openYoutube")}</a>
+        </div>
+      </div>
+    `;
+  }
+
+  function buildMathProofCardHtml(f) {
+    if (!f || !f.math_proof || !f.math_proof.primary) return "";
+    const mp = f.math_proof;
+    const renderEntry = (entry, isPrimary) => {
+      if (!entry) return "";
+      const title = escapeAttr(locText(entry.title));
+      const thumbHtml = isPrimary && entry.img
+        ? `<img src="${escapeAttr(entry.img)}" alt="${title}" loading="lazy" data-zoom-src="${escapeAttr(entry.img)}" data-zoom-cap="${title}" style="width:100%; border-radius:7px; border:1px solid var(--card-bdr); cursor:zoom-in; display:block; margin:6px 0 8px; background:#ffffff;" />`
+        : "";
+      return `
+        <div style="${isPrimary ? "" : "margin-top:10px; padding-top:8px; border-top:1px solid var(--card-bdr);"}">
+          <div class="insp-sub" style="font-weight:700; color:var(--fg); margin-bottom:4px;">${title}</div>
+          ${thumbHtml}
+          <div class="link-row">
+            ${entry.img ? `<button class="pill-btn" data-zoom-src="${escapeAttr(entry.img)}" data-zoom-cap="${title}">${escapeAttr(tr("viewFormulaImg"))}</button>` : ""}
+            ${entry.pdf ? `<a class="ext-link" href="${escapeAttr(entry.pdf)}" target="_blank" rel="noopener">${escapeAttr(tr("openPdfProof"))}</a>` : ""}
+            ${entry.geogebra_url ? `<a class="ext-link" href="${escapeAttr(entry.geogebra_url)}" target="_blank" rel="noopener">${escapeAttr(tr("openGeogebra"))}</a>` : ""}
+          </div>
+        </div>
+      `;
+    };
+    return `
+      <div class="insp-card" id="insp-math-proof">
+        <div class="sec-head">${escapeAttr(tr("mathProofTitle"))}</div>
+        ${renderEntry(mp.primary, true)}
+        ${mp.secondary ? renderEntry(mp.secondary, false) : ""}
+        ${mp.silver_ratio_note ? `<div class="insp-sub" style="margin-top:8px; font-size:11px; line-height:1.4;">${escapeAttr(locText(mp.silver_ratio_note))}</div>` : ""}
+      </div>
+    `;
+  }
+
+  function renderInspector() {
+    const el = document.getElementById("inspector-content");
+
+    if (state.mode === "cosmos") {
+      if (state.selectedCosmosId === "webgl-lab" && CATALOG.webgl_lab) {
+        const wg = CATALOG.webgl_lab;
+        el.innerHTML = `
+          <div class="insp-card">
+            <div class="sec-head">${tr("webglFolder")} · ${wg.badge}</div>
+            <div class="insp-title">${locText(wg.title)}</div>
+            <div class="insp-sub" style="margin-top:6px;">${locText(wg.desc)}</div>
+            <div class="link-row">
+              <a class="ext-link" href="${wg.turbulence_url}" target="_blank" rel="noopener">${tr("openTurbulence")}</a>
+            </div>
+          </div>
+          <div class="insp-card">
+            <div class="sec-head">${tr("roadmapTitle")}</div>
+            ${wg.roadmap.map(r => `<div class="conn-item" style="cursor:default;"><span class="conn-main" style="white-space:normal;">${locText(r.title)}</span><span class="conn-meta">${r.phase}</span></div>`).join("")}
+            <button class="primary-cta" id="cta-webgl-formula">${tr("launchFormula")} (J=20)</button>
+          </div>
+          ${buildYoutubeCardHtml(wg)}
+        `;
+        document.getElementById("cta-webgl-formula").addEventListener("click", () => openFormula("formula-octagonal"));
+        return;
+      }
+
+      const selM = CATALOG.models.find(m => m.id === state.selectedCosmosId);
+      const selF = CATALOG.pinned_formulas.find(f => f.id === state.selectedCosmosId);
+      const selW = CATALOG.work_plans.find(w => w.id === state.selectedCosmosId);
+
+      if (selM) {
+        const wp = CATALOG.work_plans.find(w => w.id === selM.wp);
+        const ctaBtn = MODELS[selM.id]
+          ? `<button class="primary-cta" id="cta-open-model">${tr("launchViewer")}</button>`
+          : (selM.formula_target ? `<button class="primary-cta" id="cta-open-mformula">${tr("launchFormula")}</button>` : "");
+        el.innerHTML = `
+          <div class="insp-card">
+            <div class="sec-head">${selM.task} · ${wp ? locText(wp.title) : selM.wp}</div>
+            <div class="insp-title">${locText(selM.title)}</div>
+            <div class="insp-sub" style="margin-top:6px;">${locText(selM.desc)}</div>
+            <div class="kv-grid">
+              <div class="kv-cell"><div class="kv-label">${tr("nodesCount")}</div><div class="kv-val">${selM.node_count}</div></div>
+              <div class="kv-cell"><div class="kv-label">${tr("extCount")}</div><div class="kv-val">${selM.constraint_count}</div></div>
+              <div class="kv-cell"><div class="kv-label">${tr("yearLabel")}</div><div class="kv-val">${selM.updated_at}</div></div>
+            </div>
+            ${ctaBtn}
+            <div class="link-row">
+              ${selM.github_url ? `<a class="ext-link" href="${selM.github_url}" target="_blank" rel="noopener">${tr("openGithub")}</a>` : ""}
+              ${(!selM.youtube_id && selM.video_url) ? `<a class="ext-link" href="${selM.video_url}" target="_blank" rel="noopener">${tr("watchVideo")}</a>` : ""}
+            </div>
+          </div>
+          ${buildYoutubeCardHtml(selM)}
+        `;
+        const bMod = document.getElementById("cta-open-model");
+        if (bMod) bMod.addEventListener("click", () => openModel(selM.id));
+        const bFrm = document.getElementById("cta-open-mformula");
+        if (bFrm) bFrm.addEventListener("click", () => openFormula(selM.formula_target));
+        return;
+      }
+
+      if (selF) {
+        const usedModels = CATALOG.models.filter(m => selF.resonates_with.includes("all") || selF.resonates_with.includes(m.id) || selF.resonates_with.includes(m.wp) || (m.formulas || []).includes(selF.id));
+        const hasDoc = !!(selF.doc_id && DOCUMENTS[selF.doc_id]);
+        el.innerHTML = `
+          <div class="insp-card">
+            <div class="sec-head">${tr("pinnedFolder")} · ${selF.badge}</div>
+            <div class="insp-title">${locText(selF.title)}</div>
+            <div class="insp-sub" style="margin-top:6px;">${locText(selF.desc)}</div>
+            ${selF.quote ? `<div class="quote-box">${locText(selF.quote)}</div>` : ""}
+            ${hasDoc ? `<button class="primary-cta" id="cta-open-doc">${tr("readDocument")}</button>` : ""}
+            ${selF.status === "interactive" ? `<button class="primary-cta" id="cta-open-formula">${tr("launchFormula")}</button>` : ""}
+            ${selF.id === "fundamental-theorem" ? `<button class="pill-btn" id="cta-thm-oct" style="width:100%; justify-content:center; margin-top:7px;">${tr("launchFormula")} (J=20)</button>` : ""}
+          </div>
+          <div class="insp-card">
+            <div class="sec-head">${tr("usedByModels")} (${usedModels.length})</div>
+            ${usedModels.map(m => `<div class="conn-item" data-cmodel="${m.id}"><span class="conn-main">${m.id} · ${locText(m.title)}</span><span class="conn-meta">${m.wp}</span></div>`).join("")}
+          </div>
+          ${buildYoutubeCardHtml(selF)}
+        `;
+        const bDoc = document.getElementById("cta-open-doc");
+        if (bDoc) bDoc.addEventListener("click", () => openDocumentModal(selF.doc_id));
+        const btn = document.getElementById("cta-open-formula");
+        if (btn) btn.addEventListener("click", () => openFormula(selF.id));
+        const btnThm = document.getElementById("cta-thm-oct");
+        if (btnThm) btnThm.addEventListener("click", () => openFormula("formula-octagonal"));
+        el.querySelectorAll("[data-cmodel]").forEach(item => item.addEventListener("click", () => {
+          const id = item.dataset.cmodel;
+          const m = CATALOG.models.find(x => x.id === id);
+          if (m && MODELS[m.id]) openModel(id);
+          else if (m && m.formula_target) openFormula(m.formula_target);
+          else { state.selectedCosmosId = id; renderInspector(); renderCosmos(); }
+        }));
+        return;
+      }
+
+      if (selW) {
+        const wModels = CATALOG.models.filter(m => m.wp === selW.id);
+        el.innerHTML = `
+          <div class="insp-card">
+            <div class="sec-head">${selW.code} · ${selW.epoch.toUpperCase()}</div>
+            <div class="insp-title">${locText(selW.title)}</div>
+            <div class="insp-sub" style="margin-top:6px;">${locText(selW.desc)}</div>
+            ${selW.has_github ? `<div class="link-row"><a class="ext-link" href="${selW.repo_url}" target="_blank" rel="noopener">${tr("openGithub")}</a></div>` : ""}
+          </div>
+          <div class="insp-card">
+            <div class="sec-head">${tr("modelsFolder")} (${wModels.length})</div>
+            ${wModels.map(m => `<div class="conn-item" data-cmodel="${m.id}"><span class="conn-main">${m.id} · ${locText(m.title)}</span><span class="conn-meta">${m.updated_at}</span></div>`).join("")}
+          </div>
+        `;
+        el.querySelectorAll("[data-cmodel]").forEach(item => item.addEventListener("click", () => {
+          const id = item.dataset.cmodel;
+          const m = CATALOG.models.find(x => x.id === id);
+          if (m && MODELS[m.id]) openModel(id);
+          else if (m && m.formula_target) openFormula(m.formula_target);
+          else { state.selectedCosmosId = id; renderInspector(); renderCosmos(); }
+        }));
+        return;
+      }
+
+      el.innerHTML = `
+        <div class="insp-card">
+          <div class="sec-head">${tr("summaryCosmos")}</div>
+          <div class="kv-grid">
+            <div class="kv-cell"><div class="kv-label">Work Plans</div><div class="kv-val">${CATALOG.work_plans.length}</div></div>
+            <div class="kv-cell"><div class="kv-label">Tasks</div><div class="kv-val">${CATALOG.models.length}</div></div>
+            <div class="kv-cell"><div class="kv-label">Foundations</div><div class="kv-val">${CATALOG.pinned_formulas.length}</div></div>
+          </div>
+          <button class="primary-cta" id="cta-open-ds">${tr("launchViewer")} (2.10.1.3)</button>
+          <button class="pill-btn" id="cta-open-oct" style="width:100%; justify-content:center; margin-top:7px;">${tr("launchFormula")} (J=20)</button>
+          <button class="pill-btn" id="cta-open-thm" style="width:100%; justify-content:center; margin-top:6px;">${tr("theoremBadge")}</button>
+        </div>
+        <div class="insp-card">
+          <div class="sec-head">${tr("discoveryArcTitle")}</div>
+          <div class="insp-sub" style="line-height:1.5;">${tr("discoveryArcSummary")}</div>
+        </div>
+        <div class="insp-card">
+          <div class="sec-head">Work Plans (WP1 – WP10)</div>
+          ${CATALOG.work_plans.map(w => `<div class="conn-item" data-cwp="${w.id}"><span class="conn-main" style="display:flex; align-items:center; gap:7px;"><span class="legend-dot" style="background:${w.color}"></span><span>${locText(w.title)}</span></span><span class="conn-meta">${w.code}</span></div>`).join("")}
+        </div>
+      `;
+      document.getElementById("cta-open-ds").addEventListener("click", () => openModel("2.10.1.3"));
+      document.getElementById("cta-open-oct").addEventListener("click", () => openFormula("formula-octagonal"));
+      document.getElementById("cta-open-thm").addEventListener("click", () => { state.selectedCosmosId = "fundamental-theorem"; renderInspector(); renderCosmos(); });
+      el.querySelectorAll("[data-cwp]").forEach(item => item.addEventListener("click", () => { state.selectedCosmosId = item.dataset.cwp; renderInspector(); renderCosmos(); }));
+      return;
+    }
+
+    if (state.mode === "formula") {
+      const f = FORMULAS[state.activeFormulaId];
+      const pose = solveFormulaPose(f, state.formulaDeg);
+      el.innerHTML = `
+        <div class="insp-card">
+          <div class="sec-head">${tr("summaryFormula")}</div>
+          <div class="insp-title">${locText(f.title)}</div>
+          <div class="insp-sub">${locText(f.subtitle)}</div>
+          <div class="kv-grid">
+            <div class="kv-cell"><div class="kv-label">Stages J</div><div class="kv-val">${f.J}</div></div>
+            <div class="kv-cell"><div class="kv-label">Step</div><div class="kv-val">${f.step_deg}°</div></div>
+            <div class="kv-cell"><div class="kv-label">Crank θ</div><div class="kv-val" style="color:var(--prim)">${state.formulaDeg.toFixed(1)}°</div></div>
+            <div class="kv-cell"><div class="kv-label">B</div><div class="kv-val">${f.constants.B.toFixed(2)}</div></div>
+            <div class="kv-cell"><div class="kv-label">C</div><div class="kv-val">${f.constants.C.toFixed(2)}</div></div>
+            <div class="kv-cell"><div class="kv-label">E</div><div class="kv-val">${f.constants.E.toFixed(2)}</div></div>
+          </div>
+        </div>
+        <div class="insp-card">
+          <div class="sec-head">Live γ(n) Tip Coordinates</div>
+          ${Object.entries(pose.y).map(([k, pt]) => `<div class="conn-item"><span class="conn-main">y[${k}]</span><span class="conn-meta">(${pt[0].toFixed(2)}, ${pt[1].toFixed(2)})</span></div>`).join("")}
+        </div>
+        ${buildMathProofCardHtml(f)}
+        ${buildYoutubeCardHtml(f)}
+      `;
+      el.querySelectorAll("[data-zoom-src]").forEach(node => node.addEventListener("click", () => {
+        const lb = document.getElementById("img-lightbox");
+        document.getElementById("img-lightbox-img").src = node.dataset.zoomSrc;
+        document.getElementById("img-lightbox-cap").textContent = node.dataset.zoomCap || "";
+        lb.classList.add("open");
+      }));
+      return;
+    }
+
+    // Model Mode Inspector
+    const model = getActiveModel(), phase = getPhase();
+    if (state.selectedEdgeId) {
+      const edge = phase.edges.find(e => e.id === state.selectedEdgeId);
+      if (edge) {
+        let extra = "";
+        if (edge.edge_kind === "parent_bone") {
+          extra = `<div class="kv-grid"><div class="kv-cell"><div class="kv-label">Bone</div><div class="kv-val">${edge.source_bone}</div></div><div class="kv-cell"><div class="kv-label">Type</div><div class="kv-val">PARENT</div></div><div class="kv-cell"><div class="kv-label">Target</div><div class="kv-val">${edge.target_bone}</div></div></div><div class="insp-sub" style="margin-top:8px;">Offset: [${(edge.local_offset || []).join(", ")}]</div><div class="insp-sub">Rot (deg): [${(edge.local_rot_deg || []).join(", ")}]</div>`;
+        } else if (edge.edge_kind === "ui_driver") {
+          const uiInf = evalUIInfluence(phase, state.frame);
+          extra = `<div class="kv-grid"><div class="kv-cell"><div class="kv-label">Bone</div><div class="kv-val">${edge.target_bone}</div></div><div class="kv-cell"><div class="kv-label">Constraint</div><div class="kv-val">${edge.target_constraint}</div></div><div class="kv-cell"><div class="kv-label">Influence</div><div class="kv-val">${uiInf.influence.toFixed(3)}</div></div></div><div class="insp-sub" style="margin-top:8px; font-family:monospace;">Expr: ${edge.expression}</div>`;
+        } else {
+          extra = `<div class="kv-grid"><div class="kv-cell"><div class="kv-label">Owner</div><div class="kv-val">${edge.source_bone}</div></div><div class="kv-cell"><div class="kv-label">Target</div><div class="kv-val">${edge.target_bone || "-"}</div></div><div class="kv-cell"><div class="kv-label">Influence</div><div class="kv-val">${edge.influence}</div></div></div>${edge.pole_target ? `<div class="insp-sub" style="margin-top:8px;">Pole: ${edge.pole_target} [${edge.pole_subtarget}] (${edge.pole_angle_deg}°)</div>` : ""}`;
+        }
+        el.innerHTML = `<div class="insp-card"><div class="sec-head">${tr("edgeInspector")}</div><div class="insp-title">${edge.name} (${edge.type})</div><div class="insp-sub">${edge.source} ➔ ${edge.target}</div>${extra}<div style="margin-top:10px; display:flex; gap:6px;"><button class="pill-btn" data-jump="${edge.source}">${tr("jumpSource")}</button><button class="pill-btn" data-jump="${edge.target}">${tr("jumpTarget")}</button></div></div>`;
+        el.querySelectorAll("[data-jump]").forEach(btn => btn.addEventListener("click", () => { state.selectedNodeId = btn.dataset.jump; state.selectedEdgeId = null; renderInspector(); drawModelFrame(state.animPos, currentLayoutMeta); }));
+        return;
+      }
+    }
+
+    if (state.selectedNodeId) {
+      const node = phase.nodes.find(n => n.id === state.selectedNodeId);
+      if (node) {
+        const diff = getActiveDiffMap(model)[node.id] || {}, p = node.params, liveTheta = evalCrankAngle(node, state.frame);
+        const parentEdges = phase.edges.filter(e => e.edge_kind === "parent_bone" && e.target === node.id);
+        const childEdges = phase.edges.filter(e => e.edge_kind === "parent_bone" && e.source === node.id);
+        const extOut = phase.edges.filter(e => e.edge_kind !== "parent_bone" && e.source === node.id);
+        const extIn = phase.edges.filter(e => e.edge_kind !== "parent_bone" && e.target === node.id);
+        const diffBadges = (diff.summary_tags || []).map(t => `<span class="badge" style="border-color:var(--col-diff); color:var(--col-diff);">${t}</span>`).join("");
+        let connHtml = "";
+        for (const e of parentEdges) connHtml += `<div class="conn-item" data-jump="${e.source}"><span class="conn-main">⬆ ${e.source}</span><span class="conn-meta">[${e.source_bone}]</span></div>`;
+        for (const e of childEdges) connHtml += `<div class="conn-item" data-jump="${e.target}"><span class="conn-main">⬇ ${e.target}</span><span class="conn-meta">[${e.source_bone}]</span></div>`;
+        for (const e of extOut) connHtml += `<div class="conn-item" data-jump="${e.target}"><span class="conn-main">↗ ${e.type}: ${e.target}</span><span class="conn-meta">${e.source_bone}→${e.target_bone}</span></div>`;
+        for (const e of extIn) connHtml += `<div class="conn-item" data-jump="${e.source}"><span class="conn-main">↙ ${e.type}: ${e.source}</span><span class="conn-meta">${e.source_bone}→${e.target_bone}</span></div>`;
+        const bonesHtml = node.internal.bones.map(b => `<span class="bone-chip ${b === "a1b1" ? "crank" : ""}">${b}</span>`).join("");
+
+        el.innerHTML = `<div class="insp-card"><div class="insp-title">${node.id}</div><div class="insp-sub">class <strong>${node.class_name}</strong>(${node.base_class}) · <code>${node.var_name}</code></div><div class="badge-row"><span class="badge" style="border-color:${CATEGORY_COLORS[node.formula_category]}">${node.formula_category}</span><span class="badge">Helicity: ${node.helicity}</span>${node.is_guide ? `<span class="badge">Guide</span>` : ""}${diffBadges}</div><div class="kv-grid"><div class="kv-cell"><div class="kv-label">Scale A</div><div class="kv-val">${p.A.toFixed(4)}</div></div><div class="kv-cell"><div class="kv-label">Pivot P/A</div><div class="kv-val">${p.P_over_A.toFixed(3)}</div></div><div class="kv-cell"><div class="kv-label">Factor</div><div class="kv-val">${node.joint_link_scale_factor}</div></div><div class="kv-cell"><div class="kv-label">Start°</div><div class="kv-val">${p.start_deg}°</div></div><div class="kv-cell"><div class="kv-label">End°</div><div class="kv-val">${p.end_deg}°</div></div><div class="kv-cell"><div class="kv-label">Live θ(f)</div><div class="kv-val" style="color:var(--prim)">${liveTheta.toFixed(1)}°</div></div></div></div><div class="insp-card"><div class="sec-head">${tr("crankFCurve")}</div>${buildSparklineSVG(node, state.frame)}${p.mid_keyframes.length ? `<div class="insp-sub" style="margin-top:5px;">Mid-KF: ${p.mid_keyframes.map(m => `f=${m.frame} (${m.angle_deg}°)`).join(", ")}</div>` : `<div class="insp-sub" style="margin-top:5px;">${tr("pureLinear")}</div>`}</div><div class="insp-card"><div class="sec-head">${tr("internalStruct")} (${node.internal.bone_count})</div><div class="bone-chips">${bonesHtml}</div></div><div class="insp-card"><div class="sec-head">${tr("connections")} (${parentEdges.length + childEdges.length + extOut.length + extIn.length})</div>${connHtml || '<div class="insp-sub">-</div>'}</div>`;
+        el.querySelectorAll("[data-jump]").forEach(btn => btn.addEventListener("click", () => { state.selectedNodeId = btn.dataset.jump; state.selectedEdgeId = null; renderInspector(); drawModelFrame(state.animPos, currentLayoutMeta); }));
+        return;
+      }
+    }
+
+    const c = phase.counts;
+    const catModel = CATALOG.models.find(m => m.id === state.activeModelId);
+    el.innerHTML = `<div class="insp-card"><div class="sec-head">${tr("summaryModel")} — ${phase.label} (${phase.model_id})</div><div class="kv-grid"><div class="kv-cell"><div class="kv-label">${tr("nodesCount")}</div><div class="kv-val">${c.movement_rigs}</div></div><div class="kv-cell"><div class="kv-label">${tr("rootsCount")}</div><div class="kv-val">${c.movement_roots}</div></div><div class="kv-cell"><div class="kv-label">${tr("parentCount")}</div><div class="kv-val">${c.parent_bone_edges}</div></div><div class="kv-cell"><div class="kv-label">${tr("extCount")}</div><div class="kv-val">${c.external_constraint_edges}</div></div><div class="kv-cell"><div class="kv-label">${tr("midCount")}</div><div class="kv-val" style="color:var(--col-diff)">${c.mid_keyframe_rigs}</div></div><div class="kv-cell"><div class="kv-label">${tr("diffCount")}</div><div class="kv-val" style="color:var(--col-diff)">${model.phase_diff.changed_node_count}</div></div></div></div><div class="insp-card"><div class="sec-head">${tr("legendNodes")}</div><div class="legend-row"><span class="legend-dot" style="background:var(--col-standard)"></span>${tr("catStandard")}</div><div class="legend-row"><span class="legend-dot" style="background:var(--col-wing)"></span>${tr("catWing")}</div><div class="legend-row"><span class="legend-dot" style="background:var(--col-limb)"></span>${tr("catLimb")}</div><div class="legend-row"><span class="legend-dot" style="background:var(--col-guide)"></span>${tr("catGuide")}</div><div class="legend-row"><span class="legend-dot" style="background:var(--col-ui)"></span>${tr("catUI")}</div><div class="legend-row"><span class="legend-dot" style="background:var(--col-diff)"></span>${tr("catMidKf")}</div></div><div class="insp-card"><div class="sec-head">${tr("legendEdges")}</div><div class="legend-row"><span class="legend-line" style="border-color:var(--col-parent)"></span>${tr("edgeParent")}</div><div class="legend-row"><span class="legend-line" style="border-color:var(--col-ik); border-top-style:dashed"></span>${tr("edgeIK")}</div><div class="legend-row"><span class="legend-line" style="border-color:var(--col-damped); border-top-style:dashed"></span>${tr("edgeDamped")}</div><div class="legend-row"><span class="legend-line" style="border-color:var(--col-track); border-top-style:dotted"></span>${tr("edgeTrack")}</div><div class="legend-row"><span class="legend-line" style="border-color:var(--col-ui); border-top-style:dashed"></span>${tr("edgeUI")}</div></div>${catModel ? buildYoutubeCardHtml(catModel) : ""}`;
+  }
+
+  // ------------------------------------------------------------
+  // 7. Navigation, Playback & I18N Sync
+  // ------------------------------------------------------------
+  function resolveDocId(raw) {
+    if (!raw) return null;
+    const k = String(raw).toLowerCase();
+    if (k === "intro" || k === "introduction") return "introduction";
+    if (k === "anamnesis" || k === "essay" || k === "essay-anamnesis") return "essay-anamnesis";
+    if (k === "theorem" || k === "fundamental-theorem") return "fundamental-theorem";
+    return DOCUMENTS[raw] ? raw : null;
+  }
+
+  function docQueryAlias(docId) {
+    if (docId === "essay-anamnesis") return "anamnesis";
+    if (docId === "fundamental-theorem") return "theorem";
+    return docId;
+  }
+
+  function syncUrlSafe() {
+    try {
+      const url = new URL(window.location.href);
+      if (state.mode === "model" && state.activeModelId) url.searchParams.set("model", state.activeModelId);
+      else if (state.mode === "formula" && state.activeFormulaId) url.searchParams.set("model", state.activeFormulaId);
+      else url.searchParams.delete("model");
+      if (state.activeDocId) url.searchParams.set("doc", docQueryAlias(state.activeDocId));
+      else url.searchParams.delete("doc");
+      url.searchParams.set("lang", state.lang);
+      window.history.replaceState({}, "", url.toString());
+    } catch (_) {}
+  }
+
+  function buildDocActionHtml(blk) {
+    const btns = [];
+    if (blk.action_formula && FORMULAS[blk.action_formula]) {
+      btns.push(`<button class="pill-btn active" data-doc-formula="${escapeAttr(blk.action_formula)}">${escapeAttr(tr("launchFormula"))}</button>`);
+    }
+    if (blk.action_cosmos) {
+      btns.push(`<button class="pill-btn active" data-doc-cosmos="${escapeAttr(blk.action_cosmos)}">Cosmos (${escapeAttr(blk.action_cosmos)})</button>`);
+    }
+    if (blk.href) {
+      btns.push(`<a class="ext-link" href="${escapeAttr(blk.href)}" target="_blank" rel="noopener">${escapeAttr(blk.href_label || tr("openYoutube"))} ↗</a>`);
+    }
+    return btns.length ? `<div class="doc-inline-actions">${btns.join("")}</div>` : "";
+  }
+
+  function buildDocImageHtml(item) {
+    const cap = item.caption || "";
+    const actions = buildDocActionHtml(item);
+    return `
+      <figure class="doc-figure">
+        <img class="doc-img" src="${escapeAttr(item.src)}" alt="${escapeAttr(cap)}" loading="lazy" data-zoom-src="${escapeAttr(item.src)}" data-zoom-cap="${escapeAttr(cap)}" />
+        ${cap ? `<figcaption class="doc-figcaption">${escapeAttr(cap)}</figcaption>` : ""}
+        ${actions}
+      </figure>
+    `;
+  }
+
+  function buildDocYoutubeHtml(blk) {
+    const cap = blk.caption || tr("videoEmbedTitle");
+    if (blk.playlist_id) {
+      const plUrl = `https://www.youtube.com/playlist?list=${blk.playlist_id}`;
+      if (canEmbedYoutube()) {
+        return `
+          <div class="insp-card" style="margin:12px 0;">
+            <div class="sec-head">${escapeAttr(cap)}</div>
+            <div class="yt-wrap"><iframe src="https://www.youtube.com/embed/videoseries?list=${escapeAttr(blk.playlist_id)}" title="${escapeAttr(cap)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+            <div class="link-row"><a class="ext-link" href="${escapeAttr(plUrl)}" target="_blank" rel="noopener">▶ ${escapeAttr(tr("openYoutube"))}</a></div>
+          </div>
+        `;
+      }
+      return `
+        <div class="doc-link-card">
+          <div class="doc-link-main"><span class="tag-pill tag-live">YOUTUBE</span><span>${escapeAttr(cap)}</span></div>
+          <a class="ext-link" href="${escapeAttr(plUrl)}" target="_blank" rel="noopener">▶ ${escapeAttr(tr("openYoutube"))} ↗</a>
+        </div>
+      `;
+    }
+    const vid = blk.video_id;
+    if (!vid) return "";
+    const startQ = blk.start ? `?t=${blk.start}` : "";
+    const startEmb = blk.start ? `&start=${blk.start}` : "";
+    const ytUrl = `https://youtu.be/${vid}${startQ}`;
+    const playerHtml = canEmbedYoutube()
+      ? `<div class="yt-wrap"><iframe src="https://www.youtube.com/embed/${escapeAttr(vid)}?rel=0${startEmb}" title="${escapeAttr(cap)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>`
+      : `<a class="yt-poster" href="${escapeAttr(ytUrl)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${escapeAttr(vid)}/hqdefault.jpg" alt="${escapeAttr(cap)}" loading="lazy" /><span class="yt-play-btn" aria-hidden="true">▶</span></a><div class="insp-sub yt-note">${escapeAttr(tr("ytFileNote"))}</div>`;
+    return `
+      <div class="insp-card" style="margin:12px 0;">
+        <div class="sec-head">${escapeAttr(cap)}</div>
+        ${playerHtml}
+        <div class="link-row"><a class="ext-link" href="${escapeAttr(ytUrl)}" target="_blank" rel="noopener">▶ ${escapeAttr(tr("openYoutube"))}</a></div>
+      </div>
+    `;
+  }
+
+  function renderDocumentModal() {
+    const doc = state.activeDocId ? DOCUMENTS[state.activeDocId] : null;
+    const dModal = document.getElementById("doc-modal");
+    if (!doc || !dModal) return;
+    document.getElementById("doc-modal-title").textContent = locText(doc.title);
+    document.getElementById("btn-doc-print").textContent = tr("printPdf");
+    document.getElementById("btn-doc-close").textContent = tr("close");
+    document.querySelectorAll("#doc-lang-switch .seg-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === state.lang));
+
+    const chapters = doc.chapters || [];
+    let ch = chapters.find(c => c.id === state.activeDocChapterId) || chapters[0];
+    if (!ch) return;
+    state.activeDocChapterId = ch.id;
+
+    const tabsEl = document.getElementById("doc-tabs");
+    if (chapters.length > 1) {
+      tabsEl.style.display = "flex";
+      tabsEl.innerHTML = chapters.map(c => `<button class="doc-tab${c.id === ch.id ? " active" : ""}" data-ch="${c.id}">${escapeAttr(locText(c.title))}</button>`).join("");
+      tabsEl.querySelectorAll(".doc-tab").forEach(btn => btn.addEventListener("click", () => {
+        state.activeDocChapterId = btn.dataset.ch;
+        renderDocumentModal();
+      }));
+    } else {
+      tabsEl.style.display = "none";
+      tabsEl.innerHTML = "";
+    }
+
+    const blocks = (ch.blocks && (ch.blocks[state.lang] || ch.blocks.en)) || [];
+    const blocksHtml = blocks.map(blk => {
+      if (blk.type === "h2") return `<h2 class="doc-h2">${escapeAttr(blk.text)}</h2>`;
+      if (blk.type === "h3") return `<h3 class="doc-h3">${escapeAttr(blk.text)}</h3>`;
+      if (blk.type === "quote") return `<blockquote class="doc-quote">${escapeAttr(blk.text)}</blockquote>`;
+      if (blk.type === "ul") return `<ul class="doc-list">${(blk.items || []).map(it => `<li>${escapeAttr(it)}</li>`).join("")}</ul>`;
+      if (blk.type === "ol") return `<ol class="doc-list">${(blk.items || []).map(it => `<li>${escapeAttr(it)}</li>`).join("")}</ol>`;
+      if (blk.type === "image") return buildDocImageHtml(blk);
+      if (blk.type === "gallery") return `<div class="doc-gallery">${(blk.items || []).map(it => buildDocImageHtml(it)).join("")}</div>`;
+      if (blk.type === "youtube") return buildDocYoutubeHtml(blk);
+      if (blk.type === "link_card") {
+        const badgeCls = blk.badge === "PDF" ? "tag-theorem" : (blk.badge === "VIEWER" ? "tag-live" : "");
+        const ctrl = blk.action_cosmos
+          ? `<button class="pill-btn active" data-doc-cosmos="${escapeAttr(blk.action_cosmos)}">Cosmos ↗</button>`
+          : (blk.action_formula ? `<button class="pill-btn active" data-doc-formula="${escapeAttr(blk.action_formula)}">${escapeAttr(tr("launchFormula"))}</button>` : "");
+        const hrefBtn = blk.href ? `<a class="ext-link" href="${escapeAttr(blk.href)}" target="_blank" rel="noopener">${escapeAttr(blk.badge || "OPEN")} ↗</a>` : "";
+        return `<div class="doc-link-card"><div class="doc-link-main"><span class="tag-pill ${badgeCls}">${escapeAttr(blk.badge || "REF")}</span><span>${escapeAttr(blk.label || "")}</span></div><div style="display:flex;gap:6px;flex-wrap:wrap;">${ctrl}${hrefBtn}</div></div>`;
+      }
+      return `<p class="doc-p">${escapeAttr(blk.text)}</p>`;
+    }).join("");
+
+    const bodyEl = document.getElementById("doc-body");
+    bodyEl.innerHTML = `
+      <article class="doc-article">
+        <h1 class="doc-h1">${escapeAttr(locText(ch.title))}</h1>
+        <div class="doc-meta">
+          <span>${escapeAttr(ch.date || "")}</span>
+          <span>·</span>
+          <span>${escapeAttr(ch.author || "")}</span>
+          <span class="tag-pill">${escapeAttr(tr("docArchiveNote"))}</span>
+        </div>
+        ${blocksHtml}
+      </article>
+    `;
+    bodyEl.querySelectorAll("[data-zoom-src]").forEach(img => img.addEventListener("click", () => {
+      const lb = document.getElementById("img-lightbox");
+      document.getElementById("img-lightbox-img").src = img.dataset.zoomSrc;
+      document.getElementById("img-lightbox-cap").textContent = img.dataset.zoomCap || "";
+      lb.classList.add("open");
+    }));
+    bodyEl.querySelectorAll("[data-doc-formula]").forEach(btn => btn.addEventListener("click", () => {
+      closeDocumentModal();
+      openFormula(btn.dataset.docFormula);
+    }));
+    bodyEl.querySelectorAll("[data-doc-cosmos]").forEach(btn => btn.addEventListener("click", () => {
+      const target = btn.dataset.docCosmos;
+      closeDocumentModal();
+      openCosmos();
+      if (target && target !== "COSMOS") {
+        state.selectedCosmosId = target;
+        renderCosmos();
+        renderInspector();
+        renderSidebar();
+      }
+    }));
+    bodyEl.scrollTop = 0;
+  }
+
+  function openDocumentModal(docId, chapterId) {
+    const resolved = resolveDocId(docId);
+    if (!resolved || !DOCUMENTS[resolved]) return;
+    state.activeDocId = resolved;
+    state.activeDocChapterId = chapterId || DOCUMENTS[resolved].default_chapter || null;
+    if (state.mode === "cosmos") {
+      state.selectedCosmosId = resolved;
+      renderCosmos();
+      renderInspector();
+      renderSidebar();
+    }
+    renderDocumentModal();
+    document.getElementById("doc-modal").classList.add("open");
+    syncUrlSafe();
+  }
+
+  function closeDocumentModal() {
+    state.activeDocId = null;
+    const dModal = document.getElementById("doc-modal");
+    if (dModal) dModal.classList.remove("open");
+    syncUrlSafe();
+  }
+
+  function openCosmos() {
+    state.mode = "cosmos";
+    state.selectedNodeId = null; state.selectedEdgeId = null;
+    state.zoom = 1; state.panX = 0; state.panY = 0; applyViewportTransform();
+    syncUrlSafe();
+    syncChrome();
+    renderCosmos();
+    renderInspector();
+  }
+
+  function openModel(modelId) {
+    const m = MODELS[modelId];
+    if (!m) { openCosmos(); return; }
+    state.mode = "model";
+    state.activeModelId = modelId;
+    const keys = m.phase_order || Object.keys(m.phases);
+    state.phaseKey = m.default_phase || keys[0];
+    if (keys.length <= 1) state.diffHighlight = false;
+    state.hoverNodeId = null; state.selectedNodeId = null; state.selectedEdgeId = null;
+    const initPhase = m.phases[state.phaseKey];
+    state.frame = (initPhase && initPhase.frame_start) || 0; state.animPos = {};
+    state.zoom = 1; state.panX = 0; state.panY = 0; applyViewportTransform();
+    syncUrlSafe();
+    syncChrome();
+    transitionModelLayout(false);
+    renderInspector();
+  }
+
+  function openFormula(formulaId) {
+    state.mode = "formula";
+    state.activeFormulaId = formulaId;
+    state.zoom = 1; state.panX = 0; state.panY = 0; applyViewportTransform();
+    syncUrlSafe();
+    syncChrome();
+    renderFormulaView();
+    renderInspector();
+  }
+
+  function syncChrome() {
+    document.documentElement.lang = state.lang;
+    document.getElementById("ui-brand-title").textContent = tr("brandTitle");
+    document.getElementById("ui-brand-sub").textContent = tr("brandSub");
+    document.getElementById("btn-toggle-sidebar").textContent = tr("sidebarBtn");
+    document.getElementById("btn-toggle-insp").textContent = tr("inspectorBtn");
+    document.getElementById("btn-theme").textContent = tr("themeBtn");
+    document.getElementById("btn-zoom-reset").textContent = tr("fitBtn");
+    document.getElementById("lbl-pinned-formulas").textContent = "📌 " + tr("pinnedFolder");
+    document.getElementById("lbl-models-folder").textContent = "🕒 " + tr("modelsFolder");
+    const lblWebgl = document.getElementById("lbl-webgl-folder");
+    if (lblWebgl) lblWebgl.textContent = "🧊 " + tr("webglFolder");
+    document.getElementById("btn-sort-recent").textContent = tr("sortRecent");
+    document.getElementById("btn-sort-wp").textContent = tr("sortWP");
+    document.getElementById("btn-play").textContent = state.playing ? tr("pause") : tr("play");
+    document.getElementById("btn-copy-json").textContent = tr("copy");
+    document.getElementById("btn-dl-json").textContent = tr("download");
+    document.getElementById("btn-close-modal").textContent = tr("close");
+    document.getElementById("footer-license").textContent = tr("licenseFooter");
+    document.querySelectorAll("#lang-switch .seg-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === state.lang));
+    if (state.activeDocId) renderDocumentModal();
+
+    renderSidebar();
+    renderToolbars();
+    updateTimelineUI();
+  }
+
+  function updateTimelineUI() {
+    const slider = document.getElementById("frame-slider");
+    const tagEl = document.getElementById("ui-live-tag");
+    const valEl = document.getElementById("ui-slider-readout");
+    const readEl = document.getElementById("frame-readout");
+
+    if (state.mode === "model") {
+      const model = getActiveModel();
+      const phase = getPhase();
+      const fMin = phase.frame_start || 0;
+      slider.min = fMin;
+      slider.max = phase.frame_end;
+      if (state.frame < fMin) state.frame = fMin;
+      if (state.frame > phase.frame_end) state.frame = phase.frame_end;
+      slider.value = state.frame;
+      readEl.textContent = `f = ${state.frame.toFixed(1)} / ${phase.frame_end}`;
+      if (phase.counts && phase.counts.ui_controls > 0) {
+        const uiInf = evalUIInfluence(phase, state.frame);
+        tagEl.textContent = "UI.VoluntaryMovement";
+        valEl.textContent = `x=${uiInf.x.toFixed(2)} → Inf=${uiInf.influence.toFixed(2)}`;
+      } else {
+        tagEl.textContent = `${state.activeModelId} · ${phase.label}`;
+        valEl.textContent = `${phase.counts.movement_rigs} Nodes · ${phase.counts.external_constraint_edges} Constraints`;
+      }
+    } else {
+      slider.min = 0;
+      slider.max = 360;
+      slider.value = state.formulaDeg;
+      readEl.textContent = `θ = ${state.formulaDeg.toFixed(1)}°`;
+      tagEl.textContent = state.mode === "formula" ? (FORMULAS[state.activeFormulaId].id) : "Holistic Cosmos";
+      valEl.textContent = state.mode === "formula" ? `J=${FORMULAS[state.activeFormulaId].J}` : `${CATALOG.models.length} Tasks · ${CATALOG.work_plans.length} WPs`;
+    }
+  }
+
+  function startPlayLoop(now) {
+    if (!state.playing) return;
+    if (state.playLastTs !== null) {
+      const dt = (now - state.playLastTs) / 1000;
+      if (state.mode === "model") {
+        const phase = getPhase();
+        state.frame += dt * 36 * state.speed;
+        if (state.frame > phase.frame_end) state.frame = phase.frame_start;
+        updateTimelineUI();
+        if (state.layout === "phase") {
+          const res = computeModelLayout("phase", phase, getVisibleModelGraph().nodes);
+          state.animPos = res.pos; currentLayoutMeta = res.meta;
+        }
+        drawModelFrame(state.animPos, currentLayoutMeta);
+        if (state.selectedNodeId || state.selectedEdgeId) renderInspector();
+      } else {
+        state.formulaDeg = (state.formulaDeg + dt * 55 * state.speed) % 360;
+        updateTimelineUI();
+        if (state.mode === "formula") { renderFormulaView(); renderInspector(); }
+        else renderCosmos();
+      }
+    }
+    state.playLastTs = now;
+    requestAnimationFrame(startPlayLoop);
+  }
+
+  function exportSVG() {
+    const svgStr = '<?xml version="1.0" encoding="UTF-8"?>\n' + new XMLSerializer().serializeToString(svgEl.cloneNode(true));
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([svgStr], { type: "image/svg+xml;charset=utf-8" }));
+    a.download = `varipon_${state.mode}_${state.activeModelId || state.activeFormulaId || "cosmos"}.svg`;
+    a.click();
+  }
+
+  function getActiveIRPayload() {
+    if (state.mode === "model") return getActiveModel();
+    if (state.mode === "formula") return FORMULAS[state.activeFormulaId];
+    return CATALOG;
+  }
+
+  function openJsonModal() {
+    document.getElementById("json-modal-pre").textContent = JSON.stringify(getActiveIRPayload(), null, 2);
+    document.getElementById("json-modal").classList.add("open");
+  }
+
+  // Event Bindings
+  document.getElementById("btn-home-badge").addEventListener("click", openCosmos);
+  document.getElementById("head-pinned").addEventListener("click", () => document.getElementById("folder-pinned").classList.toggle("open"));
+  document.getElementById("head-models").addEventListener("click", () => document.getElementById("folder-models").classList.toggle("open"));
+  const headWebgl = document.getElementById("head-webgl");
+  if (headWebgl) headWebgl.addEventListener("click", () => document.getElementById("folder-webgl").classList.toggle("open"));
+
+  document.querySelectorAll("#lang-switch .seg-btn").forEach(btn => btn.addEventListener("click", () => {
+    state.lang = btn.dataset.lang;
+    try { localStorage.setItem("bfea_lang", state.lang); } catch (_) {}
+    syncUrlSafe();
+    syncChrome();
+    if (state.mode === "cosmos") renderCosmos();
+    else if (state.mode === "model") drawModelFrame(state.animPos, currentLayoutMeta);
+    else renderFormulaView();
+    renderInspector();
+  }));
+
+  document.querySelectorAll("#sort-switch .seg-btn").forEach(btn => btn.addEventListener("click", () => {
+    document.querySelectorAll("#sort-switch .seg-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    state.sortMode = btn.dataset.sort;
+    renderSidebar();
+  }));
+
+  document.getElementById("btn-toggle-sidebar").addEventListener("click", () => document.getElementById("left-sidebar").classList.toggle("collapsed"));
+  document.getElementById("btn-toggle-insp").addEventListener("click", () => document.getElementById("inspector-panel").classList.toggle("collapsed"));
+  document.getElementById("btn-theme").addEventListener("click", () => document.body.classList.toggle("theme-light"));
+  window.addEventListener("themechange", () => {
+    if (state.mode === "cosmos") renderCosmos();
+    else if (state.mode === "model") drawModelFrame(state.animPos, currentLayoutMeta);
+    else renderFormulaView();
+  });
+
+  // Pan & Zoom
+  let dragging = false, dragStartX = 0, dragStartY = 0, panStartX = 0, panStartY = 0;
+  svgEl.addEventListener("mousedown", e => { if (e.target.closest(".node-group") || e.target.closest(".edge-line")) return; dragging = true; dragStartX = e.clientX; dragStartY = e.clientY; panStartX = state.panX; panStartY = state.panY; });
+  window.addEventListener("mousemove", e => { if (!dragging) return; const rect = svgEl.getBoundingClientRect(), scale = 1040 / Math.max(rect.width, 1); state.panX = panStartX + (e.clientX - dragStartX) * scale; state.panY = panStartY + (e.clientY - dragStartY) * scale; applyViewportTransform(); });
+  window.addEventListener("mouseup", () => { dragging = false; });
+  svgEl.addEventListener("mousemove", e => {
+    if (state.mode !== "model" || dragging) return;
+    const ng = e.target && e.target.closest ? e.target.closest(".node-group") : null;
+    const nextHover = ng ? ng.getAttribute("data-node-id") : null;
+    if (nextHover !== state.hoverNodeId) {
+      state.hoverNodeId = nextHover;
+      drawModelFrame(state.animPos, currentLayoutMeta);
+    }
+  });
+  svgEl.addEventListener("mouseleave", () => {
+    if (state.mode === "model" && state.hoverNodeId !== null) {
+      state.hoverNodeId = null;
+      drawModelFrame(state.animPos, currentLayoutMeta);
+    }
+  });
+  svgEl.addEventListener("click", () => {
+    state.hoverNodeId = null; state.selectedNodeId = null; state.selectedEdgeId = null; state.selectedCosmosId = null;
+    renderInspector();
+    if (state.mode === "cosmos") renderCosmos();
+    else if (state.mode === "model") drawModelFrame(state.animPos, currentLayoutMeta);
+  });
+  svgEl.addEventListener("wheel", e => { e.preventDefault(); state.zoom = Math.max(0.35, Math.min(3.5, state.zoom * (e.deltaY < 0 ? 1.1 : 0.91))); applyViewportTransform(); }, { passive: false });
+  document.getElementById("btn-zoom-in").addEventListener("click", () => { state.zoom = Math.min(3.5, state.zoom * 1.2); applyViewportTransform(); });
+  document.getElementById("btn-zoom-out").addEventListener("click", () => { state.zoom = Math.max(0.35, state.zoom * 0.83); applyViewportTransform(); });
+  document.getElementById("btn-zoom-reset").addEventListener("click", () => { state.zoom = 1; state.panX = 0; state.panY = 0; applyViewportTransform(); });
+
+  // Timeline
+  document.getElementById("btn-play").addEventListener("click", () => {
+    state.playing = !state.playing;
+    document.getElementById("btn-play").textContent = state.playing ? tr("pause") : tr("play");
+    state.playLastTs = null;
+    if (state.playing) requestAnimationFrame(startPlayLoop);
+  });
+  document.getElementById("frame-slider").addEventListener("input", e => {
+    const val = parseFloat(e.target.value);
+    if (state.mode === "model") {
+      state.frame = val;
+      updateTimelineUI();
+      if (state.layout === "phase") {
+        const res = computeModelLayout("phase", getPhase(), getVisibleModelGraph().nodes);
+        state.animPos = res.pos; currentLayoutMeta = res.meta;
+      }
+      drawModelFrame(state.animPos, currentLayoutMeta);
+      if (state.selectedNodeId || state.selectedEdgeId) renderInspector();
+    } else {
+      state.formulaDeg = val;
+      updateTimelineUI();
+      if (state.mode === "formula") { renderFormulaView(); renderInspector(); }
+      else renderCosmos();
+    }
+  });
+  document.querySelectorAll("#speed-switch .seg-btn").forEach(btn => btn.addEventListener("click", () => {
+    document.querySelectorAll("#speed-switch .seg-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    state.speed = parseFloat(btn.dataset.speed);
+  }));
+
+  // Modal
+  const modal = document.getElementById("json-modal");
+  document.getElementById("btn-close-modal").addEventListener("click", () => modal.classList.remove("open"));
+  modal.addEventListener("click", e => { if (e.target === modal) modal.classList.remove("open"); });
+  document.getElementById("btn-copy-json").addEventListener("click", () => navigator.clipboard && navigator.clipboard.writeText(JSON.stringify(getActiveIRPayload(), null, 2)));
+  document.getElementById("btn-dl-json").addEventListener("click", () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(getActiveIRPayload(), null, 2)], { type: "application/json;charset=utf-8" }));
+    a.download = `bfea_${state.mode}.json`;
+    a.click();
+  });
+
+  // Document Reader Modal
+  const docModal = document.getElementById("doc-modal");
+  document.getElementById("btn-doc-close").addEventListener("click", closeDocumentModal);
+  document.getElementById("btn-doc-print").addEventListener("click", () => window.print());
+  docModal.addEventListener("click", e => { if (e.target === docModal) closeDocumentModal(); });
+  document.querySelectorAll("#doc-lang-switch .seg-btn").forEach(btn => btn.addEventListener("click", () => {
+    const l = btn.dataset.lang;
+    if (!I18N[l]) return;
+    state.lang = l;
+    try { localStorage.setItem("bfea_lang", state.lang); } catch (_) {}
+    syncUrlSafe();
+    syncChrome();
+    renderCosmos();
+    renderInspector();
+  }));
+  const lb = document.getElementById("img-lightbox");
+  lb.addEventListener("click", () => lb.classList.remove("open"));
+  window.addEventListener("keydown", e => {
+    if (e.key === "Escape") {
+      if (lb.classList.contains("open")) { lb.classList.remove("open"); return; }
+      if (docModal.classList.contains("open")) closeDocumentModal();
+      if (modal.classList.contains("open")) modal.classList.remove("open");
+    }
+  });
+
+  // ------------------------------------------------------------
+  // 8. Boot & URL Query Resolution
+  // ------------------------------------------------------------
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const qLang = params.get("lang");
+    if (qLang && I18N[qLang]) state.lang = qLang;
+    else {
+      const saved = localStorage.getItem("bfea_lang");
+      if (saved && I18N[saved]) state.lang = saved;
+    }
+    const qDoc = resolveDocId(params.get("doc"));
+    const qModel = params.get("model");
+    const MODEL_ALIASES = {
+      "driver-shot": "2.10.1.3",
+      "2.10.2": "2.10.2.2",
+      "2.9": "2.9.4.53",
+      "2.8": "2.8.1",
+      "2.7": "2.7.1.33",
+      "2.6": "2.6.1",
+      "equestrianism": "3.1",
+      "3.1.1.2": "3.1",
+      "3.1.7.2": "3.1",
+      "dung-beetle": "3.3",
+      "3.3.1": "3.3",
+      "3.3.2": "3.3",
+      "millipede": "3.4",
+      "3.4.1": "3.4",
+      "dung-beetle-flight": "9.1",
+      "9.1.1": "9.1",
+      "damselfly": "9.2",
+      "damselflies": "9.2",
+      "bats": "9.4",
+      "9.4.1": "9.4",
+      "9.4.2": "9.4",
+      "9.4.3": "9.4",
+      "9.4.4": "9.4"
+    };
+    const resolvedModel = qModel ? (MODEL_ALIASES[qModel] || qModel) : null;
+    if (qDoc) {
+      openCosmos();
+      openDocumentModal(qDoc);
+    } else if (resolvedModel && MODELS[resolvedModel]) openModel(resolvedModel);
+    else if (qModel && FORMULAS[qModel]) openFormula(qModel);
+    else openCosmos();
+  } catch (_) {
+    openCosmos();
+  }
+})();
+</script>
+</body>
+</html>

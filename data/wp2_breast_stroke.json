@@ -1,0 +1,2727 @@
+{
+  "schema": "bfea_graph_v1",
+  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "id": "2.7.1.33",
+  "model_family": "2.7.1.33 Integrated - Breast Stroke",
+  "default_phase": "main",
+  "phase_order": [
+    "main"
+  ],
+  "phases": {
+    "main": {
+      "key": "main",
+      "label": "Breast Stroke",
+      "model_id": "2.7.1.33",
+      "frame_start": 0,
+      "frame_end": 240,
+      "nodes": [
+        {
+          "id": "breast-stroke.middle-left.left",
+          "var_name": "middle_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "middle-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 90.0,
+            "end_deg": 810.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.3896,
+              -0.3323,
+              -0.145
+            ],
+            "obj_rot_deg": [
+              293.989,
+              46.922,
+              297.268
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.breast-stroke.ring-left.left",
+              "link.breast-stroke.little-left.left",
+              "link.breast-stroke.index-left.left",
+              "link.breast-stroke.thumb-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.middle-right.right",
+          "var_name": "middle_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "middle-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -90.0,
+            "end_deg": -810.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.3929,
+              -0.3334,
+              0.1388
+            ],
+            "obj_rot_deg": [
+              -115.774,
+              -133.636,
+              118.488
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.breast-stroke.ring-right.right",
+              "link.breast-stroke.little-right.right",
+              "link.breast-stroke.index-right.right",
+              "link.breast-stroke.thumb-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.ring-left.left",
+          "var_name": "breast-stroke.ring-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "ring-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 90.0,
+            "end_deg": 810.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0107,
+              0.0012,
+              0.2411
+            ],
+            "obj_rot_deg": [
+              -5.102,
+              -1.707,
+              0.025
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.ring-right.right",
+          "var_name": "breast-stroke.ring-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "ring-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -90.0,
+            "end_deg": -810.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0107,
+              -0.0012,
+              0.2411
+            ],
+            "obj_rot_deg": [
+              185.102,
+              -1.707,
+              -0.025
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.little-left.left",
+          "var_name": "breast-stroke.little-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "little-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 90.0,
+            "end_deg": 810.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0206,
+              0.0023,
+              0.4639
+            ],
+            "obj_rot_deg": [
+              -10.165,
+              -2.098,
+              -0.518
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.little-right.right",
+          "var_name": "breast-stroke.little-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "little-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -90.0,
+            "end_deg": -810.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0206,
+              -0.0023,
+              0.4639
+            ],
+            "obj_rot_deg": [
+              190.165,
+              -2.098,
+              0.518
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.index-left.left",
+          "var_name": "breast-stroke.index-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "index-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 90.0,
+            "end_deg": 810.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0127,
+              -0.0014,
+              -0.2865
+            ],
+            "obj_rot_deg": [
+              2.531,
+              2.851,
+              0.32
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.index-right.right",
+          "var_name": "breast-stroke.index-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "index-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -90.0,
+            "end_deg": -810.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0127,
+              0.0014,
+              -0.2865
+            ],
+            "obj_rot_deg": [
+              177.469,
+              2.851,
+              -0.32
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.thumb-left.left",
+          "var_name": "breast-stroke.thumb-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "thumb-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.075869,
+            "P_over_A": -0.709056,
+            "start_deg": 125.0,
+            "end_deg": 845.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.01,
+              -0.0904,
+              -0.3247
+            ],
+            "obj_rot_deg": [
+              87.897,
+              -3.165,
+              -23.11
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.thumb-right.right",
+          "var_name": "breast-stroke.thumb-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "thumb-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.075869,
+            "P_over_A": -0.709056,
+            "start_deg": -125.0,
+            "end_deg": -845.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.01,
+              0.0904,
+              -0.3247
+            ],
+            "obj_rot_deg": [
+              92.103,
+              -3.165,
+              23.11
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.wrist-left.left",
+          "var_name": "wrist_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Wrist",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "wrist-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.351,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -90.0,
+            "end_deg": 630.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              8.8376,
+              -7.59,
+              0.0596
+            ],
+            "obj_rot_deg": [
+              -193.046,
+              356.804,
+              -479.399
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.breast-stroke.middle-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.wrist-right.left",
+          "var_name": "wrist_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Wrist",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "wrist-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.351,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -90.0,
+            "end_deg": 630.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              8.8417,
+              -7.5879,
+              -0.0608
+            ],
+            "obj_rot_deg": [
+              13.061,
+              176.138,
+              -299.81
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.breast-stroke.middle-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.arm-left.left",
+          "var_name": "arm_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Arm",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "arm-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.421838,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 90.0,
+            "end_deg": 810.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -1.4236,
+              -2.6384,
+              2.7867
+            ],
+            "obj_rot_deg": [
+              646.314,
+              -24.176,
+              -402.492
+            ]
+          },
+          "internal": {
+            "bone_count": 20,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.breast-stroke.wrist-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.arm-right.right",
+          "var_name": "arm_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Arm",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "arm-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.421838,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -90.0,
+            "end_deg": -810.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -1.4233,
+              -2.6389,
+              -2.786
+            ],
+            "obj_rot_deg": [
+              73.861,
+              23.991,
+              -42.554
+            ]
+          },
+          "internal": {
+            "bone_count": 20,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.breast-stroke.wrist-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.forewing-left.left",
+          "var_name": "forewing_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "ForeWing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "forewing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.176924,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 180.0,
+            "end_deg": 900.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.382,
+              1.5465,
+              -3.3053
+            ],
+            "obj_rot_deg": [
+              276.461,
+              -13.018,
+              -91.357
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.breast-stroke.arm-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.forewing-right.right",
+          "var_name": "forewing_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "ForeWing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "forewing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.176924,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 180.0,
+            "end_deg": -540.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.377,
+              -2.4239,
+              -3.2913
+            ],
+            "obj_rot_deg": [
+              263.546,
+              -12.781,
+              -628.62
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.breast-stroke.arm-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.neck.left",
+          "var_name": "neck",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Neck",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "neck",
+          "helicity": "left",
+          "params": {
+            "A": 0.747868,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -90.0,
+            "end_deg": 630.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -4.3406,
+              -0.4349,
+              -0.7479
+            ],
+            "obj_rot_deg": [
+              270.0,
+              0.0,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.left-shoulder.left",
+          "var_name": "shoulder_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftShoulder",
+          "base_class": "RightShoulder",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "left-shoulder",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.132154,
+            "P_over_A": -0.306034,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.7445,
+              -0.0025,
+              -2.8508
+            ],
+            "obj_rot_deg": [
+              180.0,
+              266.769,
+              -180.0
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.breast-stroke.forewing-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.right-shoulder.left",
+          "var_name": "shoulder_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightShoulder",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "right-shoulder",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.132154,
+            "P_over_A": -0.306034,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.7445,
+              -0.0025,
+              -2.8508
+            ],
+            "obj_rot_deg": [
+              180.0,
+              266.769,
+              -180.0
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.breast-stroke.forewing-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.costa.left",
+          "var_name": "costa",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Costa",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "costa",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.324399,
+            "P_over_A": -0.751224,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.8283,
+              -0.3195,
+              0.4326
+            ],
+            "obj_rot_deg": [
+              -269.418,
+              0.103,
+              -46.078
+            ]
+          },
+          "internal": {
+            "bone_count": 13,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "link.breast-stroke.neck.left",
+              "link.breast-stroke.left-shoulder.left",
+              "link.breast-stroke.right-shoulder.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.leg-left.right",
+          "var_name": "leg_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "leg-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.45,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 180.0,
+            "end_deg": 900.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.8396,
+              -2.688,
+              -3.6604
+            ],
+            "obj_rot_deg": [
+              476.484,
+              4.661,
+              -309.141
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.leg-right.left",
+          "var_name": "leg_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "leg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.45,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 180.0,
+            "end_deg": -540.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.8582,
+              -2.6793,
+              3.6645
+            ],
+            "obj_rot_deg": [
+              243.505,
+              -4.63,
+              -309.158
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.hindwing-left.right",
+          "var_name": "hindwing_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "hindwing-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.176924,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -180.0,
+            "end_deg": 540.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -2.8651,
+              -4.8475,
+              -3.6324
+            ],
+            "obj_rot_deg": [
+              -105.0,
+              74.5,
+              435.5
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.breast-stroke.leg-left.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.hindwing-right.left",
+          "var_name": "hindwing_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "hindwing-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.176924,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -180.0,
+            "end_deg": -900.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -2.8871,
+              4.0888,
+              -3.5442
+            ],
+            "obj_rot_deg": [
+              -253.344,
+              104.366,
+              106.161
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.breast-stroke.leg-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.ilium-left.left",
+          "var_name": "ilium_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "LeftIlium",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "ilium-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.394368,
+            "P_over_A": -0.913252,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              6.11,
+              -3.69,
+              -0.4278
+            ],
+            "obj_rot_deg": [
+              -90.0,
+              0.0,
+              330.958
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.breast-stroke.hindwing-left.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.ilium-right.left",
+          "var_name": "ilium_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "RightIlium",
+          "base_class": "LeftIlium",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "ilium-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.394368,
+            "P_over_A": -0.913252,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              6.11,
+              -3.69,
+              -0.4278
+            ],
+            "obj_rot_deg": [
+              -90.0,
+              0.0,
+              330.958
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.breast-stroke.hindwing-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.spine.left",
+          "var_name": "spine",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Spine",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "spine",
+          "helicity": "left",
+          "params": {
+            "A": 0.578724,
+            "P": -0.434043,
+            "P_over_A": -0.75,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -2.1377,
+              -0.4116,
+              9.195
+            ],
+            "obj_rot_deg": [
+              -270.0,
+              75.0,
+              180.0
+            ]
+          },
+          "internal": {
+            "bone_count": 26,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6",
+              "link.breast-stroke.costa.left",
+              "link.breast-stroke.ilium-left.left",
+              "link.breast-stroke.ilium-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "breast-stroke.sacrum.left",
+          "var_name": "sacrum",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Sacrum",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "breast-stroke",
+          "part": "sacrum",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.054239,
+            "P_over_A": -0.125603,
+            "start_deg": 222.0,
+            "end_deg": 222.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2479,
+              10.8565,
+              -0.4686
+            ],
+            "obj_rot_deg": [
+              90.0,
+              86.091,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.breast-stroke.spine.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "breast-stroke.wrist-left.left",
+          "target": "breast-stroke.middle-left.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.3896,
+            -0.3323,
+            -0.145
+          ],
+          "local_rot_deg": [
+            293.989,
+            46.922,
+            297.268
+          ]
+        },
+        {
+          "id": "e2",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "breast-stroke.wrist-right.left",
+          "target": "breast-stroke.middle-right.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.3929,
+            -0.3334,
+            0.1388
+          ],
+          "local_rot_deg": [
+            -115.774,
+            -133.636,
+            118.488
+          ]
+        },
+        {
+          "id": "e3",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "breast-stroke.middle-left.left",
+          "target": "breast-stroke.ring-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0107,
+            0.0012,
+            0.2411
+          ],
+          "local_rot_deg": [
+            -5.102,
+            -1.707,
+            0.025
+          ]
+        },
+        {
+          "id": "e4",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "breast-stroke.middle-right.right",
+          "target": "breast-stroke.ring-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0107,
+            -0.0012,
+            0.2411
+          ],
+          "local_rot_deg": [
+            185.102,
+            -1.707,
+            -0.025
+          ]
+        },
+        {
+          "id": "e5",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "breast-stroke.middle-left.left",
+          "target": "breast-stroke.little-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0206,
+            0.0023,
+            0.4639
+          ],
+          "local_rot_deg": [
+            -10.165,
+            -2.098,
+            -0.518
+          ]
+        },
+        {
+          "id": "e6",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "breast-stroke.middle-right.right",
+          "target": "breast-stroke.little-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0206,
+            -0.0023,
+            0.4639
+          ],
+          "local_rot_deg": [
+            190.165,
+            -2.098,
+            0.518
+          ]
+        },
+        {
+          "id": "e7",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "breast-stroke.middle-left.left",
+          "target": "breast-stroke.index-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0127,
+            -0.0014,
+            -0.2865
+          ],
+          "local_rot_deg": [
+            2.531,
+            2.851,
+            0.32
+          ]
+        },
+        {
+          "id": "e8",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "breast-stroke.middle-right.right",
+          "target": "breast-stroke.index-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0127,
+            0.0014,
+            -0.2865
+          ],
+          "local_rot_deg": [
+            177.469,
+            2.851,
+            -0.32
+          ]
+        },
+        {
+          "id": "e9",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "breast-stroke.middle-left.left",
+          "target": "breast-stroke.thumb-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.01,
+            -0.0904,
+            -0.3247
+          ],
+          "local_rot_deg": [
+            87.897,
+            -3.165,
+            -23.11
+          ]
+        },
+        {
+          "id": "e10",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "breast-stroke.middle-right.right",
+          "target": "breast-stroke.thumb-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.01,
+            0.0904,
+            -0.3247
+          ],
+          "local_rot_deg": [
+            92.103,
+            -3.165,
+            23.11
+          ]
+        },
+        {
+          "id": "e11",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b4y4",
+          "source": "breast-stroke.arm-left.left",
+          "target": "breast-stroke.wrist-left.left",
+          "source_bone": "b4y4",
+          "target_bone": "origin",
+          "local_offset": [
+            8.8376,
+            -7.59,
+            0.0596
+          ],
+          "local_rot_deg": [
+            -193.046,
+            356.804,
+            -479.399
+          ]
+        },
+        {
+          "id": "e12",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b4y4",
+          "source": "breast-stroke.arm-right.right",
+          "target": "breast-stroke.wrist-right.left",
+          "source_bone": "b4y4",
+          "target_bone": "origin",
+          "local_offset": [
+            8.8417,
+            -7.5879,
+            -0.0608
+          ],
+          "local_rot_deg": [
+            13.061,
+            176.138,
+            -299.81
+          ]
+        },
+        {
+          "id": "e13",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "breast-stroke.forewing-left.left",
+          "target": "breast-stroke.arm-left.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -1.4236,
+            -2.6384,
+            2.7867
+          ],
+          "local_rot_deg": [
+            646.314,
+            -24.176,
+            -402.492
+          ]
+        },
+        {
+          "id": "e14",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "breast-stroke.forewing-right.right",
+          "target": "breast-stroke.arm-right.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -1.4233,
+            -2.6389,
+            -2.786
+          ],
+          "local_rot_deg": [
+            73.861,
+            23.991,
+            -42.554
+          ]
+        },
+        {
+          "id": "e15",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "breast-stroke.left-shoulder.left",
+          "target": "breast-stroke.forewing-left.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.382,
+            1.5465,
+            -3.3053
+          ],
+          "local_rot_deg": [
+            276.461,
+            -13.018,
+            -91.357
+          ]
+        },
+        {
+          "id": "e16",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "breast-stroke.right-shoulder.left",
+          "target": "breast-stroke.forewing-right.right",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.377,
+            -2.4239,
+            -3.2913
+          ],
+          "local_rot_deg": [
+            263.546,
+            -12.781,
+            -628.62
+          ]
+        },
+        {
+          "id": "e17",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:o1b2",
+          "source": "breast-stroke.costa.left",
+          "target": "breast-stroke.neck.left",
+          "source_bone": "o1b2",
+          "target_bone": "origin",
+          "local_offset": [
+            -4.3406,
+            -0.4349,
+            -0.7479
+          ],
+          "local_rot_deg": [
+            270.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "e18",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "breast-stroke.costa.left",
+          "target": "breast-stroke.left-shoulder.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.7445,
+            -0.0025,
+            -2.8508
+          ],
+          "local_rot_deg": [
+            180.0,
+            266.769,
+            -180.0
+          ]
+        },
+        {
+          "id": "e19",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "breast-stroke.costa.left",
+          "target": "breast-stroke.right-shoulder.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.7445,
+            -0.0025,
+            -2.8508
+          ],
+          "local_rot_deg": [
+            180.0,
+            266.769,
+            -180.0
+          ]
+        },
+        {
+          "id": "e20",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y5y6",
+          "source": "breast-stroke.spine.left",
+          "target": "breast-stroke.costa.left",
+          "source_bone": "y5y6",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.8283,
+            -0.3195,
+            0.4326
+          ],
+          "local_rot_deg": [
+            -269.418,
+            0.103,
+            -46.078
+          ]
+        },
+        {
+          "id": "e21",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "breast-stroke.hindwing-left.right",
+          "target": "breast-stroke.leg-left.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.8396,
+            -2.688,
+            -3.6604
+          ],
+          "local_rot_deg": [
+            476.484,
+            4.661,
+            -309.141
+          ]
+        },
+        {
+          "id": "e22",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "breast-stroke.hindwing-right.left",
+          "target": "breast-stroke.leg-right.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.8582,
+            -2.6793,
+            3.6645
+          ],
+          "local_rot_deg": [
+            243.505,
+            -4.63,
+            -309.158
+          ]
+        },
+        {
+          "id": "e23",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "breast-stroke.ilium-left.left",
+          "target": "breast-stroke.hindwing-left.right",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            -2.8651,
+            -4.8475,
+            -3.6324
+          ],
+          "local_rot_deg": [
+            -105.0,
+            74.5,
+            435.5
+          ]
+        },
+        {
+          "id": "e24",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "breast-stroke.ilium-right.left",
+          "target": "breast-stroke.hindwing-right.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            -2.8871,
+            4.0888,
+            -3.5442
+          ],
+          "local_rot_deg": [
+            -253.344,
+            104.366,
+            106.161
+          ]
+        },
+        {
+          "id": "e25",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y3y4",
+          "source": "breast-stroke.spine.left",
+          "target": "breast-stroke.ilium-left.left",
+          "source_bone": "y3y4",
+          "target_bone": "origin",
+          "local_offset": [
+            6.11,
+            -3.69,
+            -0.4278
+          ],
+          "local_rot_deg": [
+            -90.0,
+            0.0,
+            330.958
+          ]
+        },
+        {
+          "id": "e26",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y3y4",
+          "source": "breast-stroke.spine.left",
+          "target": "breast-stroke.ilium-right.left",
+          "source_bone": "y3y4",
+          "target_bone": "origin",
+          "local_offset": [
+            6.11,
+            -3.69,
+            -0.4278
+          ],
+          "local_rot_deg": [
+            -90.0,
+            0.0,
+            330.958
+          ]
+        },
+        {
+          "id": "e27",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "breast-stroke.sacrum.left",
+          "target": "breast-stroke.spine.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -2.1377,
+            -0.4116,
+            9.195
+          ],
+          "local_rot_deg": [
+            -270.0,
+            75.0,
+            180.0
+          ]
+        }
+      ],
+      "counts": {
+        "total_nodes": 28,
+        "movement_rigs": 28,
+        "ui_controls": 0,
+        "movement_roots": 1,
+        "root_ids": [
+          "breast-stroke.sacrum.left"
+        ],
+        "parent_bone_edges": 27,
+        "external_constraint_edges": 0,
+        "ui_driver_edges": 0,
+        "mid_keyframe_rigs": 0,
+        "guide_rigs": 0
+      }
+    }
+  },
+  "phase_diff": {
+    "changed_node_count": 0,
+    "changed_node_ids": [],
+    "nodes": {
+      "breast-stroke.arm-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.arm-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.hindwing-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.hindwing-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.index-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.index-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.left-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.leg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.leg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.little-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.little-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.middle-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.middle-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.right-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.ring-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.ring-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.spine.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.thumb-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.thumb-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.wrist-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.wrist-right.left": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  },
+  "phase_diffs": {
+    "main": {
+      "breast-stroke.arm-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.arm-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.hindwing-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.hindwing-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.index-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.index-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.left-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.leg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.leg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.little-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.little-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.middle-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.middle-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.right-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.ring-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.ring-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.spine.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.thumb-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.thumb-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.wrist-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "breast-stroke.wrist-right.left": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  }
+}

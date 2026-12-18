@@ -1,0 +1,2598 @@
+{
+  "schema": "bfea_graph_v1",
+  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "id": "2.6.1",
+  "model_family": "2.6.1 Integrated - Front Crawl",
+  "default_phase": "main",
+  "phase_order": [
+    "main"
+  ],
+  "phases": {
+    "main": {
+      "key": "main",
+      "label": "Front Crawl",
+      "model_id": "2.6.1",
+      "frame_start": 0,
+      "frame_end": 80,
+      "nodes": [
+        {
+          "id": "front-crawl.middle-left.left",
+          "var_name": "middle_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "middle-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -138.945,
+            "end_deg": 221.055,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.3535,
+              -0.3495,
+              0.0
+            ],
+            "obj_rot_deg": [
+              101.054,
+              16.109,
+              452.54
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.front-crawl.ring-left.left",
+              "link.front-crawl.little-left.left",
+              "link.front-crawl.index-left.left",
+              "link.front-crawl.thumb-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.middle-right.right",
+          "var_name": "middle_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "middle-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -78.945,
+            "end_deg": 281.055,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.3535,
+              -0.3495,
+              0.0
+            ],
+            "obj_rot_deg": [
+              -92.339,
+              -28.323,
+              88.282
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.front-crawl.ring-right.right",
+              "link.front-crawl.little-right.right",
+              "link.front-crawl.index-right.right",
+              "link.front-crawl.thumb-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.ring-left.left",
+          "var_name": "front-crawl.ring-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "ring-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -138.945,
+            "end_deg": 221.055,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0107,
+              0.0012,
+              0.2411
+            ],
+            "obj_rot_deg": [
+              -5.102,
+              -1.707,
+              0.025
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.ring-right.right",
+          "var_name": "front-crawl.ring-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "ring-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -78.945,
+            "end_deg": 281.055,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0107,
+              -0.0012,
+              0.2411
+            ],
+            "obj_rot_deg": [
+              185.102,
+              -1.707,
+              -0.025
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.little-left.left",
+          "var_name": "front-crawl.little-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "little-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -138.945,
+            "end_deg": 221.055,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0206,
+              0.0023,
+              0.4639
+            ],
+            "obj_rot_deg": [
+              -10.165,
+              -2.098,
+              -0.518
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.little-right.right",
+          "var_name": "front-crawl.little-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "little-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -78.945,
+            "end_deg": 281.055,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0206,
+              -0.0023,
+              0.4639
+            ],
+            "obj_rot_deg": [
+              190.165,
+              -2.098,
+              0.518
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.index-left.left",
+          "var_name": "front-crawl.index-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "index-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -138.945,
+            "end_deg": 221.055,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0127,
+              -0.0014,
+              -0.2865
+            ],
+            "obj_rot_deg": [
+              2.531,
+              2.851,
+              0.32
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.index-right.right",
+          "var_name": "front-crawl.index-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "index-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": -78.945,
+            "end_deg": 281.055,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0127,
+              0.0014,
+              -0.2865
+            ],
+            "obj_rot_deg": [
+              177.469,
+              2.851,
+              -0.32
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.thumb-left.left",
+          "var_name": "front-crawl.thumb-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "thumb-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.075869,
+            "P_over_A": -0.709056,
+            "start_deg": -176.0,
+            "end_deg": -176.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.01,
+              -0.0904,
+              -0.3247
+            ],
+            "obj_rot_deg": [
+              87.897,
+              -3.165,
+              -23.11
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.thumb-right.right",
+          "var_name": "front-crawl.thumb-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "thumb-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.075869,
+            "P_over_A": -0.709056,
+            "start_deg": 540.652,
+            "end_deg": 540.652,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.01,
+              0.0904,
+              -0.3247
+            ],
+            "obj_rot_deg": [
+              92.103,
+              -3.165,
+              23.11
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.wrist-left.left",
+          "var_name": "wrist_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Wrist",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "wrist-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.351,
+            "P": 0.112024,
+            "P_over_A": 0.319157,
+            "start_deg": 100.125,
+            "end_deg": 460.125,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              9.0931,
+              -8.1131,
+              0.0761
+            ],
+            "obj_rot_deg": [
+              -90.904,
+              213.826,
+              -314.479
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.front-crawl.middle-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.wrist-right.left",
+          "var_name": "wrist_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Wrist",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "wrist-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.351,
+            "P": 0.112024,
+            "P_over_A": 0.319157,
+            "start_deg": -79.875,
+            "end_deg": 280.125,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              9.0557,
+              -8.1448,
+              -0.1507
+            ],
+            "obj_rot_deg": [
+              -91.159,
+              30.002,
+              -136.31
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.front-crawl.middle-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.arm-left.left",
+          "var_name": "arm_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Arm",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "arm-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.421838,
+            "P": -0.140613,
+            "P_over_A": -0.333333,
+            "start_deg": -46.545,
+            "end_deg": -406.545,
+            "delta_deg": -360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -2.183,
+              -1.9868,
+              -1.0604
+            ],
+            "obj_rot_deg": [
+              -225.365,
+              26.437,
+              61.674
+            ]
+          },
+          "internal": {
+            "bone_count": 20,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.front-crawl.wrist-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.arm-right.right",
+          "var_name": "arm_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Arm",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "arm-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.421838,
+            "P": -0.140613,
+            "P_over_A": -0.333333,
+            "start_deg": -136.545,
+            "end_deg": 223.455,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -2.0737,
+              -2.008,
+              1.3809
+            ],
+            "obj_rot_deg": [
+              60.154,
+              191.542,
+              250.155
+            ]
+          },
+          "internal": {
+            "bone_count": 20,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.front-crawl.wrist-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.wing-left.right",
+          "var_name": "wing_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Wing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "wing-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.276443,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 225.0,
+            "end_deg": 585.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              3.7293,
+              2.2105,
+              1.188
+            ],
+            "obj_rot_deg": [
+              95.789,
+              36.833,
+              19.913
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.front-crawl.arm-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.wing-right.left",
+          "var_name": "wing_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Wing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "wing-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.276443,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -45.0,
+            "end_deg": -405.0,
+            "delta_deg": -360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              3.6339,
+              -1.4885,
+              0.8989
+            ],
+            "obj_rot_deg": [
+              95.863,
+              35.31,
+              -343.871
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.front-crawl.arm-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.neck.left",
+          "var_name": "neck",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Neck",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "neck",
+          "helicity": "left",
+          "params": {
+            "A": 0.747868,
+            "P": -0.541142,
+            "P_over_A": -0.72358,
+            "start_deg": -2551.64,
+            "end_deg": -1831.64,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -4.4644,
+              -1.0759,
+              -0.754
+            ],
+            "obj_rot_deg": [
+              632.734,
+              -19.221,
+              8.474
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.left-shoulder.left",
+          "var_name": "shoulder_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftShoulder",
+          "base_class": "RightShoulder",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "left-shoulder",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.132154,
+            "P_over_A": -0.306034,
+            "start_deg": 150.0,
+            "end_deg": 510.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.1326,
+              -0.5389,
+              -1.6571
+            ],
+            "obj_rot_deg": [
+              134.982,
+              265.478,
+              -135.623
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.front-crawl.wing-left.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.right-shoulder.left",
+          "var_name": "shoulder_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightShoulder",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "right-shoulder",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.132154,
+            "P_over_A": -0.306034,
+            "start_deg": 150.0,
+            "end_deg": 510.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.1326,
+              -0.5389,
+              -1.6571
+            ],
+            "obj_rot_deg": [
+              134.982,
+              265.478,
+              -135.623
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.front-crawl.wing-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.costa.left",
+          "var_name": "costa",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Costa",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "costa",
+          "helicity": "left",
+          "params": {
+            "A": 0.905211,
+            "P": -0.680016,
+            "P_over_A": -0.751224,
+            "start_deg": 33.7117,
+            "end_deg": 393.7117,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              5.6315,
+              -6.7911,
+              0.8831
+            ],
+            "obj_rot_deg": [
+              -270.0,
+              0.0,
+              135.0
+            ]
+          },
+          "internal": {
+            "bone_count": 13,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "link.front-crawl.neck.left",
+              "link.front-crawl.left-shoulder.left",
+              "link.front-crawl.right-shoulder.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.leg-left.left",
+          "var_name": "leg_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "leg-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.45,
+            "P": -0.233565,
+            "P_over_A": -0.519033,
+            "start_deg": -120.0,
+            "end_deg": -1200.0,
+            "delta_deg": -1080.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.5289,
+              -2.7317,
+              -2.7985
+            ],
+            "obj_rot_deg": [
+              -89.246,
+              69.666,
+              362.978
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.leg-right.left",
+          "var_name": "leg_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "leg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.45,
+            "P": -0.233565,
+            "P_over_A": -0.519033,
+            "start_deg": -300.0,
+            "end_deg": -1380.0,
+            "delta_deg": -1080.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.3533,
+              1.8394,
+              -2.778
+            ],
+            "obj_rot_deg": [
+              -267.733,
+              110.331,
+              184.45
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.ilium-left.left",
+          "var_name": "ilium_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "LeftIlium",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "ilium-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.394368,
+            "P_over_A": -0.913252,
+            "start_deg": 150.0,
+            "end_deg": 510.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.3471,
+              -2.0404,
+              -0.4667
+            ],
+            "obj_rot_deg": [
+              274.926,
+              -1.134,
+              146.35
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.front-crawl.leg-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.ilium-right.left",
+          "var_name": "ilium_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "RightIlium",
+          "base_class": "LeftIlium",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "ilium-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.394368,
+            "P_over_A": -0.913252,
+            "start_deg": 150.0,
+            "end_deg": 510.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.3471,
+              -2.0404,
+              -0.4667
+            ],
+            "obj_rot_deg": [
+              274.926,
+              -1.134,
+              146.35
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.front-crawl.leg-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.spine-upper.left",
+          "var_name": "spine_upper",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "UpperSpine",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "spine-upper",
+          "helicity": "left",
+          "params": {
+            "A": 0.578724,
+            "P": -0.548769,
+            "P_over_A": -0.94824,
+            "start_deg": -180.0,
+            "end_deg": 540.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.3435,
+              -0.4214,
+              1.5432
+            ],
+            "obj_rot_deg": [
+              -90.93,
+              -51.047,
+              -1.857
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.front-crawl.costa.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.spine-lower.left",
+          "var_name": "spine_lower",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "LowerSpine",
+          "base_class": "UpperSpine",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "spine-lower",
+          "helicity": "left",
+          "params": {
+            "A": 0.578724,
+            "P": -0.548769,
+            "P_over_A": -0.94824,
+            "start_deg": -90.0,
+            "end_deg": 1350.0,
+            "delta_deg": 1440.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.3435,
+              -0.4214,
+              1.5432
+            ],
+            "obj_rot_deg": [
+              -90.93,
+              -51.047,
+              -1.857
+            ]
+          },
+          "internal": {
+            "bone_count": 17,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.front-crawl.ilium-left.left",
+              "link.front-crawl.ilium-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "front-crawl.sacrum.left",
+          "var_name": "sacrum",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Sacrum",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "front-crawl",
+          "part": "sacrum",
+          "helicity": "left",
+          "params": {
+            "A": 0.431828,
+            "P": -0.054239,
+            "P_over_A": -0.125603,
+            "start_deg": 150.0,
+            "end_deg": 510.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 80,
+            "mid_keyframes": [],
+            "obj_loc": [
+              3.3474,
+              1.4275,
+              0.4332
+            ],
+            "obj_rot_deg": [
+              90.0,
+              -6.782,
+              -90.0
+            ]
+          },
+          "internal": {
+            "bone_count": 9,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.front-crawl.spine-upper.left",
+              "link.front-crawl.spine-lower.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "front-crawl.wrist-left.left",
+          "target": "front-crawl.middle-left.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.3535,
+            -0.3495,
+            0.0
+          ],
+          "local_rot_deg": [
+            101.054,
+            16.109,
+            452.54
+          ]
+        },
+        {
+          "id": "e2",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "front-crawl.wrist-right.left",
+          "target": "front-crawl.middle-right.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.3535,
+            -0.3495,
+            0.0
+          ],
+          "local_rot_deg": [
+            -92.339,
+            -28.323,
+            88.282
+          ]
+        },
+        {
+          "id": "e3",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "front-crawl.middle-left.left",
+          "target": "front-crawl.ring-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0107,
+            0.0012,
+            0.2411
+          ],
+          "local_rot_deg": [
+            -5.102,
+            -1.707,
+            0.025
+          ]
+        },
+        {
+          "id": "e4",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "front-crawl.middle-right.right",
+          "target": "front-crawl.ring-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0107,
+            -0.0012,
+            0.2411
+          ],
+          "local_rot_deg": [
+            185.102,
+            -1.707,
+            -0.025
+          ]
+        },
+        {
+          "id": "e5",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "front-crawl.middle-left.left",
+          "target": "front-crawl.little-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0206,
+            0.0023,
+            0.4639
+          ],
+          "local_rot_deg": [
+            -10.165,
+            -2.098,
+            -0.518
+          ]
+        },
+        {
+          "id": "e6",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "front-crawl.middle-right.right",
+          "target": "front-crawl.little-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0206,
+            -0.0023,
+            0.4639
+          ],
+          "local_rot_deg": [
+            190.165,
+            -2.098,
+            0.518
+          ]
+        },
+        {
+          "id": "e7",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "front-crawl.middle-left.left",
+          "target": "front-crawl.index-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0127,
+            -0.0014,
+            -0.2865
+          ],
+          "local_rot_deg": [
+            2.531,
+            2.851,
+            0.32
+          ]
+        },
+        {
+          "id": "e8",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "front-crawl.middle-right.right",
+          "target": "front-crawl.index-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0127,
+            0.0014,
+            -0.2865
+          ],
+          "local_rot_deg": [
+            177.469,
+            2.851,
+            -0.32
+          ]
+        },
+        {
+          "id": "e9",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "front-crawl.middle-left.left",
+          "target": "front-crawl.thumb-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.01,
+            -0.0904,
+            -0.3247
+          ],
+          "local_rot_deg": [
+            87.897,
+            -3.165,
+            -23.11
+          ]
+        },
+        {
+          "id": "e10",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "front-crawl.middle-right.right",
+          "target": "front-crawl.thumb-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.01,
+            0.0904,
+            -0.3247
+          ],
+          "local_rot_deg": [
+            92.103,
+            -3.165,
+            23.11
+          ]
+        },
+        {
+          "id": "e11",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b4y4",
+          "source": "front-crawl.arm-left.left",
+          "target": "front-crawl.wrist-left.left",
+          "source_bone": "b4y4",
+          "target_bone": "origin",
+          "local_offset": [
+            9.0931,
+            -8.1131,
+            0.0761
+          ],
+          "local_rot_deg": [
+            -90.904,
+            213.826,
+            -314.479
+          ]
+        },
+        {
+          "id": "e12",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b4y4",
+          "source": "front-crawl.arm-right.right",
+          "target": "front-crawl.wrist-right.left",
+          "source_bone": "b4y4",
+          "target_bone": "origin",
+          "local_offset": [
+            9.0557,
+            -8.1448,
+            -0.1507
+          ],
+          "local_rot_deg": [
+            -91.159,
+            30.002,
+            -136.31
+          ]
+        },
+        {
+          "id": "e13",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "front-crawl.wing-left.right",
+          "target": "front-crawl.arm-left.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -2.183,
+            -1.9868,
+            -1.0604
+          ],
+          "local_rot_deg": [
+            -225.365,
+            26.437,
+            61.674
+          ]
+        },
+        {
+          "id": "e14",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "front-crawl.wing-right.left",
+          "target": "front-crawl.arm-right.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -2.0737,
+            -2.008,
+            1.3809
+          ],
+          "local_rot_deg": [
+            60.154,
+            191.542,
+            250.155
+          ]
+        },
+        {
+          "id": "e15",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "front-crawl.left-shoulder.left",
+          "target": "front-crawl.wing-left.right",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            3.7293,
+            2.2105,
+            1.188
+          ],
+          "local_rot_deg": [
+            95.789,
+            36.833,
+            19.913
+          ]
+        },
+        {
+          "id": "e16",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "front-crawl.right-shoulder.left",
+          "target": "front-crawl.wing-right.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            3.6339,
+            -1.4885,
+            0.8989
+          ],
+          "local_rot_deg": [
+            95.863,
+            35.31,
+            -343.871
+          ]
+        },
+        {
+          "id": "e17",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:o1b2",
+          "source": "front-crawl.costa.left",
+          "target": "front-crawl.neck.left",
+          "source_bone": "o1b2",
+          "target_bone": "origin",
+          "local_offset": [
+            -4.4644,
+            -1.0759,
+            -0.754
+          ],
+          "local_rot_deg": [
+            632.734,
+            -19.221,
+            8.474
+          ]
+        },
+        {
+          "id": "e18",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "front-crawl.costa.left",
+          "target": "front-crawl.left-shoulder.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.1326,
+            -0.5389,
+            -1.6571
+          ],
+          "local_rot_deg": [
+            134.982,
+            265.478,
+            -135.623
+          ]
+        },
+        {
+          "id": "e19",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "front-crawl.costa.left",
+          "target": "front-crawl.right-shoulder.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.1326,
+            -0.5389,
+            -1.6571
+          ],
+          "local_rot_deg": [
+            134.982,
+            265.478,
+            -135.623
+          ]
+        },
+        {
+          "id": "e20",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "front-crawl.spine-upper.left",
+          "target": "front-crawl.costa.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            5.6315,
+            -6.7911,
+            0.8831
+          ],
+          "local_rot_deg": [
+            -270.0,
+            0.0,
+            135.0
+          ]
+        },
+        {
+          "id": "e21",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "front-crawl.ilium-left.left",
+          "target": "front-crawl.leg-left.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            0.5289,
+            -2.7317,
+            -2.7985
+          ],
+          "local_rot_deg": [
+            -89.246,
+            69.666,
+            362.978
+          ]
+        },
+        {
+          "id": "e22",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "front-crawl.ilium-right.left",
+          "target": "front-crawl.leg-right.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            0.3533,
+            1.8394,
+            -2.778
+          ],
+          "local_rot_deg": [
+            -267.733,
+            110.331,
+            184.45
+          ]
+        },
+        {
+          "id": "e23",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "front-crawl.spine-lower.left",
+          "target": "front-crawl.ilium-left.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.3471,
+            -2.0404,
+            -0.4667
+          ],
+          "local_rot_deg": [
+            274.926,
+            -1.134,
+            146.35
+          ]
+        },
+        {
+          "id": "e24",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "front-crawl.spine-lower.left",
+          "target": "front-crawl.ilium-right.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.3471,
+            -2.0404,
+            -0.4667
+          ],
+          "local_rot_deg": [
+            274.926,
+            -1.134,
+            146.35
+          ]
+        },
+        {
+          "id": "e25",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "front-crawl.sacrum.left",
+          "target": "front-crawl.spine-upper.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.3435,
+            -0.4214,
+            1.5432
+          ],
+          "local_rot_deg": [
+            -90.93,
+            -51.047,
+            -1.857
+          ]
+        },
+        {
+          "id": "e26",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "front-crawl.sacrum.left",
+          "target": "front-crawl.spine-lower.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.3435,
+            -0.4214,
+            1.5432
+          ],
+          "local_rot_deg": [
+            -90.93,
+            -51.047,
+            -1.857
+          ]
+        }
+      ],
+      "counts": {
+        "total_nodes": 27,
+        "movement_rigs": 27,
+        "ui_controls": 0,
+        "movement_roots": 1,
+        "root_ids": [
+          "front-crawl.sacrum.left"
+        ],
+        "parent_bone_edges": 26,
+        "external_constraint_edges": 0,
+        "ui_driver_edges": 0,
+        "mid_keyframe_rigs": 0,
+        "guide_rigs": 0
+      }
+    }
+  },
+  "phase_diff": {
+    "changed_node_count": 0,
+    "changed_node_ids": [],
+    "nodes": {
+      "front-crawl.arm-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.arm-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.index-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.index-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.left-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.leg-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.leg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.little-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.little-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.middle-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.middle-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.right-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.ring-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.ring-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.spine-lower.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.spine-upper.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.thumb-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.thumb-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.wing-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.wing-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.wrist-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.wrist-right.left": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  },
+  "phase_diffs": {
+    "main": {
+      "front-crawl.arm-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.arm-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.index-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.index-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.left-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.leg-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.leg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.little-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.little-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.middle-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.middle-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.right-shoulder.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.ring-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.ring-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.spine-lower.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.spine-upper.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.thumb-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.thumb-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.wing-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.wing-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.wrist-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "front-crawl.wrist-right.left": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  }
+}

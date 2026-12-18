@@ -1,0 +1,2875 @@
+{
+  "schema": "bfea_documents_v1",
+  "introduction": {
+    "id": "introduction",
+    "schema": "bfea_document_v1",
+    "default_chapter": "ch_vision",
+    "title": {
+      "en": "Introduction · Vision & New Renaissance",
+      "fr": "Introduction · Vision & Nouvelle Renaissance",
+      "zh-Hant": "導論 · 願景與新文藝復興"
+    },
+    "chapters": [
+      {
+        "id": "ch_vision",
+        "date": "September 23, 2023",
+        "author": "Yutaka Sawai (澤井豐)",
+        "title": {
+          "en": "Vision",
+          "fr": "Vision",
+          "zh-Hant": "願景 (Vision)"
+        },
+        "blocks": {
+          "en": [
+            {
+              "type": "p",
+              "text": "In January 2013, I found a microfilm of an essay written by Abraham-Louis Breguet, a Swiss horologist in the 18th century, in the underground storage room of the French National Library. So, the French government welcomed my business and allowed all the actions concerning my project for three years. \"Essay about the animal force and the principle of voluntary movement\" - Abraham Louis Bréguet (1811) :"
+            },
+            {
+              "type": "link_card",
+              "badge": "PDF",
+              "label": "Essay about the animal force and the principle of voluntary movement — A.-L. Bréguet (1811)",
+              "href": "assets/docs/Essay_A-LBreguet1811.pdf"
+            },
+            {
+              "type": "p",
+              "text": "In his essay, I found a new theory of voluntary movement and animal force. In this way, I decided to promote a new research and development by combining his theory in my invention based on a midway of physics, physiology and philosophy. This is my philosophical approach."
+            },
+            {
+              "type": "p",
+              "text": "A-L Breguet paid attention to the movement of rotation that appears within nature and its phenomena - he invented a mechanism called \"Tourbillon\" which consists of a regulator producing constant speed while removing the effects of gravity. His descendant, Louis-Charles Breguet inherited A-L Breguet's insight into the planet's environment and the voluntary movement of animals. He also invented the gyroplane to fly in the sky by the rotational movement as the same principle and he found a formula for Aircraft range & endurance. In my work I focus on turbulence as well, a phenomenon that's also related to the rotation of the Earth and which I believe affects the universal biomechanics of the voluntary movement. Therefore I wish to explore this concept further."
+            },
+            {
+              "type": "youtube",
+              "video_id": "ceEhPnQwGcc",
+              "caption": "Vision Presentation Video (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "On September 17, 2013 - Abraham-Louis' death anniversary – I was granted the honor of an invitation to visit the Breguet Museum at the Place Vendôme in Paris with its director Mr. Emmanuel Breguet, historian and member of Breguet family's seventh generation. We discussed A-L. Breguet's new unknown theory and I told him I wished to continue his ancestor's study."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_emmanuel_breguet.jpg",
+              "caption": "Invitation & Visit to the Breguet Museum, Place Vendôme, Paris (September 17, 2013) with Mr. Emmanuel Breguet"
+            },
+            {
+              "type": "p",
+              "text": "I think there is a deep relationship between human inventions and biological evolution. The more trials and efforts are given, the more sophisticated will the inventions be. For people's health and progress of humanity, I do inventions."
+            },
+            {
+              "type": "p",
+              "text": "I'm reaffirming a philosophy based on the theory of animal force proposed by A-L Breguet. He explained that planetary revolutions could be the sole source of all the movements of inanimate matter, and of those which are exercised by all terrestrial bodies."
+            },
+            {
+              "type": "p",
+              "text": "Planetary rotation and revolution appear universally as a fluid phenomenon typified by the vortex in natural environments. When animals generate their own motions, they naturally obtain the movement of the planet. For example, when carps climb the waterfall, they use turbulence phenomena as a stepping stone. That depends on the rotation of Earth."
+            },
+            {
+              "type": "p",
+              "text": "The rhythm of the planet's revolution affects all biological and social activities while regulating to keep the constant speed. But in the current industry, the cycle of mass production and mass consumption are too accelerated. It is largely deviated from the original rhythm of the earth. I will therefore actively encourage the importance of integration with the global environment, while suppressing the excessive acceleration of wasteful mass production and mass consumption, I will promote the flexibility manufacturing system to deal with various types of production of small amounts."
+            },
+            {
+              "type": "p",
+              "text": "To that end, I provide a versatile straightforward biomechanical element having infinite applications. and I work to create new job opportunities and to diversify a market approach to various manufacturers internationally. Craftsmanship will be once again recognised and restored."
+            },
+            {
+              "type": "h3",
+              "text": "Abraham-Louis Bréguet (1811) — \"Essay about the animal force and the principle of voluntary movement\""
+            },
+            {
+              "type": "quote",
+              "text": "« All bodies on Earth are constantly filled with movement and force, as the fountain we said always filled with water: the fountain is in equilibrium with the source, the bodies are with the movement of the earth. Among the diversity of bodies that are on the surface of the globe, there are those who, being organized and talented from an internal power that we called will, have, relative to the movement of the earth, the same disposition to the fountain relatively to the water of the inexhaustible source."
+            },
+            {
+              "type": "quote",
+              "text": "The planetary revolutions could be the unique source of all the movements of inanimate matter, and those who exercise all terrestrial bodies. On the other hand, we know that animated matter is endowed with another active principle called will. The link that binds the spirit to the material; because the will is a faculty of the spirit, has access to the movement, which is a faculty rather than a proprietary of the material."
+            },
+            {
+              "type": "quote",
+              "text": "The will is the extreme ring of the intellectual chain on the material side, the movement also is the extreme ring of the material chain on the spirit side, and the linking of these two rings binds the morale to the physics. (This will form a phantom limb syndrome.) The movement is indestructible, and can say with accuracy that is not and that's all. As a universal agent, as energetic and inexhaustible, whose constant action gives life to material, and maintains, as it were, out of nothing, must be immaterial, and appears to be the soul of the universe."
+            },
+            {
+              "type": "quote",
+              "text": "The will and the movement are two powers of a species, if not identical, at least the most analogous in the series of agents of nature. » — \"Essay about the animal force and the principle of voluntary movement\", Abraham Louis Bréguet (1811)"
+            },
+            {
+              "type": "p",
+              "text": "Yours Sincerely"
+            }
+          ],
+          "fr": [
+            {
+              "type": "p",
+              "text": "En janvier 2013, j'ai découvert dans la salle souterraine des chercheurs de la Bibliothèque nationale de France (BnF) le microfilm d'un essai manuscrit d'Abraham-Louis Breguet, horloger suisse du XVIIIe siècle : « Essai sur la force animale et sur le principe du mouvement volontaire » (1811). Le gouvernement français a dès lors accueilli favorablement mon entreprise et autorisé toutes les démarches relatives à mon projet durant trois ans :"
+            },
+            {
+              "type": "link_card",
+              "badge": "PDF",
+              "label": "Essai sur la force animale et sur le principe du mouvement volontaire — A.-L. Bréguet (1811)",
+              "href": "assets/docs/Essay_A-LBreguet1811.pdf"
+            },
+            {
+              "type": "p",
+              "text": "Dans cet essai, j'ai trouvé une nouvelle théorie du mouvement volontaire et de la force animale. J'ai ainsi décidé de promouvoir une nouvelle recherche et développement en combinant sa théorie à mon invention, à mi-chemin entre physique, physiologie et philosophie. Telle est ma démarche philosophique."
+            },
+            {
+              "type": "p",
+              "text": "A.-L. Breguet avait porté une attention particulière au mouvement de rotation présent dans la nature et ses phénomènes — il inventa un mécanisme appelé « Tourbillon », consistant en un régulateur produisant une vitesse constante tout en annulant les effets de la gravité. Son descendant, Louis-Charles Breguet, hérita de cette intuition d'A.-L. Breguet sur l'environnement planétaire et le mouvement volontaire des animaux : il inventa le gyroplane selon le même principe de rotation et établit une formule d'autonomie et de rayon d'action aéronautique. Dans mes travaux, je me concentre également sur la turbulence, un phénomène lui aussi lié à la rotation de la Terre et qui, selon moi, gouverne la biomécanique universelle du mouvement volontaire."
+            },
+            {
+              "type": "youtube",
+              "video_id": "ceEhPnQwGcc",
+              "caption": "Vidéo de présentation Vision (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "Le 17 septembre 2013 — jour anniversaire de la mort d'Abraham-Louis — j'ai eu l'honneur d'être invité à visiter le Musée Breguet, place Vendôme à Paris, en compagnie de son directeur M. Emmanuel Breguet, historien et membre de la septième génération de la famille Breguet. Nous avons échangé sur cette théorie méconnue d'A.-L. Breguet et je lui ai fait part de mon souhait de poursuivre l'étude de son ancêtre."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_emmanuel_breguet.jpg",
+              "caption": "Document / invitation au Musée Breguet, Place Vendôme, Paris (17 septembre 2013) avec M. Emmanuel Breguet"
+            },
+            {
+              "type": "p",
+              "text": "Je pense qu'il existe une relation profonde entre les inventions humaines et l'évolution biologique. Plus les essais et les efforts sont exigeants, plus les inventions gagnent en sophistication. C'est pour la santé des personnes et le progrès de l'humanité que j'invente."
+            },
+            {
+              "type": "p",
+              "text": "Je réaffirme une philosophie fondée sur la théorie de la force animale proposée par A.-L. Breguet. Il y expliquait que les révolutions planétaires pouvaient être la source unique de tous les mouvements de la matière inanimée et de ceux exercés par tous les corps terrestres."
+            },
+            {
+              "type": "p",
+              "text": "La rotation et la révolution planétaires apparaissent universellement comme un phénomène fluide caractérisé par le tourbillon dans les milieux naturels. Lorsque les animaux engendrent leurs propres mouvements, ils captent naturellement le mouvement de la planète. Par exemple, lorsque les carpes remontent la cascade, elles utilisent les phénomènes de turbulence comme appui, lesquels dépendent de la rotation de la Terre."
+            },
+            {
+              "type": "p",
+              "text": "Le rythme de la révolution planétaire régule toutes les activités biologiques et sociales en maintenant une vitesse constante. Or dans l'industrie actuelle, le cycle de production et de consommation de masse est excessivement accéléré et s'est gravement écarté du rythme originel de la Terre. C'est pourquoi j'encourage activement l'intégration avec l'environnement global : tout en freinant l'accélération excessive d'une production et d'une consommation de masse gaspilleuses, je promeus un système de fabrication flexible adapté aux petites séries diversifiées."
+            },
+            {
+              "type": "p",
+              "text": "À cette fin, je propose un élément biomécanique simple et polyvalent aux applications infinies, afin de créer de nouvelles opportunités d'emploi et de diversifier l'approche des fabricants à l'international. L'artisanat sera ainsi de nouveau reconnu et restauré."
+            },
+            {
+              "type": "h3",
+              "text": "Abraham-Louis Bréguet (1811) — « Essai sur la force animale et sur le principe du mouvement volontaire »"
+            },
+            {
+              "type": "quote",
+              "text": "« Tous les corps sur la Terre sont constamment remplis de mouvement et de force, comme la fontaine toujours remplie d'eau : la fontaine est en équilibre avec sa source, les corps le sont avec le mouvement de la Terre. Parmi la diversité des corps à la surface du globe, il en est qui, organisés et doués d'une puissance interne que nous appelons volonté, entretiennent avec le mouvement de la Terre la même disposition que la fontaine avec l'eau de la source inépuisable."
+            },
+            {
+              "type": "quote",
+              "text": "Les révolutions planétaires pourraient être l'unique source de tous les mouvements de la matière inanimée, et de ceux qu'exercent tous les corps terrestres. D'autre part, nous savons que la matière animée est douée d'un autre principe actif appelé volonté : le lien qui unit l'esprit à la matière, car la volonté est une faculté de l'esprit ayant accès au mouvement, lequel est une faculté plutôt qu'une propriété de la matière."
+            },
+            {
+              "type": "quote",
+              "text": "La volonté est l'anneau extrême de la chaîne intellectuelle du côté matériel ; le mouvement est aussi l'anneau extrême de la chaîne matérielle du côté spirituel, et l'enchaînement de ces deux anneaux lie le moral au physique (ce qui explique notamment le phénomène du membre fantôme). Le mouvement est indestructible ; agent universel, énergétique et inépuisable, dont l'action constante donne vie à la matière et la maintient comme à partir de rien, il doit être immatériel et apparaît comme l'âme de l'univers."
+            },
+            {
+              "type": "quote",
+              "text": "La volonté et le mouvement sont deux puissances d'une même espèce, sinon identiques, du moins les plus analogues dans la série des agents de la nature. » — « Essai sur la force animale et sur le principe du mouvement volontaire », Abraham-Louis Bréguet (1811)"
+            },
+            {
+              "type": "p",
+              "text": "Veuillez agréer mes salutations distinguées."
+            }
+          ],
+          "zh-Hant": [
+            {
+              "type": "p",
+              "text": "2013 年 1 月，我在法國國家圖書館（BnF）地下研究書庫中，尋獲十八世紀瑞士製錶大師亞伯拉罕－路易·寶璣（Abraham-Louis Breguet）於 1811 年撰寫的論文微縮膠捲：《論動物之力與隨意運動之原理》（Essay about the animal force and the principle of voluntary movement）。法國政府亦欣然歡迎並核准我推行此項計畫的一切研發工作長達三年："
+            },
+            {
+              "type": "link_card",
+              "badge": "PDF",
+              "label": "《論動物之力與隨意運動之原理》— 亞伯拉罕－路易·寶璣（1811 年手稿 PDF）",
+              "href": "assets/docs/Essay_A-LBreguet1811.pdf"
+            },
+            {
+              "type": "p",
+              "text": "我在該篇論文中發現了闡釋隨意運動與動物動力的嶄新理論，從而決定將寶璣的理論結合於我的發明之中，在物理學、生理學與哲學的交匯點展開研發——這便是我一貫的哲學實踐路徑。"
+            },
+            {
+              "type": "p",
+              "text": "亞伯拉罕－路易·寶璣敏銳關注自然界及其現象中所呈現的旋轉運動，發明了名為「陀飛輪」（Tourbillon）的機構——一種能在消除重力影響的同時維持恆定等速運轉的調速裝置。其後裔路易－夏爾·寶璣亦繼承了對行星環境與動物隨意運動的洞察，以相同旋轉原理發明旋翼機（Gyroplane）翱翔天際，並推導出航空航程與續航力公式。在我的研究中，我同樣聚焦於與地球自轉息息相關的「渦流與紊流」（Turbulence）現象——我深信它正支配著隨意運動的普遍生物力學。"
+            },
+            {
+              "type": "youtube",
+              "video_id": "ceEhPnQwGcc",
+              "caption": "願景專題簡報影片 (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "2013 年 9 月 17 日適逢亞伯拉罕－路易逝世週年紀念日，我榮幸受邀造訪位於巴黎芳登廣場的寶璣博物館（Musée Breguet），與館長兼寶璣家族第七代傳人、歷史學家艾曼紐·寶璣（Emmanuel Breguet）先生深入會談，探討這套不為世人所知的寶璣新理論，並表達我承續先祖研究之志願。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_emmanuel_breguet.jpg",
+              "caption": "2013 年 9 月 17 日巴黎芳登廣場寶璣博物館參訪與艾曼紐·寶璣先生之歷史文獻留影"
+            },
+            {
+              "type": "p",
+              "text": "我認為人類的發明創造與生物演化之間存在深層關聯：歷經愈多試煉與耕耘，發明便愈趨精純完備。為了人類的健康福祉與文明進步，我持續進行發明。"
+            },
+            {
+              "type": "p",
+              "text": "我再次印證亞伯拉罕－路易·寶璣所提出的動物動力哲學：他闡明行星的公轉與自轉，乃地上一切無生命物質與有生命軀體所行使之一切運動的唯一根源。"
+            },
+            {
+              "type": "p",
+              "text": "行星的自轉與公轉在自然界流體環境中，普遍顯化為以「渦旋」（Vortex）為代表的流體現象。當動物產生自身運動時，便自然地汲取了行星的運動——例如鯉魚逆流躍上瀑布，正是借重水瀑紊流作為踏腳石，其本質皆繫於地球自轉。"
+            },
+            {
+              "type": "p",
+              "text": "行星運轉的節律一邊調節並保持恆定速度，一邊深切影響所有生物與社會活動。然而當代工業中，大量生產與大量消費的循環已過度加速，大幅偏離地球原有的自然節律。因此我將積極倡議與全球環境融合之重要性，在抑制浪費性大量產銷過度加速的同時，推動因應少量多樣生產需求之彈性製造體系（FMS）。"
+            },
+            {
+              "type": "p",
+              "text": "為達此目標，我提供一種構造簡潔卻具無限應用潛力的通用生物力學元件，藉此創造嶄新的就業契機，並向國際間各類製造商拓展多元市場，讓匠人手藝與職人精神再次獲得肯定與復興。"
+            },
+            {
+              "type": "h3",
+              "text": "亞伯拉罕－路易·寶璣（1811）《論動物之力與隨意運動之原理》節錄"
+            },
+            {
+              "type": "quote",
+              "text": "「地球上一切物體恆常充盈著運動與力量，正如我們所說永不枯竭的泉水：泉水與源頭相平衡，萬物則與地球之運動相平衡。在地球表面萬千物體之中，唯有那些具備精密組織並稟賦『意志』這股內在力量者，其與地球運動之關係，正如湧泉與無窮水源之關係。"
+            },
+            {
+              "type": "quote",
+              "text": "行星的運轉誠為一切無生命物質運動與地上萬物所行運動之唯一來源。另一方面，吾人皆知生命物質秉受著另一能動原則——意志；此乃連結心靈與物質之樞紐，蓋因意志為精神之官能，卻得以通達本屬於物質官能而非物質單純屬性之運動。"
+            },
+            {
+              "type": "quote",
+              "text": "意志居於精神鏈條銜接物質之終端一環，運動亦居於物質鏈條銜接精神之終端一環；兩環相扣，遂將精神道德界與物理世界緊密聯結（此亦說明了幻肢痛等現象之成因）。此運動生生不息、無窮無盡、無可毀滅，其恆常作用賦予物質以生命，宛若宇宙之靈魂。"
+            },
+            {
+              "type": "quote",
+              "text": "意志與運動實乃同類之兩種力量——即使非完全同一，亦至少在自然萬化之序列中互為最深切之類比。」—— 亞伯拉罕－路易·寶璣《論動物之力與隨意運動之原理》（1811）"
+            },
+            {
+              "type": "p",
+              "text": "謹致敬意"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ch_renaissance",
+        "date": "September 23, 2023",
+        "author": "Yutaka Sawai (澤井豐)",
+        "title": {
+          "en": "The Next Generation of Renaissance",
+          "fr": "La prochaine génération de Renaissance",
+          "zh-Hant": "新世代文藝復興 (Suisse Romande)"
+        },
+        "blocks": {
+          "en": [
+            {
+              "type": "p",
+              "text": "A long ago, in the art and history museum of Neuchâtel, I met androids made 250 years ago. These ancient tireless efforts gave me a higher goal. I started my personal research that determined a high target for historical horologist-mechanicians."
+            },
+            {
+              "type": "youtube",
+              "video_id": "k5Y7Z5J8kvU",
+              "caption": "Jaquet-Droz Androids — Musée d'art et d'histoire de Neuchâtel (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "My artistic approach is to open new avenues with exploring methods of expression \"retro-futuristic\" inherited on different cultures, and inspired by the spirit of horologists like Breguet and of mechanical artists. I autonomously undertook a new project from scratch and have been preparing for it with the theme of \"What is human work?\". This initiative builds a bridge between tradition and technological innovation."
+            },
+            {
+              "type": "quote",
+              "text": "Ilya Prigogine said in his book \"Order out of Chaos\": \"We believe that we are heading toward a new synthesis, a new naturalism. Perhaps we will eventually be able to combine the Western tradition, with its emphasis on experimentation and quantitative formulations, with a tradition such as the Chinese one, with its view of a spontaneous, self-organizing world.\""
+            },
+            {
+              "type": "p",
+              "text": "While addressing global environment sustainability with a high perspective overlooking the whole world, I've independently engaged on integrating intangible cultural heritage and esoteric educational theories and methods related to medicines in the east and the west. Such as, European mechanical arts called Automata-Horology, Chinese internal martial arts called Kung fu."
+            },
+            {
+              "type": "p",
+              "text": "In the 18th century, two Horologist - Automata artists, Henri-Louis Jaquet-Droz and his partner Jean-Frédéric Leschot, while feeding back the know-how gained in the Android production, had created aesthetic prosthetic limbs for people with disabilities."
+            },
+            {
+              "type": "p",
+              "text": "So, I undertook a new project to realize the will of those ancient dreamers in order to realize filial piety for their works, and properly inherited the predecessors’ will. I invented the next generation ecological vehicles by using my experiences in supervising Swiss manufacturing. As well as I had important work for the earth and humanity. I made a discovery that there exists a mathematical theorem and formulas that integrates every spirit voluntary movements that exercises all terrestrial bodies and gives life to inanimate matters."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_swiss_manufacturing.jpg",
+              "caption": "Swiss Manufacturing & Mechanical Precision Heritage (Document Archive)"
+            },
+            {
+              "type": "p",
+              "text": "This is also an invention of a universal biomechanical link mechanism that brings infinite applications. It's the first universal perfect machine element in human history which surpasses the conventional functions such as rotating elements like wheels and propellers invented in ancient times or robotics joint torque control."
+            },
+            {
+              "type": "p",
+              "text": "It is also a quantification of spiritualist dualism bringing a new wave to metrology in biotechnology."
+            },
+            {
+              "type": "p",
+              "text": "The renaissance humanist aimed to revitalize humanity by gaining universal education from classical studies. This could not stop Catholic corruption, but instead led to a Protestant Reformation. Galileo Galilei, who appeared after Jean Calvin's generation, developed an astronomical telescope and a microscope by applying the telescope invented in the Netherlands. He also invented a thermometer. It was Santorio Santorio that immediately applied this to medicine and invented humanity's first medical thermometer. Descartes and Spinoza were also active during this era."
+            },
+            {
+              "type": "p",
+              "text": "So, The voluntary movement formula I found is also able to be used for the research of the Cardio-Respiratory control in vertebrates, cardiac pump function and beat rhythm, blood flow etc. Thanks to that, living organisms regulate the sympathetic nerve activity which responses for maintaining the tension and excitement, and also keep immune function to enhance the natural healing force."
+            },
+            {
+              "type": "p",
+              "text": "Then I also discovered a fundamental theory which is able to explain well this technological innovation among the philosophies advocated by Abraham-Louis Breguet the Horologist - Mechanician two hundred years ago."
+            },
+            {
+              "type": "p",
+              "text": "So, people say that my work is like the next generation of Leonardo da Vinci."
+            },
+            {
+              "type": "p",
+              "text": "In order to demonstrate the infinite applications, the holistic work plan are divided in the 10 work packages, and designed the basic applications of voluntary movement, introduced visually inside the Holistic Cosmos:"
+            },
+            {
+              "type": "link_card",
+              "badge": "VIEWER",
+              "label": "Explore Work Plans WP1–WP10 in the Holistic Cosmos",
+              "action_cosmos": "COSMOS"
+            },
+            {
+              "type": "p",
+              "text": "We have now reached the one singular point."
+            },
+            {
+              "type": "p",
+              "text": "Over the past few years, while introducing application examples in the world, I've gained world-wide understanding little by little."
+            }
+          ],
+          "fr": [
+            {
+              "type": "p",
+              "text": "Il y a longtemps, au Musée d'art et d'histoire de Neuchâtel, j'ai rencontré des androïdes construits il y a 250 ans. Ces efforts anciens et infatigables m'ont donné un objectif plus élevé, et j'ai entrepris mes propres recherches dans le sillage des grands horlogers-mécaniciens de l'histoire."
+            },
+            {
+              "type": "youtube",
+              "video_id": "k5Y7Z5J8kvU",
+              "caption": "Les automates Jaquet-Droz — Musée d'art et d'histoire de Neuchâtel (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "Ma démarche artistique consiste à ouvrir de nouvelles voies en explorant une expression « rétro-futuriste » héritée de différentes cultures et inspirée par l'esprit d'horlogers tels que Breguet et d'artistes mécaniciens. J'ai lancé de façon autonome ce projet autour du thème « Qu'est-ce que le travail humain ? », jetant un pont entre tradition et innovation technologique."
+            },
+            {
+              "type": "quote",
+              "text": "Ilya Prigogine écrivait dans son ouvrage La Nouvelle Alliance (Order out of Chaos) : « Nous croyons que nous nous dirigeons vers une nouvelle synthèse, un nouveau naturalisme. Peut-être parviendrons-nous enfin à combiner la tradition occidentale, qui met l'accent sur l'expérimentation et les formulations quantitatives, avec une tradition telle que celle de la Chine, fondée sur la vision d'un monde spontané et auto-organisé. »"
+            },
+            {
+              "type": "p",
+              "text": "Tout en considérant la durabilité de l'environnement planétaire dans une perspective globale, je me suis attaché à intégrer des patrimoines culturels immatériels ainsi que des théories et méthodes médicales d'Orient et d'Occident : d'une part l'art mécanique européen de l'horlogerie et des automates, d'autre part les arts martiaux internes chinois (Kung-fu)."
+            },
+            {
+              "type": "p",
+              "text": "Au XVIIIe siècle, deux horlogers-automatiers, Henri-Louis Jaquet-Droz et son associé Jean-Frédéric Leschot, mirent à profit le savoir-faire acquis dans la fabrication d'androïdes pour concevoir des prothèses esthétiques destinées aux personnes handicapées."
+            },
+            {
+              "type": "p",
+              "text": "J'ai donc entrepris de réaliser la volonté de ces anciens rêveurs en héritant fidèlement de leur œuvre. Fort de mon expérience de supervision industrielle en Suisse, j'ai inventé une nouvelle génération de véhicules écologiques et découvert qu'il existe un théorème mathématique et des formules qui unifient tous les mouvements volontaires animant les corps terrestres et donnent vie à la matière inanimée."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_swiss_manufacturing.jpg",
+              "caption": "Patrimoine horloger et précision manufacturière en Suisse (Archive)"
+            },
+            {
+              "type": "p",
+              "text": "Il s'agit également de l'invention d'un mécanisme universel de liaison biomécanique ouvrant des applications infinies : le premier élément de machine universel de l'histoire humaine surpassant les organes rotatifs traditionnels (roues, hélices) ou le contrôle de couple articulaire en robotique."
+            },
+            {
+              "type": "p",
+              "text": "C'est aussi une quantification du dualisme spiritualiste apportant une vague nouvelle à la métrologie en biotechnologie."
+            },
+            {
+              "type": "p",
+              "text": "Les humanistes de la Renaissance cherchaient à régénérer l'humanité par l'étude universelle des humanités classiques. Cela conduisit, après la génération de Jean Calvin, à la Réforme ; Galilée perfectionna la lunette astronomique et le microscope ainsi qu'un thermomètre que Santorio Santorio appliqua aussitôt à la médecine pour inventer le premier thermomètre médical, tandis que Descartes et Spinoza œuvraient à la même époque."
+            },
+            {
+              "type": "p",
+              "text": "Ainsi, la formule du mouvement volontaire que j'ai découverte peut aussi servir à l'étude du contrôle cardio-respiratoire chez les vertébrés, du rythme cardiaque et du flux sanguin, permettant aux organismes de réguler l'activité du système nerveux sympathique et de renforcer leur pouvoir naturel de guérison."
+            },
+            {
+              "type": "p",
+              "text": "J'ai ensuite découvert une théorie fondamentale permettant d'expliquer pleinement cette innovation technologique au cœur des philosophies exposées deux siècles plus tôt par Abraham-Louis Breguet, horloger-mécanicien."
+            },
+            {
+              "type": "p",
+              "text": "C'est pourquoi l'on compare souvent mes travaux à une nouvelle génération de Léonard de Vinci."
+            },
+            {
+              "type": "p",
+              "text": "Afin de démontrer ces applications infinies, le plan de travail holistique a été structuré en 10 lots (Work Plans WP1–WP10), directement explorables ci-contre dans le Cosmos holistique :"
+            },
+            {
+              "type": "link_card",
+              "badge": "VIEWER",
+              "label": "Explorer les Work Plans WP1–WP10 dans le Cosmos holistique",
+              "action_cosmos": "COSMOS"
+            },
+            {
+              "type": "p",
+              "text": "Nous avons désormais atteint un point singulier."
+            },
+            {
+              "type": "p",
+              "text": "Au cours des dernières années, en présentant des exemples d'application à travers le monde, j'ai progressivement acquis une reconnaissance internationale."
+            }
+          ],
+          "zh-Hant": [
+            {
+              "type": "p",
+              "text": "多年前，我在瑞士納沙泰爾（Neuchâtel）藝術與歷史博物館遇見了製作於兩百五十年前的自動人偶（Androids）。先賢孜孜不倦的心血賦予我更崇高的志向，使我展開個人研究，並以歷史上偉大的鐘錶機械巨匠為楷模。"
+            },
+            {
+              "type": "youtube",
+              "video_id": "k5Y7Z5J8kvU",
+              "caption": "納沙泰爾藝術與歷史博物館雅克·德羅自動人偶（YouTube）"
+            },
+            {
+              "type": "p",
+              "text": "我的藝術與科研進路，旨在承襲不同文化的精髓，結合寶璣等鐘錶大師與機械藝術家的精神，開創「復古未來主義」（Retro-futuristic）的新表現路徑。我從零開始獨立發起新計畫，以「何謂人類之工作？」為主題，在傳統與技術創新之間架起橋樑。"
+            },
+            {
+              "type": "quote",
+              "text": "諾貝爾獎得主伊利亞·普里戈金（Ilya Prigogine）於《從混沌到有序》（Order out of Chaos）書中指出：「我們相信人類正邁向一場新的綜合、一種新的自然主義。或許我們終能將重視實驗與定量公式的西方傳統，與諸如中國重視自發、自組織世界觀的傳統結合起來。」"
+            },
+            {
+              "type": "p",
+              "text": "在以宏觀視野關懷全球環境永續的同時，我也獨立投入融合東西方無形文化遺產及醫理身心鍛鍊體系之探索——包括歐洲的「自動人偶與精密製錶機械藝術」（Automata-Horology），以及中國的「內家武術」（Kung fu）。"
+            },
+            {
+              "type": "p",
+              "text": "十八世紀時，兩位鐘錶與自動人偶大師亨利－路易·雅克·德羅（Henri-Louis Jaquet-Droz）及其搭檔尚－弗雷德里克·勒紹（Jean-Frédéric Leschot），正是將製作人偶所累積的精密技術回饋應用於醫療，為身心障礙者打造了兼顧機能與美感的義肢。"
+            },
+            {
+              "type": "p",
+              "text": "為克盡對前人遺志之孝思與傳承，我發起了實現先驅夢想的新計畫：運用我在瑞士製造業督導監製所累積的經驗，發明了次世代環保生態載具，同時投入攸關地球與全人類的重要研究——最終發現存在著一套能統合一切有生命軀體之隨意運動、並賦予無生命物質宛若生命動律的數學定理與公式。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_swiss_manufacturing.jpg",
+              "caption": "瑞士製造工藝監督實務與精密機械傳承文獻（存檔圖照）"
+            },
+            {
+              "type": "p",
+              "text": "這同時也是一項足以帶來無窮應用的「普遍生物力學連桿機構」之發明——堪稱人類史上第一個超越車輪、螺旋槳等古代旋轉元件及當代機器人關節力矩控制的普遍完美機械元件。"
+            },
+            {
+              "type": "p",
+              "text": "它亦是對精神論二元論（Spiritualist Dualism）的數學量化，為生物技術計量學帶來嶄新波瀾。"
+            },
+            {
+              "type": "p",
+              "text": "文藝復興時期的人文主義者本欲透過古典博雅教育復興人性，繼約翰·喀爾文（Jean Calvin）之後引發了宗教改革；隨後出現的伽利略改良荷蘭望遠鏡研發出天文望遠鏡、顯微鏡與溫度計，桑托里奧（Santorio Santorio）隨即將其應用於醫學而發明人類史上第一支體溫計，笛卡兒與史賓諾莎亦活躍於此一時代。"
+            },
+            {
+              "type": "p",
+              "text": "準此，我所發現的隨意運動公式亦可應用於脊椎動物的心肺調節、心室泵血功能、心跳節律與血流動力學研究，進而調節交感神經張力、強化免疫機能並提升自然療癒力。"
+            },
+            {
+              "type": "p",
+              "text": "其後，我更在兩百年前鐘錶機械大師亞伯拉罕－路易·寶璣所倡導的哲學之中，尋獲足以圓融詮釋此項技術革新的根本理論。"
+            },
+            {
+              "type": "p",
+              "text": "是以世人往往將我的工作比喻為「新世代的李奧納多·達文西」。"
+            },
+            {
+              "type": "p",
+              "text": "為系統化展現此機制之無窮應用，整個宏觀工作計畫劃分為十大研究工作包（WP1–WP10），所有基本運動應用模型均可於左側整體宇宙圖譜中即時瀏覽："
+            },
+            {
+              "type": "link_card",
+              "badge": "VIEWER",
+              "label": "於整體宇宙視圖中瀏覽十大研究工作計畫 (WP1–WP10)",
+              "action_cosmos": "COSMOS"
+            },
+            {
+              "type": "p",
+              "text": "我們如今已抵達唯一的奇點（Singular Point）。"
+            },
+            {
+              "type": "p",
+              "text": "過去數年間，透過在世界各地陸續發表應用實例，我的研究已逐漸贏得全球範圍內的理解與共鳴。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ch_martial_arts",
+        "date": "September 23, 2020",
+        "author": "Yutaka Sawai (澤井豐)",
+        "title": {
+          "en": "Chinese Martial Arts & Assisting Invention",
+          "fr": "Arts martiaux chinois & méthode d'invention",
+          "zh-Hant": "中國武術生物力學與發明輔助方法論"
+        },
+        "blocks": {
+          "en": [
+            {
+              "type": "p",
+              "text": "Field of study : History and Philosophy of Oriental Science and Technology"
+            },
+            {
+              "type": "p",
+              "text": "I also began to learn biomechanics through Chinese martial arts. It is Tai Chi master Cornelia Gruber who kindly bestowed me with the opportunity of conversion of a big idea. I developed a new method for assisting invention through spending a unique time with her and German-style board gamers, trained a generic and minimalist decision-making process for immediate adaptation under various different regulatory circumstances."
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "Tai Chi master Cornelia Gruber — YouTube Channel",
+              "href": "https://www.youtube.com/channel/UC0CTbgbmIrkSwJIOX37xhag"
+            },
+            {
+              "type": "p",
+              "text": "I also learned the human duty through the life perspectives of pointed entrepreneurs like her who influenced me. Innovative business entails various risks. Therefore I'm always thinking of an excuse for escape. However, in the end I'm brought up to face the front obstacles. So I have forward momentum to go no matter what. It is an insatiable spirit of inquiry."
+            },
+            {
+              "type": "p",
+              "text": "Master Cornelia had an ex-husband who was a pottery artist who died of intractable disease. Her ex-husband suffered from an insoluble illness that made his whole body muscles go out of control like Amyotrophic Lateral Sclerosis (ALS). She was nursing him for decades using her Tai Chi force. I was invited to her school, I read various literature, studied and practiced. In addition to Tai Chi Chuan, Chinese philosophy (Yin Yang 陰陽, Five elements 五行, Bagua 八卦, Taoism 道教), Qi-gong, Wing Chun martial arts that Ip Man and Bruce Lee preached. On the last day, when her ex-husband launched fireworks, I decided to make the invention to help disabled people. So, in developing the service to help disabled persons, I frequently visited the rehabilitation center and observed organizations and companies that support people who are aiming for social integrations."
+            },
+            {
+              "type": "p",
+              "text": "Conventional researchers have given too much boost to physiological assumptions only, and have followed studies based on statistical points of view because of the needs in computer engineering. As a result, they have gone astray in the labyrinth of metaphysics. So they could never clarify the essence of the movement by sampling and analyzing the motion capturing data."
+            },
+            {
+              "type": "p",
+              "text": "So, I undertook a new research project from 2012. I tried an agglutination of the mathematical philosophical theories of two historic intangible cultural heritages that are related to medical technologies in the east and the west such as European mechanical arts called Automata - Horology, and Chinese internal martial arts called Kung-Fu. By chance, in Switzerland, in addition to Western scientific medicine which was created by Hippocrates of Kos as a doctor in Greece and was developed by Protestantism, there are many alternative medicine exists. For example, a heretic treat technique practiced in the community of Christian antiquity, \"The secret reciters treating burns\". Also such as healers recommended by university hospitals who have a skill to find the affected part by the special perception and insight ability. Civilians believe well and use their services well. I learned about the possibility of exceeding common sense."
+            },
+            {
+              "type": "p",
+              "text": "The best quote in the letter that Jeff Bezos offered me in 1999 was also that:"
+            },
+            {
+              "type": "quote",
+              "text": "\"If at first the idea is not absurd, then there is no hope for it.\" — Albert Einstein"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_jeff_bezos_1999.jpg",
+              "caption": "1999 Letter from Jeff Bezos citing Albert Einstein (Archived Document)"
+            },
+            {
+              "type": "p",
+              "text": "In this way, my first specific invention was made. After a lot of patience in difficult situations, I got a premonition of feasibility when I watched the sprint in the Olympic game of August in London. In November, the first invention of a human running movement mechanism was completed, and in December 2012 the invention of the fundamental biomechanical link mechanism was completed."
+            },
+            {
+              "type": "p",
+              "text": "Then I have discovered that there is a theorem and mathematical formulas that integrate every spirit voluntary movements that exercises terrestrial bodies. So I became able to easily acquire \"ideal (I call it the will of the universe)\" movement models. This means that the voluntary movement of all fuselages and limbs of animals, can be translated in a circular motion at a constant speed. In other words, mathematically, we have taken full control of the behavioral principle of terrestrial organisms such as humans as well as other animals and plants."
+            },
+            {
+              "type": "h3",
+              "text": "Work Plan 2. Biomechanical simulation of humans — Task 2.3 : Funkyman Running"
+            },
+            {
+              "type": "link_card",
+              "badge": "VIEWER",
+              "label": "Inspect Task 2.3 (Funkyman Running) in Holistic Cosmos · External reference: http://goo.gl/tSKt14",
+              "href": "http://goo.gl/tSKt14",
+              "action_cosmos": "2.3"
+            },
+            {
+              "type": "p",
+              "text": "This mechanical element can accelerate his foot when kicking the ground, nevertheless, the source of its rotation keeps constant speed."
+            },
+            {
+              "type": "p",
+              "text": "Consequently, I can see that this mechanism shows the best ideal more than the actual performance of the athlete. I think it is the will of the universe. If it is true, a similar mechanism might be applied to all body parts. In this way, I also succeed to apply the same principle of the mechanism to the body and arms."
+            },
+            {
+              "type": "p",
+              "text": "Also to other animals. Afterwards, I realized examples of biomechanical locomotions of fishes, 4 legged animals, birds, insects, on the basis of the same theorem. I have found that the simplest comprehensive mechanism has the possibility of unlimited application."
+            },
+            {
+              "type": "h2",
+              "text": "Historical Automata & Mechanical Walking Machines"
+            },
+            {
+              "type": "h3",
+              "text": "Circa 1830 · Produced in London, Made in Geneva by Ch. BRUGUIER — The walking android as a wicked fairy godmother"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_bruguier_1.jpg",
+                  "caption": "Ch. Bruguier walking android (c. 1830) — External view"
+                },
+                {
+                  "src": "assets/docs/intro_bruguier_2.jpg",
+                  "caption": "Ch. Bruguier walking android (c. 1830) — Internal linkage mechanism"
+                }
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "Ornithopter, Leonardo da Vinci circa 1488"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_davinci_sketch.jpg",
+                  "caption": "Leonardo da Vinci — Flying machine sketch"
+                },
+                {
+                  "src": "assets/docs/intro_davinci_1488.jpg",
+                  "caption": "Leonardo da Vinci — Design for a Flying Machine (c. 1488)"
+                }
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "Elephant walk mechanism at the watch exhibition of Cox in 1772"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_cox_elephant_1772.jpg",
+              "caption": "James Cox Elephant automaton walking mechanism (1772)",
+              "href": "http://www.sothebys.com/en/auctions/ecatalogue/2012/treasures-princely-taste-l12307/lot.21.html",
+              "href_label": "Sotheby's Lot 21 Archive"
+            },
+            {
+              "type": "p",
+              "text": "Le Monde des Automates, Etude Historique et Technique (2) — Chapuis (Alfred) & Gélis (Édouard), CHAPITRE XXIII — Les Automates et Androïdes Marchants (In the 18th century):"
+            },
+            {
+              "type": "ul",
+              "items": [
+                "An Artificial Horse leading the wheelchairs",
+                "An Artificial Hippocampus leading the gondola at the Versailles palace waterway",
+                "An Artificial Swimming Swan and its improvement",
+                "An Artificial Horse of Von Hamel"
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "Produced in London in 1862 — The walking android of a young daughter by Alfred NEWTON (improved version of replica)"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_newton_android_1.jpg",
+                  "caption": "Alfred Newton walking android (1862) — Front view"
+                },
+                {
+                  "src": "assets/docs/intro_newton_android_2.jpg",
+                  "caption": "Alfred Newton walking android (1862) — Mechanism detail"
+                }
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "1891–1893 — Steam Man — Prof. George Moore (Canadian/American)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_steam_man.jpg",
+              "caption": "1891–1893 Steam Man by Prof. George Moore",
+              "href": "http://cyberneticzoo.com/steammen/1891-1893-steam-man-prof-george-moore-canadianamerican/",
+              "href_label": "cyberneticzoo.com — Steam Man"
+            },
+            {
+              "type": "h3",
+              "text": "1878 — Toy Mechanical Horse — Andrew J. Davis (American)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_davis_horse_us209468.png",
+              "caption": "Patent US209468 — Toy Mechanical Horse (Andrew J. Davis, 1878)",
+              "href": "http://www.google.com/patents/US209468?dq=209468",
+              "href_label": "US Patent 209468"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1878 Toy Mechanical Horse (Andrew J. Davis)",
+              "href": "http://cyberneticzoo.com/walking-machines/1878-toy-mechanical-horse-andrew-j-davis-american/"
+            },
+            {
+              "type": "h3",
+              "text": "1878 — Motors for Propelling Vehicles, or Mechanical Horses — J. Doyle (American)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_doyle_horse_us200266.jpg",
+              "caption": "Patent US200266 — Mechanical Horse (John Doyle, 1878)",
+              "href": "http://www.google.com/patents/US200266?dq=200266",
+              "href_label": "US Patent 200266"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1877 Mechanical Horse (John Doyle)",
+              "href": "http://cyberneticzoo.com/walking-machines/1877-mechanical-horse-john-doyle-american/"
+            },
+            {
+              "type": "h3",
+              "text": "1868 — Automatic Toy / 1876 — Toy Horse — William Farr Goodwin"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_goodwin_1868.jpg",
+                  "caption": "W. F. Goodwin Automatic Toy (U.S. National Archives ID 594926)"
+                },
+                {
+                  "src": "assets/docs/intro_goodwin_walking_toy.jpg",
+                  "caption": "Goodwin Walking Toy Patent Drawing (US61416)"
+                }
+              ]
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "U.S. National Archives (ID 594926) & US Patent 61416",
+              "href": "https://research.archives.gov/id/594926"
+            },
+            {
+              "type": "quote",
+              "text": "William Edward Newton, of the Office for Patents, 66, Chancery-lane, in the county of Middlesex, Civil Engineer, for an invention of \"improvements in automaton toys.\" — Communicated to him from abroad by William Farr Goodwin, of the city of New York, State of New York, United States of America. — Dated 3rd July, 1868."
+            },
+            {
+              "type": "link_card",
+              "badge": "PDF",
+              "label": "The London Gazette, July 9, 1875 (Page 3530)",
+              "href": "https://www.thegazette.co.uk/London/issue/24226/page/3530/data.pdf"
+            },
+            {
+              "type": "youtube",
+              "video_id": "F6Oxt9nY4vk",
+              "caption": "William Farr Goodwin Mechanical Horse Demonstration (YouTube)"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1867 Mechanical Horse (W. Farr Goodwin)",
+              "href": "http://cyberneticzoo.com/walking-machines/1867-mechanical-horse-pat-w-farr-goodwin-american/"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1876 Philadelphia Centennial Steam Men",
+              "href": "http://cyberneticzoo.com/steammen/1876-philadelphia-centennial-steam-men-american/"
+            },
+            {
+              "type": "h3",
+              "text": "Other references : The Silver Swan Automaton & The Peacock Clock"
+            },
+            {
+              "type": "p",
+              "text": "John Joseph Merlin - The Silver Swan Automaton: The mechanism was designed and built by John Joseph Merlin (1735–1803) in conjunction with the London inventor James Cox (1723–1800) in 1773. Peacock clock (horloge du paon), Hermitage Museum St Petersburg, 18th century made by James Cox: The Peacock Clock is a large automaton featuring three life-sized mechanical birds. It was manufactured by the entrepreneur James Cox in the 2nd half of the 18th century and through the influence of Grigory Potemkin it was acquired by Catherine the Great in 1781. Today it is a prominent exhibit in the collections of the Hermitage Museum in Saint Petersburg."
+            },
+            {
+              "type": "youtube",
+              "video_id": "AOXqCuqDOiI",
+              "caption": "The Silver Swan Automaton (Bowes Museum)"
+            },
+            {
+              "type": "youtube",
+              "video_id": "-q0FAYE0_1Y",
+              "caption": "The Peacock Clock — Hermitage Museum"
+            },
+            {
+              "type": "youtube",
+              "video_id": "arQ6U3ev5ic",
+              "caption": "Mechanical Automata Reference (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "In 1546, John Dee produced \"Peace\", an Athenian Old Comedy written by the Greek playwright Aristophanes. So, he made a mechanical scarab and created a scene in which the scarab carrying ration and a person flies to Zeus's palace. That was the first time that a witty machine appeared on the British stage."
+            }
+          ],
+          "fr": [
+            {
+              "type": "p",
+              "text": "Domaine d'étude : Histoire et philosophie des sciences et technologies orientales"
+            },
+            {
+              "type": "p",
+              "text": "J'ai également entrepris l'étude de la biomécanique à travers les arts martiaux chinois. C'est la maître de Tai Chi Cornelia Gruber qui m'offrit généreusement l'occasion d'une conversion décisive d'idée. En partageant un temps précieux avec elle et des joueurs de jeux de société allemands, j'ai développé une nouvelle méthode d'aide à l'invention en entraînant un processus décisionnel minimaliste et générique capable de s'adapter immédiatement à des contraintes réglementaires diverses."
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "Chaîne YouTube de la maître de Tai Chi Cornelia Gruber",
+              "href": "https://www.youtube.com/channel/UC0CTbgbmIrkSwJIOX37xhag"
+            },
+            {
+              "type": "p",
+              "text": "J'ai également appris le sens du devoir humain au contact de personnalités entreprenantes et exigeantes telles qu'elle. L'innovation comporte de multiples risques, et l'esprit cherche toujours une échappatoire ; pourtant, j'ai été éduqué à affronter l'obstacle de front, animé d'une soif inextinguible de recherche."
+            },
+            {
+              "type": "p",
+              "text": "L'ex-mari de Maître Cornelia, artiste céramiste, était atteint d'une maladie incurable proche de la sclérose latérale amyotrophique (SLA) entraînant la perte totale du contrôle musculaire. Pendant des décennies, elle le soigna grâce à la force interne du Tai Chi. Invité dans son école, j'ai étudié la philosophie chinoise (Yin-Yang 陰陽, Cinq Éléments 五行, Bagua 八卦, Taoïsme 道教), le Qi Gong et le Wing Chun transmis par Ip Man et Bruce Lee. Le dernier jour, lorsque son ex-mari lança des feux d'artifice, je pris la résolution de créer des inventions pour venir en aide aux personnes handicapées, fréquentant dès lors centres de rééducation et organismes d'insertion sociale."
+            },
+            {
+              "type": "p",
+              "text": "Les chercheurs conventionnels ont accordé une confiance excessive aux seules hypothèses physiologiques et poursuivi des études purement statistiques dictées par les besoins de l'informatique. Ils se sont ainsi égarés dans un labyrinthe métaphysique sans jamais pouvoir élucider l'essence même du mouvement par le simple échantillonnage de capture de mouvement."
+            },
+            {
+              "type": "p",
+              "text": "C'est pourquoi j'ai engagé à partir de 2012 une synthèse des théories mathématico-philosophiques de deux patrimoines culturels immatériels liés à la médecine d'Orient et d'Occident : l'art européen des automates et de l'horlogerie, et les arts martiaux internes chinois (Kung-fu). En Suisse, à côté de la médecine scientifique issue d'Hippocrate et développée par la tradition protestante, subsistent des pratiques ancestrales telles que les « faiseurs de secret » contre les brûlures ou certains guérisseurs recommandés jusque dans les hôpitaux universitaires pour localiser les lésions par perception directe : j'y ai découvert la possibilité de dépasser les idées reçues."
+            },
+            {
+              "type": "p",
+              "text": "La meilleure citation figurant dans la lettre que Jeff Bezos m'adressa en 1999 était précisément celle-ci :"
+            },
+            {
+              "type": "quote",
+              "text": "« Si une idée n'est pas d'abord absurde, alors il n'y a aucun espoir pour elle. » — Albert Einstein"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_jeff_bezos_1999.jpg",
+              "caption": "Lettre de Jeff Bezos de 1999 citant Albert Einstein (Document d'archive)"
+            },
+            {
+              "type": "p",
+              "text": "C'est ainsi que vit le jour ma première invention concrète. Après une longue patience dans l'adversité, j'eus l'intuition de la faisabilité en observant le sprint des Jeux olympiques de Londres en août 2012 ; en novembre s'achevait le premier mécanisme de course humaine, et en décembre 2012 le mécanisme fondamental de liaison biomécanique."
+            },
+            {
+              "type": "p",
+              "text": "J'ai alors découvert l'existence d'un théorème et de formules mathématiques intégrant l'ensemble des mouvements volontaires des corps terrestres, permettant d'engendrer aisément les mouvements idéaux (« la volonté de l'univers ») : tout mouvement volontaire des troncs et des membres animaux peut être traduit en une rotation circulaire à vitesse constante."
+            },
+            {
+              "type": "h3",
+              "text": "Work Plan 2 — Simulation biomécanique humaine : Task 2.3 (Funkyman Running)"
+            },
+            {
+              "type": "link_card",
+              "badge": "VIEWER",
+              "label": "Inspecter Task 2.3 (Funkyman Running) dans le Cosmos · Lien historique : http://goo.gl/tSKt14",
+              "href": "http://goo.gl/tSKt14",
+              "action_cosmos": "2.3"
+            },
+            {
+              "type": "p",
+              "text": "Cet élément mécanique permet d'accélérer le pied lors de la phase de poussée au sol tout en conservant à la source motrice une vitesse de rotation strictement constante."
+            },
+            {
+              "type": "p",
+              "text": "Ce mécanisme révèle ainsi un idéal dynamique supérieur même à la performance brute de l'athlète : j'y reconnais la volonté de l'univers, et j'ai appliqué ce même principe au tronc et aux bras."
+            },
+            {
+              "type": "p",
+              "text": "Puis je l'ai étendu aux autres animaux — poissons, quadrupèdes, oiseaux et insectes — à partir du même théorème, confirmant qu'un mécanisme élémentaire unique recèle des possibilités d'application illimitées."
+            },
+            {
+              "type": "h2",
+              "text": "Automates historiques et machines marchantes"
+            },
+            {
+              "type": "h3",
+              "text": "Vers 1830 · Produit à Londres, fabriqué à Genève par Ch. BRUGUIER — L'androïde marcheur « Fée Carabosse »"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_bruguier_1.jpg",
+                  "caption": "Androïde marcheur de Ch. Bruguier (v. 1830) — Vue extérieure"
+                },
+                {
+                  "src": "assets/docs/intro_bruguier_2.jpg",
+                  "caption": "Androïde marcheur de Ch. Bruguier (v. 1830) — Mécanisme interne"
+                }
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "Ornithoptère de Léonard de Vinci (vers 1488)"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_davinci_sketch.jpg",
+                  "caption": "Léonard de Vinci — Esquisse de machine volante"
+                },
+                {
+                  "src": "assets/docs/intro_davinci_1488.jpg",
+                  "caption": "Léonard de Vinci — Projet de machine volante (v. 1488)"
+                }
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "Mécanisme de marche de l'éléphant à l'exposition d'horlogerie de James Cox en 1772"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_cox_elephant_1772.jpg",
+              "caption": "Mécanisme de l'éléphant automate de James Cox (1772)",
+              "href": "http://www.sothebys.com/en/auctions/ecatalogue/2012/treasures-princely-taste-l12307/lot.21.html",
+              "href_label": "Archive Sotheby's Lot 21"
+            },
+            {
+              "type": "p",
+              "text": "Le Monde des Automates, Étude Historique et Technique (tome 2) — Alfred Chapuis & Édouard Gélis, Chapitre XXIII « Les Automates et Androïdes Marchants » (XVIIIe siècle) :"
+            },
+            {
+              "type": "ul",
+              "items": [
+                "Un cheval artificiel tirant des fauteuils roulants",
+                "Un hippocampe artificiel tirant la gondole sur le canal du château de Versailles",
+                "Un cygne nageur artificiel et son perfectionnement",
+                "Un cheval artificiel de Von Hamel"
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "Produit à Londres en 1862 — L'androïde marcheur d'une jeune fille par Alfred NEWTON (réplique perfectionnée)"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_newton_android_1.jpg",
+                  "caption": "Androïde marcheur d'Alfred Newton (1862) — Vue d'ensemble"
+                },
+                {
+                  "src": "assets/docs/intro_newton_android_2.jpg",
+                  "caption": "Androïde marcheur d'Alfred Newton (1862) — Détail cinématique"
+                }
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "1891–1893 — Steam Man — Prof. George Moore (Canada / États-Unis)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_steam_man.jpg",
+              "caption": "Steam Man (1891–1893) du Prof. George Moore",
+              "href": "http://cyberneticzoo.com/steammen/1891-1893-steam-man-prof-george-moore-canadianamerican/",
+              "href_label": "cyberneticzoo.com — Steam Man"
+            },
+            {
+              "type": "h3",
+              "text": "1878 — Toy Mechanical Horse — Andrew J. Davis (États-Unis)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_davis_horse_us209468.png",
+              "caption": "Brevet US209468 — Cheval mécanique d'Andrew J. Davis (1878)",
+              "href": "http://www.google.com/patents/US209468?dq=209468",
+              "href_label": "Brevet US209468"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1878 Toy Mechanical Horse (Andrew J. Davis)",
+              "href": "http://cyberneticzoo.com/walking-machines/1878-toy-mechanical-horse-andrew-j-davis-american/"
+            },
+            {
+              "type": "h3",
+              "text": "1878 — Motors for Propelling Vehicles, or Mechanical Horses — John Doyle (États-Unis)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_doyle_horse_us200266.jpg",
+              "caption": "Brevet US200266 — Cheval mécanique de John Doyle (1878)",
+              "href": "http://www.google.com/patents/US200266?dq=200266",
+              "href_label": "Brevet US200266"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1877 Mechanical Horse (John Doyle)",
+              "href": "http://cyberneticzoo.com/walking-machines/1877-mechanical-horse-john-doyle-american/"
+            },
+            {
+              "type": "h3",
+              "text": "1868 — Automatic Toy / 1876 — Toy Horse — William Farr Goodwin"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_goodwin_1868.jpg",
+                  "caption": "Modèle d'archive Goodwin (National Archives ID 594926)"
+                },
+                {
+                  "src": "assets/docs/intro_goodwin_walking_toy.jpg",
+                  "caption": "Planche du brevet Goodwin (US61416)"
+                }
+              ]
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "Archives nationales américaines (ID 594926) & Brevet US61416",
+              "href": "https://research.archives.gov/id/594926"
+            },
+            {
+              "type": "quote",
+              "text": "William Edward Newton, Bureau des brevets, 66 Chancery-lane, Middlesex, ingénieur civil, pour l'invention de « perfectionnements aux jouets automates », communiquée de l'étranger par William Farr Goodwin, de New York — daté du 3 juillet 1868."
+            },
+            {
+              "type": "link_card",
+              "badge": "PDF",
+              "label": "The London Gazette, 9 juillet 1875 (page 3530)",
+              "href": "https://www.thegazette.co.uk/London/issue/24226/page/3530/data.pdf"
+            },
+            {
+              "type": "youtube",
+              "video_id": "F6Oxt9nY4vk",
+              "caption": "Démonstration du cheval mécanique de W. F. Goodwin (YouTube)"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1867 Mechanical Horse (W. Farr Goodwin)",
+              "href": "http://cyberneticzoo.com/walking-machines/1867-mechanical-horse-pat-w-farr-goodwin-american/"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1876 Philadelphia Centennial Steam Men",
+              "href": "http://cyberneticzoo.com/steammen/1876-philadelphia-centennial-steam-men-american/"
+            },
+            {
+              "type": "h3",
+              "text": "Autres références : Le Cygne d'argent & L'Horloge du Paon"
+            },
+            {
+              "type": "p",
+              "text": "Le Cygne d'argent (Silver Swan Automaton) : mécanisme conçu et fabriqué en 1773 par John Joseph Merlin (1735–1803) en collaboration avec l'inventeur londonien James Cox (1723–1800). L'Horloge du Paon (Musée de l'Ermitage, Saint-Pétersbourg) : grand automate du XVIIIe siècle comportant trois oiseaux mécaniques grandeur nature, réalisé par James Cox et acquis en 1781 par Catherine II grâce à Grigori Potemkine."
+            },
+            {
+              "type": "youtube",
+              "video_id": "AOXqCuqDOiI",
+              "caption": "Le Cygne d'argent (Bowes Museum)"
+            },
+            {
+              "type": "youtube",
+              "video_id": "-q0FAYE0_1Y",
+              "caption": "L'Horloge du Paon (Musée de l'Ermitage)"
+            },
+            {
+              "type": "youtube",
+              "video_id": "arQ6U3ev5ic",
+              "caption": "Référence automate mécanique (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "En 1546, John Dee mit en scène « La Paix », comédie antique d'Aristophane, et fabriqua un scarabée mécanique emportant un personnage et ses vivres vers le palais de Zeus — marquant la première apparition d'une machine ingénieuse sur la scène britannique."
+            }
+          ],
+          "zh-Hant": [
+            {
+              "type": "p",
+              "text": "研究領域：東方科學技術史與哲學"
+            },
+            {
+              "type": "p",
+              "text": "我也透過中國內家武術展開對生物力學的探究。太極拳大師康妮莉亞·格魯伯（Cornelia Gruber）賜予我思想轉折的寶貴契機。與她及德式桌遊愛好者共度的時光中，我訓練出能在各種不同規範制約下迅速適應的通用極簡決策歷程，從而創立了一套嶄新的「發明輔助方法論」。"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "太極拳大師康妮莉亞·格魯伯 (Cornelia Gruber) YouTube 頻道",
+              "href": "https://www.youtube.com/channel/UC0CTbgbmIrkSwJIOX37xhag"
+            },
+            {
+              "type": "p",
+              "text": "我也從她這樣意志鮮明、身體力行的開創者身上體悟到人的職責。創新事業伴隨諸多風險，人總會下意識尋找退路與藉口；但我自小被教導要正面迎擊眼前的阻礙，憑藉永不滿足的求知探究精神砥礪前行。"
+            },
+            {
+              "type": "p",
+              "text": "康妮莉亞老師的前夫是一位陶藝家，罹患類似漸凍症（ALS）的不治之症，全身肌肉失去控制；數十年間她始終以深厚的太極內勁悉心照護。承蒙受邀至其武館研習文獻並親自修煉——除太極拳外，更涉獵中國傳統哲學（陰陽、五行、八卦、道家思想）、氣功以及葉問與李小龍所傳承的詠春拳。當師丈在臨終前施放煙火的那一天，我立定決心研製協助身心障礙者自立的發明，並頻繁走訪復健中心及支援社會融合的機構企業。"
+            },
+            {
+              "type": "p",
+              "text": "傳統研究學者過度偏向單純的生理學假設，且因電腦工程需求而沉溺於統計學取樣觀點，最終迷失在形而上學的迷宮之中——單靠擷取並分析動作捕捉（Motion Capture）數據，永遠無法闡明隨意運動的真正本質。"
+            },
+            {
+              "type": "p",
+              "text": "因此，我自 2012 年起推動全新研究計畫，嘗試融合東西方兩大與醫理技術深層相連的無形文化遺產之數理哲學：歐洲的「自動人偶與精密製錶機械藝術」以及中國的「內家武術工夫」。恰巧在瑞士，除發源於希波克拉底並在新教傳統下發揚光大的西方科學醫學外，至今仍保存許多超越常識的民間替代療法——例如基督教古社群流傳下來的止燙傷秘禱口訣（Faiseurs de secret），以及獲大學醫院醫師推薦、憑藉特殊感知洞察病灶的療癒師——這使我領悟到超越世俗成見之可能。"
+            },
+            {
+              "type": "p",
+              "text": "1999 年傑夫·貝佐斯（Jeff Bezos）致予我的信函中，最令我銘記的名言正印證了這一點："
+            },
+            {
+              "type": "quote",
+              "text": "「若一個構想在一開始看來不是荒謬的，那它就毫無希望。」—— 阿爾伯特·愛因斯坦"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_jeff_bezos_1999.jpg",
+              "caption": "1999 年傑夫·貝佐斯來函引用愛因斯坦名言之存檔文獻"
+            },
+            {
+              "type": "p",
+              "text": "正因如此，我的第一項具體發明就此誕生。歷經逆境中的長久忍耐，我在 2012 年 8 月觀看倫敦奧運短跑賽時預見到可行性之曙光；同年 11 月完成了第一套人類奔跑運動機構，12 月更完成了基本生物力學連桿機構的發明。"
+            },
+            {
+              "type": "p",
+              "text": "隨後，我進一步發現存在著一套能統合所有受意志驅動、行使於大地萬物之隨意運動定理與數學公式，使我得以輕易獲得「理想（我稱之為『宇宙意志』）的運動模型」——換言之，一切動物軀幹與四肢之隨意運動，皆可轉譯為等速圓周運動；從數學而言，人類乃至動植物等地表生物之運動行為原理已獲全面掌握。"
+            },
+            {
+              "type": "h3",
+              "text": "工作計畫 2 · 人類生物力學模擬 — Task 2.3 : Funkyman Running"
+            },
+            {
+              "type": "link_card",
+              "badge": "VIEWER",
+              "label": "於整體宇宙圖譜查看 Task 2.3 (Funkyman Running) · 原始參考：http://goo.gl/tSKt14",
+              "href": "http://goo.gl/tSKt14",
+              "action_cosmos": "2.3"
+            },
+            {
+              "type": "p",
+              "text": "此機械元件能在足部蹬地推進時產生強大加速度，同時其動力源之旋轉曲柄始終維持完全恆定的等角速度。"
+            },
+            {
+              "type": "p",
+              "text": "由是觀之，此機構所呈現的動律甚至超越了頂尖運動員的實際體能表現——我深信此乃宇宙意志之顯化，並循同一原理成功應用於人類軀幹與雙臂運動之中。"
+            },
+            {
+              "type": "p",
+              "text": "隨後我將同一基本定理解析推展至魚類、四足獸、飛鳥與昆蟲等生物運動，實證了這個至簡至純的綜合機構蘊含無窮應用的可能。"
+            },
+            {
+              "type": "h2",
+              "text": "歷史自動人偶與機械步行裝置考據圖錄"
+            },
+            {
+              "type": "h3",
+              "text": "約 1830 年 · 倫敦出品、日內瓦 Ch. BRUGUIER 製作 — 步行自動人偶（Wicked Fairy Godmother）"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_bruguier_1.jpg",
+                  "caption": "Ch. Bruguier 步行自動人偶（約 1830 年）外觀"
+                },
+                {
+                  "src": "assets/docs/intro_bruguier_2.jpg",
+                  "caption": "Ch. Bruguier 步行自動人偶內部連桿機構"
+                }
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "李奧納多·達文西 撲翼機手稿（約 1488 年）"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_davinci_sketch.jpg",
+                  "caption": "達文西飛行器構造素描"
+                },
+                {
+                  "src": "assets/docs/intro_davinci_1488.jpg",
+                  "caption": "達文西撲翼飛行器設計圖（約 1488 年）"
+                }
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "1772 年詹姆斯·考克斯（James Cox）鐘錶博覽會「大象步行機構」"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_cox_elephant_1772.jpg",
+              "caption": "1772 年詹姆斯·考克斯大象自動步行機構",
+              "href": "http://www.sothebys.com/en/auctions/ecatalogue/2012/treasures-princely-taste-l12307/lot.21.html",
+              "href_label": "蘇富比拍賣檔案 Lot 21"
+            },
+            {
+              "type": "p",
+              "text": "《自動人偶之世界：歷史與技術研究》（Le Monde des Automates, 第 2 卷）— Chapuis & Gélis 著 · 第 23 章「步行自動人偶與機械人」（十八世紀記載）："
+            },
+            {
+              "type": "ul",
+              "items": [
+                "牽引輪椅前行的機械馬（An Artificial Horse leading the wheelchairs）",
+                "於凡爾賽宮水路牽引貢多拉小舟的機械海馬（An Artificial Hippocampus）",
+                "機械游水天鵝及其改良機構（An Artificial Swimming Swan）",
+                "馮·哈梅爾之機械馬（An Artificial Horse of Von Hamel）"
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "1862 年倫敦出品 — 艾佛烈·牛頓（Alfred NEWTON）幼女步行自動人偶（改良複製品）"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_newton_android_1.jpg",
+                  "caption": "Alfred Newton 步行自動人偶（1862 年）全圖"
+                },
+                {
+                  "src": "assets/docs/intro_newton_android_2.jpg",
+                  "caption": "Alfred Newton 步行自動人偶內部連桿細節"
+                }
+              ]
+            },
+            {
+              "type": "h3",
+              "text": "1891–1893 年 — 蒸汽人（Steam Man）— 喬治·摩爾教授（加拿大／美國）"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_steam_man.jpg",
+              "caption": "喬治·摩爾教授 1891–1893 年蒸汽人",
+              "href": "http://cyberneticzoo.com/steammen/1891-1893-steam-man-prof-george-moore-canadianamerican/",
+              "href_label": "cyberneticzoo.com — Steam Man"
+            },
+            {
+              "type": "h3",
+              "text": "1878 年 — 機械馬玩具（Toy Mechanical Horse）— Andrew J. Davis（美國）"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_davis_horse_us209468.png",
+              "caption": "美國專利 US209468 — 機械馬連桿設計（1878 年）",
+              "href": "http://www.google.com/patents/US209468?dq=209468",
+              "href_label": "美國專利 US209468"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1878 年 Andrew J. Davis 機械馬",
+              "href": "http://cyberneticzoo.com/walking-machines/1878-toy-mechanical-horse-andrew-j-davis-american/"
+            },
+            {
+              "type": "h3",
+              "text": "1878 年 — 車輛推進馬達／機械馬 — John Doyle（美國）"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/intro_doyle_horse_us200266.jpg",
+              "caption": "美國專利 US200266 — John Doyle 機械馬機構（1878 年）",
+              "href": "http://www.google.com/patents/US200266?dq=200266",
+              "href_label": "美國專利 US200266"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1877 年 John Doyle 機械馬",
+              "href": "http://cyberneticzoo.com/walking-machines/1877-mechanical-horse-john-doyle-american/"
+            },
+            {
+              "type": "h3",
+              "text": "1868 年自動機械玩具 / 1876 年機械馬 — 威廉·法爾·古德溫（William Farr Goodwin）"
+            },
+            {
+              "type": "gallery",
+              "items": [
+                {
+                  "src": "assets/docs/intro_goodwin_1868.jpg",
+                  "caption": "古德溫自動步行馬實物照片（美國國家檔案館 ID 594926）"
+                },
+                {
+                  "src": "assets/docs/intro_goodwin_walking_toy.jpg",
+                  "caption": "古德溫機械步行玩具專利圖（US61416）"
+                }
+              ]
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "美國國家檔案館典藏 (ID 594926) 與 US61416 專利",
+              "href": "https://research.archives.gov/id/594926"
+            },
+            {
+              "type": "quote",
+              "text": "駐倫敦大法官巷 66 號專利局土木工程師威廉·愛德華·牛頓，代理美國紐約州紐約市威廉·法爾·古德溫提出「自動機械玩具之改良」專利申請——1868 年 7 月 3 日。"
+            },
+            {
+              "type": "link_card",
+              "badge": "PDF",
+              "label": "《倫敦憲報》(The London Gazette) 1875 年 7 月 9 日第 3530 頁 PDF",
+              "href": "https://www.thegazette.co.uk/London/issue/24226/page/3530/data.pdf"
+            },
+            {
+              "type": "youtube",
+              "video_id": "F6Oxt9nY4vk",
+              "caption": "威廉·法爾·古德溫機械馬實體動作展示（YouTube）"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1867 年 W. F. Goodwin 機械馬",
+              "href": "http://cyberneticzoo.com/walking-machines/1867-mechanical-horse-pat-w-farr-goodwin-american/"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "cyberneticzoo.com — 1876 年費城百年博覽會蒸汽人",
+              "href": "http://cyberneticzoo.com/steammen/1876-philadelphia-centennial-steam-men-american/"
+            },
+            {
+              "type": "h3",
+              "text": "其餘歷史參照：銀天鵝自動人偶（Silver Swan）與孔雀鐘（Peacock Clock）"
+            },
+            {
+              "type": "p",
+              "text": "約翰·約瑟夫·梅林（John Joseph Merlin, 1735–1803）於 1773 年與倫敦發明家詹姆斯·考克斯合作打造《銀天鵝》自動機構；聖彼得堡冬宮博物館典藏的《孔雀鐘》亦由考克斯製於十八世紀後半葉，並於 1781 年經波將金引薦為葉卡捷琳娜大帝所收藏。"
+            },
+            {
+              "type": "youtube",
+              "video_id": "AOXqCuqDOiI",
+              "caption": "銀天鵝自動人偶（Bowes 博物館）"
+            },
+            {
+              "type": "youtube",
+              "video_id": "-q0FAYE0_1Y",
+              "caption": "孔雀鐘（冬宮博物館）"
+            },
+            {
+              "type": "youtube",
+              "video_id": "arQ6U3ev5ic",
+              "caption": "歷史精密自動機械影像參考（YouTube）"
+            },
+            {
+              "type": "p",
+              "text": "早在 1546 年，約翰·迪伊（John Dee）排演古希臘劇作家阿里斯托芬喜劇《和平》時，曾製作一隻能搭載演員與糧秣飛向宙斯神殿的機械聖甲蟲——成為英國戲劇史上首度登場的機巧自動裝置。"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "essay-anamnesis": {
+    "id": "essay-anamnesis",
+    "schema": "bfea_document_v1",
+    "default_chapter": "ch_anamnesis",
+    "title": {
+      "en": "Essay · Anamnesis (2021)",
+      "fr": "Essai · Anamnesis (2021)",
+      "zh-Hant": "哲思隨筆 · 想起 (Anamnesis, 2021)"
+    },
+    "chapters": [
+      {
+        "id": "ch_anamnesis",
+        "date": "2021",
+        "author": "Yutaka Sawai (澤井豐)",
+        "title": {
+          "en": "Anamnesis",
+          "fr": "Anamnesis (FR original)",
+          "zh-Hant": "想起 (Anamnesis)"
+        },
+        "blocks": {
+          "en": [
+            {
+              "type": "p",
+              "text": "In 2012–2015, all activities related to my project had been permitted in France by the long residency permit \"Skill and Talent\"."
+            },
+            {
+              "type": "p",
+              "text": "Then having made the first invention,"
+            },
+            {
+              "type": "youtube",
+              "video_id": "SQf8lzkgP74",
+              "caption": "First Invention Demonstration (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "I moved toward unconsciously to the National Library of France (BnF). So, at the underground library facility for researchers, I found a microfilm of an essay written by Abraham-Louis Breguet being the key to clarify the mystery of my inventions."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_amv_breguet.jpg",
+              "caption": "Abraham-Louis Bréguet (1811) — Essay on Animal Force & Voluntary Movement",
+              "href": "assets/docs/Essay_A-LBreguet1811.pdf",
+              "href_label": "Read Breguet (1811) Manuscript PDF"
+            },
+            {
+              "type": "p",
+              "text": "The following year, at the cafe near the Pompidou Center, I invented the first formula when I watched two water glasses roll."
+            },
+            {
+              "type": "youtube",
+              "video_id": "38E8JKCXHag",
+              "caption": "The First Unified Formula (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "The next day, in the Latin Quarter, I found a monograph on the trajectory of insect wings by Étienne-Jules Marey which demonstrated the structural relevance of the formula."
+            },
+            {
+              "type": "p",
+              "text": "Thanks to this wealth, I was able to invent the mechanism of insect wings without any difficulty."
+            },
+            {
+              "type": "youtube",
+              "video_id": "_JnoZTc-1Jg",
+              "caption": "Insect Wing Mechanism I (YouTube)"
+            },
+            {
+              "type": "youtube",
+              "video_id": "GzYZXYPRflk",
+              "caption": "Insect Wing Mechanism II (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "Do you think these discoveries were just a coincidence?"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_breguet_marey.jpg",
+              "caption": "Bréguet (1811) & Étienne-Jules Marey — Historical Resonance"
+            },
+            {
+              "type": "p",
+              "text": "I think this is because I'm following heaven's way and it is not one's way."
+            },
+            {
+              "type": "p",
+              "text": "In other words, like the uncertainty principle of quantum theory, did Breguet in the 18th century write after receiving my request of modern time? If I didn't observe it in the BnF, his essay might not exist in this world!"
+            },
+            {
+              "type": "p",
+              "text": "Let's take a leap of imagination in a high-dimensional manner."
+            },
+            {
+              "type": "p",
+              "text": "Where do the ideas come from? Why did I find the idea? It's an agenda beneficial to everyone. I will be able to find that answer clearly, that would suggest an inspiration motive for the people to open up the future."
+            },
+            {
+              "type": "p",
+              "text": "There are many people in the world who have made more efforts and studies than I did. But unfortunately they will not make innovative discoveries. They are not like me. Why?"
+            },
+            {
+              "type": "p",
+              "text": "Each function of our body's organs is a device that receives external clues, but apart from that, we have a quest function for inner self."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_hoffmann.jpg",
+              "caption": "E.T.A. Hoffmann — \"Automata\""
+            },
+            {
+              "type": "quote",
+              "text": "A long ago, in the tales of E.T.A. Hoffmann, I found the title \"Automata\". In that moment, I got an inspiration that I can reinstate to my original profession. This feeling never taught by anyone else is very important in my life. Despite not being taught by anyone, I feel that I knew it from long ago."
+            },
+            {
+              "type": "quote",
+              "text": "Ancient philosophers like Laozi in China and Plato in Greece explained what I felt. Even though I have not got any knowledge, I know already. I get awareness well from my unknowingness."
+            },
+            {
+              "type": "quote",
+              "text": "The philosophers of ancient Greece called it Anamnesis. Before being born, humans know the truth of the universe. However we forget everything when we are born. So, we are reminded again in our lives of what we forgot when we were born."
+            },
+            {
+              "type": "p",
+              "text": "However, narcissists and egoists who are thinking only about themselves never recall such divine ideas till the end of life. For example, I will not enter the basket when throwing basketball a number of times when I am alone in practice."
+            },
+            {
+              "type": "p",
+              "text": "However, in a match, when a colleague who was interrupted by the enemies handed the ball to me, I was \"selfless\" and shot a long shot reflexively. The ball enters the basket. Thus, in a state of non-attachment sharpening the inner soul, our experiences \"recall\" us the nature of will based on external clues. Then, finally, we can break our inner shells and emerge to the outer world. That is accomplishment and is that the ball that my colleague gave me entered the basket."
+            },
+            {
+              "type": "p",
+              "text": "There is the anima mundi in the continuum mechanics of this collective will."
+            },
+            {
+              "type": "p",
+              "text": "Interestingly, concerning the act of sharpening the inner soul, Ancient Greek philosophers urged to recall geometric symbols."
+            },
+            {
+              "type": "p",
+              "text": "At that stage, I placed my mind on Kant's moral ethics and finally reached the octagonal formula."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_octagonal.png",
+              "caption": "The Octagonal Formula (Task 6.2) — Twin Kármán Vortex Star-Octagon",
+              "action_formula": "formula-octagonal"
+            }
+          ],
+          "fr": [
+            {
+              "type": "p",
+              "text": "En 2012-2015, toutes les activités liées à mon projet avaient été autorisées en France par le long titre de séjour « Compétence et Talent »."
+            },
+            {
+              "type": "p",
+              "text": "Puis, ayant fait la première invention,"
+            },
+            {
+              "type": "youtube",
+              "video_id": "SQf8lzkgP74",
+              "caption": "Démonstration de la première invention (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "Je me suis rendu inconsciemment à la Bibliothèque nationale de France (BnF). Ainsi, à la bibliothèque souterraine réservée aux chercheurs, j'ai trouvé un microfilm d'un essai écrit par Abraham-Louis Breguet, qui était la clé pour clarifier le mystère de mes inventions."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_amv_breguet.jpg",
+              "caption": "Abraham-Louis Bréguet (1811) — Essai sur la force animale et sur le principe du mouvement volontaire",
+              "href": "assets/docs/Essay_A-LBreguet1811.pdf",
+              "href_label": "Lire le manuscrit PDF de Bréguet (1811)"
+            },
+            {
+              "type": "p",
+              "text": "L'année suivante, au café près du Centre Pompidou, j'ai inventé la première formule en voyant deux verres à eau se rouler."
+            },
+            {
+              "type": "youtube",
+              "video_id": "38E8JKCXHag",
+              "caption": "Première formule unifiée (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "Le lendemain, au Quartier latin, j'ai trouvé une monographie de trajectoire des ailes d'insectes par Étienne-Jules Marey qui démontrait la pertinence structurelle de la formule."
+            },
+            {
+              "type": "p",
+              "text": "Grâce à cette richesse, j'ai pu inventer le mécanisme des ailes d'insecte sans aucune difficulté."
+            },
+            {
+              "type": "youtube",
+              "video_id": "_JnoZTc-1Jg",
+              "caption": "Mécanisme des ailes d'insecte I (YouTube)"
+            },
+            {
+              "type": "youtube",
+              "video_id": "GzYZXYPRflk",
+              "caption": "Mécanisme des ailes d'insecte II (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "Pensez-vous que ces découvertes n'étaient qu'une coïncidence ?"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_breguet_marey.jpg",
+              "caption": "Bréguet (1811) et Étienne-Jules Marey"
+            },
+            {
+              "type": "p",
+              "text": "Je pense que c'est parce que je suis sur la voie du ciel et ce n'est pas la voie de soi."
+            },
+            {
+              "type": "p",
+              "text": "En d'autres termes, comme le principe d'incertitude de la théorie quantique, au 18ème siècle Breguet a écrit après avoir reçu ma demande de l'époque moderne ? Si je n'avais pas observé à la BnF, son essai pourrait ne pas exister dans ce monde !"
+            },
+            {
+              "type": "p",
+              "text": "Faisons un saut d'imagination d'une manière haute dimensionnelle."
+            },
+            {
+              "type": "p",
+              "text": "D'où viennent les idées ? Pourquoi ai-je eu l'idée ? Ca vous recommande de penser à cela. C'est un agenda bénéfique pour tout le monde. Je vais pouvoir trouver la réponse clairement, cela suggérerait un motif d'inspiration pour que les gens ouvrent la porte de l'avenir."
+            },
+            {
+              "type": "p",
+              "text": "Il y a beaucoup de gens dans le monde qui ont fait plus d'efforts et d'études que moi. Mais malheureusement, ils ne feront pas de découvertes novatrices comme moi. Pourquoi ?"
+            },
+            {
+              "type": "p",
+              "text": "Chaque fonction des organes de notre corps est un dispositif qui reçoit des indices externes, mais à part cela, nous avons une fonction de quête pour soi intérieur."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_hoffmann.jpg",
+              "caption": "E.T.A. Hoffmann — « Automata »"
+            },
+            {
+              "type": "quote",
+              "text": "Il y a longtemps, dans les récits de E.T.A. Hoffmann, j'ai trouvé le titre Automata. À ce moment-là, j'ai eu une inspiration que je pouvais réintégrer dans mon métier d'origine. Ce sentiment que personne d'autre ne m'a jamais enseigné est très important dans ma vie. Bien que personne ne l'ait enseigné, je sens que je le savais depuis longtemps."
+            },
+            {
+              "type": "quote",
+              "text": "Des philosophes anciens comme Laozi en Chine et Platon en Grèce ont expliqué mon ressenti. C'est tel que même si je n'ai aucune connaissance, je le sais déjà. Je prends bien la conscience de mon non-savoir."
+            },
+            {
+              "type": "quote",
+              "text": "Les philosophes de la Grèce antique l'appelaient Anamnesis. Avant de naître, les humains connaissent la vérité de l'univers. Mais, nous oublions tout quand nous sommes nés. Donc, nous nous souvenons de nouveau dans nos vies de ce que nous avons oublié à notre naissance."
+            },
+            {
+              "type": "p",
+              "text": "Les narcissiques et les égoïstes qui ne pensent qu'à eux-mêmes ne se souviennent jamais de telles idées divines jusqu'à la fin de leur vie. Par exemple, je ne vais pas entrer dans le panier lorsque je lance le basket-ball à plusieurs reprises lorsque je suis seul à la pratique."
+            },
+            {
+              "type": "p",
+              "text": "D'autre part, dans un match, quand un collègue qui a été interrompu par les ennemis m'a tendu le ballon, j'étais avec un « désintéressement » et réflexivement j'ai tiré un long coup. Le ballon entre dans le panier miraculeusement. Ainsi, dans un état de non-attachement affûtant l'âme intérieure, nos expériences nous « rappellent » la nature de la volonté basée sur des indices extérieurs. Enfin, nous pouvons casser nos coquilles intérieures et émerger dans le monde extérieur. C'est un exploit et c'est la balle que mon collègue m'a donnée qui est entrée dans le panier."
+            },
+            {
+              "type": "p",
+              "text": "Il y a l'anima mundi dans la mécanique du continuum de cette volonté collective."
+            },
+            {
+              "type": "p",
+              "text": "Il est intéressant de noter qu'en ce qui concerne l'acte d'affûtage de l'âme intérieure, les philosophes grecs anciens invitaient à se rappeler les symboles géométriques."
+            },
+            {
+              "type": "p",
+              "text": "À ce stade, j'ai placé mon esprit sur l'éthique morale de Kant et j'ai finalement atteint la formule octogonale."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_octagonal.png",
+              "caption": "La Formule Octogonale (Task 6.2) — Ouvrir dans le simulateur",
+              "action_formula": "formula-octagonal"
+            }
+          ],
+          "zh-Hant": [
+            {
+              "type": "p",
+              "text": "2012 至 2015 年間，法國政府以長期「傑出人才居留證」（Compétence et Talent）核准我推行此項研究計畫的所有創作活動。"
+            },
+            {
+              "type": "p",
+              "text": "在完成最初的發明之後——"
+            },
+            {
+              "type": "youtube",
+              "video_id": "SQf8lzkgP74",
+              "caption": "最初發明機構示範（YouTube）"
+            },
+            {
+              "type": "p",
+              "text": "我彷彿受冥冥之引，走進法國國家圖書館（BnF）地下研究書庫，在那裡尋獲亞伯拉罕－路易·寶璣闡述我發明奧秘的論文微縮膠捲。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_amv_breguet.jpg",
+              "caption": "亞伯拉罕－路易·寶璣（1811）手稿真跡",
+              "href": "assets/docs/Essay_A-LBreguet1811.pdf",
+              "href_label": "閱讀寶璣（1811）手稿 PDF"
+            },
+            {
+              "type": "p",
+              "text": "翌年，在龐畢度中心旁的咖啡館裡，我看見兩只水杯滾動，遂頓悟出第一套統一公式（The Formula）。"
+            },
+            {
+              "type": "youtube",
+              "video_id": "38E8JKCXHag",
+              "caption": "第一套統一公式（YouTube）"
+            },
+            {
+              "type": "p",
+              "text": "就在隔日，於巴黎拉丁區，我偶然覓得法國生理學先驅艾蒂安－朱爾·馬雷（Étienne-Jules Marey）關於昆蟲振翅軌跡的專著，恰恰印證了該公式結構上的嚴密適切。"
+            },
+            {
+              "type": "p",
+              "text": "託此厚賜之福，我毫不費力地便發明了昆蟲振翅機構。"
+            },
+            {
+              "type": "youtube",
+              "video_id": "_JnoZTc-1Jg",
+              "caption": "昆蟲振翅機構 I（YouTube）"
+            },
+            {
+              "type": "youtube",
+              "video_id": "GzYZXYPRflk",
+              "caption": "昆蟲振翅機構 II（YouTube）"
+            },
+            {
+              "type": "p",
+              "text": "試問這些連番相遇果真只是巧合嗎？"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_breguet_marey.jpg",
+              "caption": "寶璣（1811）與艾蒂安－朱爾·馬雷（Marey）跨越兩世紀之共鳴"
+            },
+            {
+              "type": "p",
+              "text": "我深信這是行乎「天道」、而非一己「私智」之故。"
+            },
+            {
+              "type": "p",
+              "text": "換言之，猶如量子理論的測不準與觀察者效應：彷彿十八世紀的寶璣感應了現代的我之叩問才提筆著述；倘若當日我未曾於法圖地下室觀測，他的這篇論文或許便不存在於此世界。"
+            },
+            {
+              "type": "p",
+              "text": "且讓我們在更高維度上展開想像力的飛躍。"
+            },
+            {
+              "type": "p",
+              "text": "靈感究竟從何而來？為何我能覓得這個構想？這是關乎眾人福祉之課題——若能清晰尋獲解答，將可為世人開啟通往未來的靈感契機。"
+            },
+            {
+              "type": "p",
+              "text": "世間勤奮苦學者比我更甚者不計其數，然多數人終究難以做出原創性發現。何以致此？"
+            },
+            {
+              "type": "p",
+              "text": "人體各感官器官乃接收外在線索之裝置；但除此之外，我們心靈深處尚懷有一種「向內求索真我」之機能。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_hoffmann.jpg",
+              "caption": "E.T.A. 霍夫曼《自動人偶》(Automata)"
+            },
+            {
+              "type": "quote",
+              "text": "久遠以前，我在霍夫曼（E.T.A. Hoffmann）的小說集中看見「自動人偶」（Automata）之標題，當下即湧現重返本命志業的靈感。這份無人傳授卻宛若宿昔早知的感受，貫穿了我的人生。"
+            },
+            {
+              "type": "quote",
+              "text": "先秦之老子與古希臘之柏拉圖，皆曾道破此一體驗——「不出戶，知天下」，雖未習俗學，卻早已洞悉；從己之無知之中反照澄明。"
+            },
+            {
+              "type": "quote",
+              "text": "古希臘哲人稱此為「想起」（Anamnesis）：人在誕生前本已知曉宇宙真理，出生時盡數遺忘，唯有於此生之中，藉機緣重新喚醒降生前遺忘之真知。"
+            },
+            {
+              "type": "p",
+              "text": "然若沉溺自私與自戀執念之徒，終身無緣喚起此等神聖理念。例如當我獨自練習投籃時，投了無數球仍屢投不中；"
+            },
+            {
+              "type": "p",
+              "text": "然而一旦置身正式賽場、隊友於對手重圍包夾下傳來關鍵一球，在「無我」忘私之剎那順勢反射性遠投出手，球竟奇蹟般應聲破網。在無執澄明之心境下磨礪內在靈魂，外在機緣喚醒意志本質，方能破除自我外殼顯化於世——那隊友傳來而入網的球，正是圓成之道。"
+            },
+            {
+              "type": "p",
+              "text": "在這股集體意志的連續統力學之中，存在著「世界靈魂」（Anima Mundi）。"
+            },
+            {
+              "type": "p",
+              "text": "耐人尋味的是，古希臘哲學家在談及磨礪內在靈魂之法時，正勸人「回憶幾何圖形」。"
+            },
+            {
+              "type": "p",
+              "text": "行至彼境，我將心念安頓於康德的道德倫理之上，終於豁然抵達完整對稱的「八角公式」。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_octagonal.png",
+              "caption": "八角完全公式（Task 6.2）— 雙卡門渦街雙連桿星形八角機構",
+              "action_formula": "formula-octagonal"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ch_heaven",
+        "date": "2021",
+        "author": "Yutaka Sawai (澤井豐)",
+        "title": {
+          "en": "The Way of Heaven · Arm of Iron",
+          "fr": "La Voie du Ciel · Bras de Fer",
+          "zh-Hant": "天道與鐵臂將軍"
+        },
+        "blocks": {
+          "en": [
+            {
+              "type": "p",
+              "text": "One day, in the castle of Saint-Germain-en-Laye, at the museum of archeology, I was talking with an elder lady while watching relics of Celtic peoples who had inhabited Gaul."
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "Château de Saint-Germain-en-Laye (Location)",
+              "href": "https://goo.gl/maps/XdDjoGqpw8tvyQ6j6"
+            },
+            {
+              "type": "p",
+              "text": "She said, \"Your life work is very pointed. The world of automata and horology. Mainly, it is an art of Central Europe. So your long-term memory will realise it.\" (I have a strong autobiographical memory.)"
+            },
+            {
+              "type": "p",
+              "text": "Looking back retroactively my way (that is not one's way, but is the way of heaven) reach the Huguenots, the ethnoreligious group of French Protestants who follow the Reformed tradition. These European Protestant rebels fought many independence wars all over the world in opposition to the centralization. As we have seen so far, the manufacturing industry has evolved from the originality and ingenuity of Protestantism which fought against Catholic tyranny."
+            },
+            {
+              "type": "p",
+              "text": "I'm not a Christian. I'm skeptical and maintain a constant distance from all faith in order to follow unselfishly the progress of the universe. However, I properly inherited the will of predecessors in order to achieve filial piety for their work."
+            },
+            {
+              "type": "p",
+              "text": "The French-speaking country of Switzerland, where I started my career, was also once the territory of the Duke of Orleans."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_orleans_arms.jpg",
+              "caption": "Coats of arms of Henri I d'Orléans, Duke of Longueville and his wife, Catherine de Gonzague"
+            },
+            {
+              "type": "p",
+              "text": "Henri Ier d'Orléans, Duke of Longueville and Estouteville, Prince of Châtelaillon, Count of Neufchâtel and Valangin, Tancarville, peer of France. When liberated in 1589, he went to meet François de la Noue, Lord of La Noue-Briord, La Roche-Bernard and Montreuil-Bonnin. Then they won the Battle of Senlis on 17 May."
+            },
+            {
+              "type": "p",
+              "text": "At Senlis, the Catholic Leaguers under Charles, Duke of Aumale were totally defeated. They were overwhelmed chiefly on the rush attack by the great skills of veteran François de la Noue, who allured enemies much superior in force."
+            },
+            {
+              "type": "h2",
+              "text": "The founding of the Netherlands, Huguenots, Artificial iron arm"
+            },
+            {
+              "type": "h3",
+              "text": "Saint-Germain-en-Laye, La Rochelle, Borgerhout (16th century)"
+            },
+            {
+              "type": "p",
+              "text": "Let us glorify the divine providence of bodies and spirits."
+            },
+            {
+              "type": "p",
+              "text": "I show you one of my best inventions."
+            },
+            {
+              "type": "youtube",
+              "video_id": "f9hs7KoX0Z4",
+              "caption": "Articulated Hand & Arm Mechanism Demonstration (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "We travel back in the 16th century to find a trace of early articulated human-devices."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_jeanne_dalbret.jpg",
+              "caption": "Jeanne d'Albret, Queen of Navarre"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_francois_la_noue.jpg",
+              "caption": "François de La Noue, called « Arm of Iron »"
+            },
+            {
+              "type": "p",
+              "text": "In 1528, in the palace of the royal court at Saint-Germain-en-Laye, Jeanne d'Albret was born. She became the queen regnant of Navarre, but she did not possess physical strength. In fact, she was always frail and then got tuberculosis. But she possessed a strength of will and a strength of character that held her up when she seemed the most helpless."
+            },
+            {
+              "type": "p",
+              "text": "In 1570, she showed tender interest to a captain who was seriously injured. He was the famous Huguenot captain, François de La Noue who led the Huguenot rebel army in numerous independent wars, contributed to undermine the pervasive authority of the Roman Catholic church. But at that time, he had shattered his left hand at the siege of Fontenay. He wished death, pessimistically thinking that he could no longer serve. But under the persuasion of Jeanne d'Albret and the encouragement of his comrades' protestants, he changed his view, so became to aspire to come back."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_jeanne_huguenots.jpg",
+              "caption": "Jeanne d'Albret, Queen of Navarre addressing the Huguenot Soldiers"
+            },
+            {
+              "type": "p",
+              "text": "At the request of the queen of Navarre, one mechanician of La Rochelle made an ingenious device to adapt the arm of the Huguenot captain. Thanks to this prosthesis, he could still wage war and even guide his horse. The mechanical fingers articulations were able to move independent. From this time, he began to be nicknamed \"Arm of Iron\"."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_iron_arm.jpg",
+              "caption": "16th-century mechanical iron hand & prosthesis of François de La Noue (\"Bras de Fer\")"
+            },
+            {
+              "type": "p",
+              "text": "Nine years later, when the Union of Utrecht was uprising against the reconquest by the Spanish army, this Huguenot captain fought for the founding of the Netherlands while cooperating with the English army."
+            },
+            {
+              "type": "h3",
+              "text": "The Battle of Borgerhout (1579)"
+            },
+            {
+              "type": "youtube",
+              "playlist_id": "PLDDbMnZXrLrkU-vgKw93wHJTVJXhazCcF",
+              "caption": "Mechanical Finger / Grip Series Playlist (YouTube)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_borgerhout_1579.jpg",
+              "caption": "The Battle of Borgerhout (1579)"
+            },
+            {
+              "type": "p",
+              "text": "After then, when the captain was kept confined for five years in a prison at Limburg and was in captivity, he recognised his responsibilities patiently and wrote his celebrated \"Discours politiques et militaires\". So he told his ideas and proposals on education, politics, war, religion."
+            },
+            {
+              "type": "link_card",
+              "badge": "BNF",
+              "label": "Gallica BnF — Discours politiques et militaires du seigneur de La Noue (1587)",
+              "href": "https://gallica.bnf.fr/ark:/12148/bpt6k1040354v/f16.image.mini.auto=2"
+            },
+            {
+              "type": "p",
+              "text": "A work which was then published in many countries and had an immense influence on the soldiers of all nations. I also learned from him."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_discours_la_noue.jpg",
+              "caption": "Discours politiques et militaires (1587 Edition)"
+            }
+          ],
+          "fr": [
+            {
+              "type": "p",
+              "text": "Un jour, au château de Saint-Germain-en-Laye, au musée d'archéologie nationale, je m'entretenais avec une dame âgée tout en contemplant les vestiges des peuples celtes ayant peuplé la Gaule."
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "Château de Saint-Germain-en-Laye (Localisation)",
+              "href": "https://goo.gl/maps/XdDjoGqpw8tvyQ6j6"
+            },
+            {
+              "type": "p",
+              "text": "Elle me dit : « L'œuvre de votre vie est très singulière : le monde des automates et de l'horlogerie. C'est avant tout un art d'Europe centrale ; votre mémoire à long terme le réalisera. » (Je possède une forte mémoire autobiographique.)"
+            },
+            {
+              "type": "p",
+              "text": "En contemplant rétrospectivement mon chemin — non la voie de soi, mais la voie du ciel — je remonte jusqu'aux Huguenots, ce groupe ethno-religieux des protestants français de tradition réformée qui menèrent maintes guerres d'indépendance contre la centralisation. L'industrie manufacturière est précisément issue de l'originalité et de l'ingéniosité du protestantisme dressé contre la tyrannie."
+            },
+            {
+              "type": "p",
+              "text": "Je ne suis pas chrétien ; je demeure sceptique et tiens une distance égale vis-à-vis de toute croyance afin de suivre sans égoïsme le progrès de l'univers. Néanmoins, j'ai fidèlement hérité de la volonté des prédécesseurs par piété filiale envers leur œuvre."
+            },
+            {
+              "type": "p",
+              "text": "La Suisse romande, où j'ai entamé ma carrière, relevait elle aussi jadis de la maison d'Orléans."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_orleans_arms.jpg",
+              "caption": "Armoiries d'Henri Ier d'Orléans, duc de Longueville, et de son épouse Catherine de Gonzague"
+            },
+            {
+              "type": "p",
+              "text": "Henri Ier d'Orléans, duc de Longueville et d'Estouteville, prince de Châtelaillon, comte de Neufchâtel et Valangin, pair de France : libéré en 1589, il rejoignit François de La Noue, seigneur de La Noue-Briord, et ils remportèrent la bataille de Senlis le 17 mai."
+            },
+            {
+              "type": "p",
+              "text": "À Senlis, les ligueurs catholiques commandés par Charles, duc d'Aumale, subirent une défaite totale face à l'assaut audacieux mené par le vétéran François de La Noue malgré la supériorité numérique ennemie."
+            },
+            {
+              "type": "h2",
+              "text": "Fondation des Pays-Bas, Huguenots et Bras de Fer articulé"
+            },
+            {
+              "type": "h3",
+              "text": "Saint-Germain-en-Laye, La Rochelle, Borgerhout (XVIe siècle)"
+            },
+            {
+              "type": "p",
+              "text": "Glorifions la providence divine des corps et des esprits."
+            },
+            {
+              "type": "p",
+              "text": "Je vous présente ici l'une de mes meilleures inventions."
+            },
+            {
+              "type": "youtube",
+              "video_id": "f9hs7KoX0Z4",
+              "caption": "Démonstration d'un mécanisme articulé de main et de bras (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "Remontons au XVIe siècle pour retrouver la trace des premiers dispositifs humains articulés."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_jeanne_dalbret.jpg",
+              "caption": "Jeanne d'Albret, reine de Navarre"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_francois_la_noue.jpg",
+              "caption": "François de La Noue, dit « Bras de Fer »"
+            },
+            {
+              "type": "p",
+              "text": "Née en 1528 au château de Saint-Germain-en-Laye, Jeanne d'Albret devint reine de Navarre ; de santé fragile et atteinte de tuberculose, elle possédait néanmoins une force de volonté et de caractère remarquable dans les pires épreuves."
+            },
+            {
+              "type": "p",
+              "text": "En 1570, elle s'émut du sort d'un capitaine grièvement blessé au siège de Fontenay : l'illustre chef huguenot François de La Noue, qui avait eu le bras gauche brisé et souhaitait mourir plutôt que de ne pouvoir plus servir. Sur l'insistance de Jeanne d'Albret et les encouragements de ses compagnons, il retrouva l'espoir de reprendre le combat."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_jeanne_huguenots.jpg",
+              "caption": "Jeanne d'Albret haranguant les soldats huguenots"
+            },
+            {
+              "type": "p",
+              "text": "À la demande de la reine de Navarre, un mécanicien de La Rochelle conçut un ingénieux appareil adapté au bras du capitaine. Grâce à cette prothèse dont les articulations des doigts étaient mobiles de façon indépendante, il put reprendre la campagne et conduire son cheval : c'est de là qu'il fut surnommé « Bras de Fer »."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_iron_arm.jpg",
+              "caption": "Prothèse mécanique articulée dite « Bras de Fer » (XVIe siècle)"
+            },
+            {
+              "type": "p",
+              "text": "Neuf ans plus tard, lorsque l'Union d'Utrecht se souleva contre l'armée espagnole, le capitaine combattit aux côtés des troupes anglaises pour l'indépendance des Pays-Bas."
+            },
+            {
+              "type": "h3",
+              "text": "La bataille de Borgerhout (1579)"
+            },
+            {
+              "type": "youtube",
+              "playlist_id": "PLDDbMnZXrLrkU-vgKw93wHJTVJXhazCcF",
+              "caption": "Liste de lecture — Mécanismes de préhension et doigts articulés (YouTube)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_borgerhout_1579.jpg",
+              "caption": "La bataille de Borgerhout (1579)"
+            },
+            {
+              "type": "p",
+              "text": "Captif ensuite durant cinq années au château de Limbourg, François de La Noue médita patiemment et rédigea ses célèbres « Discours politiques et militaires » traitant d'éducation, de politique, de guerre et de religion."
+            },
+            {
+              "type": "link_card",
+              "badge": "BNF",
+              "label": "Gallica BnF — Discours politiques et militaires du seigneur de La Noue (1587)",
+              "href": "https://gallica.bnf.fr/ark:/12148/bpt6k1040354v/f16.image.mini.auto=2"
+            },
+            {
+              "type": "p",
+              "text": "Publié dans de nombreux pays, l'ouvrage exerça une influence considérable dans toute l'Europe ; j'ai moi-même beaucoup appris de lui."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_discours_la_noue.jpg",
+              "caption": "Discours politiques et militaires (Édition 1587)"
+            }
+          ],
+          "zh-Hant": [
+            {
+              "type": "p",
+              "text": "某日，我在法國聖日耳曼昂萊城堡（Saint-Germain-en-Laye）的國立考古博物館裡，一面觀賞高盧凱爾特民族遺物，一面與一位長者婦人交談。"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "聖日耳曼昂萊城堡地理位置",
+              "href": "https://goo.gl/maps/XdDjoGqpw8tvyQ6j6"
+            },
+            {
+              "type": "p",
+              "text": "她對我說道：「你一生的志業非常明確——就是自動人偶與精密鐘錶的世界，這主要是中歐的藝術；你的長期記憶將會實現它。」（我自身亦擁有極強烈的自傳體記憶。）"
+            },
+            {
+              "type": "p",
+              "text": "回首來時路——那非一己私智之路，實乃上天所引之天道——竟一路追溯至十六世紀循改革宗傳統、為對抗中央極權壓迫而在世界各地展開獨立戰爭的法國新教「胡格諾派」（Huguenots）。近代精密製造業，正是在反抗專制的新教原創與巧思之中孕育演進而來。"
+            },
+            {
+              "type": "p",
+              "text": "我並非基督徒，我對一切宗教信仰皆抱持審慎距離，以求無私地追隨宇宙之演化進步；但為實踐對先賢心血的孝思，我虔誠承續了前人之遺志。"
+            },
+            {
+              "type": "p",
+              "text": "我展開事業起點的瑞士法語區，歷史上也曾是奧爾良公爵（隆格維爾公爵）之領地。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_orleans_arms.jpg",
+              "caption": "隆格維爾公爵亨利一世 · 奧爾良與夫人卡特琳 · 德 · 貢扎格紋章"
+            },
+            {
+              "type": "p",
+              "text": "奧爾良公爵暨納沙泰爾與瓦朗然伯爵亨利一世（Henri Ier d'Orléans）於 1589 年獲釋後，立刻前往會晤胡格諾領袖弗朗索瓦·德·拉·努（François de La Noue），並於 5 月 17 日攜手贏得桑利斯戰役（Battle of Senlis）。"
+            },
+            {
+              "type": "p",
+              "text": "在桑利斯戰役中，老練的將領拉努巧誘兵力遠勝己方的奧馬勒公爵率領之天主教聯盟軍深入陣中並發動奇襲突擊，一舉徹底擊潰強敵。"
+            },
+            {
+              "type": "h2",
+              "text": "荷蘭建國、胡格諾派與十六世紀機械鐵臂"
+            },
+            {
+              "type": "h3",
+              "text": "聖日耳曼昂萊、拉羅謝爾、博爾赫豪特（十六世紀）"
+            },
+            {
+              "type": "p",
+              "text": "讓我們讚頌身心契合之神聖天佑。"
+            },
+            {
+              "type": "p",
+              "text": "在此向諸位展示我最引以為傲的發明之一："
+            },
+            {
+              "type": "youtube",
+              "video_id": "f9hs7KoX0Z4",
+              "caption": "精巧關節義肢機械手展示影片（YouTube）"
+            },
+            {
+              "type": "p",
+              "text": "讓我們回到十六世紀，追尋人類早期關節機械義肢之足跡。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_jeanne_dalbret.jpg",
+              "caption": "納瓦拉女王讓娜·達爾布雷（Jeanne d'Albret）"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_francois_la_noue.jpg",
+              "caption": "被尊稱為「鐵臂將軍」(Bras de Fer) 之弗朗索瓦·德·拉·努"
+            },
+            {
+              "type": "p",
+              "text": "1528 年生於聖日耳曼昂萊宮廷的讓娜·達爾布雷（Jeanne d'Albret）後來成為納瓦拉女王。她雖自幼體弱並罹患肺結核，卻在絕境中蘊含無比堅毅的意志與人格力量。"
+            },
+            {
+              "type": "p",
+              "text": "1570 年，她在圍攻豐特奈戰役中左臂碎裂重傷的著名胡格諾派名將拉努身上寄予深切關懷。當時拉努自覺再也無法執劍效命而悲觀求死，然在女王溫言勸勉與新教戰友激勵下重燃鬥志。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_jeanne_huguenots.jpg",
+              "caption": "納瓦拉女王讓娜·達爾布雷慰勉胡格諾派將士"
+            },
+            {
+              "type": "p",
+              "text": "應納瓦拉女王之請，海港城市拉羅謝爾的一位機械師巧手為拉努打造出一具精妙的可動機械假肢。藉此義肢，獨立活動的機械指節竟令他得以重新控轡策馬、重返沙場，從此世人皆稱他為「鐵臂將軍」（Arm of Iron / Bras de Fer）。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_iron_arm.jpg",
+              "caption": "十六世紀「鐵臂將軍」弗朗索瓦·德·拉·努之機械關節義肢構想圖"
+            },
+            {
+              "type": "p",
+              "text": "九年後，當烏得勒支同盟（Union of Utrecht）起身反抗西班牙軍隊鎮壓時，這位胡格諾派將軍與英軍並肩作戰，為荷蘭獨立建國奮戰到底。"
+            },
+            {
+              "type": "h3",
+              "text": "博爾赫豪特戰役 (The Battle of Borgerhout, 1579)"
+            },
+            {
+              "type": "youtube",
+              "playlist_id": "PLDDbMnZXrLrkU-vgKw93wHJTVJXhazCcF",
+              "caption": "機械手指與握持機構研究播放清單（YouTube）"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_borgerhout_1579.jpg",
+              "caption": "1579 年博爾赫豪特戰役圖"
+            },
+            {
+              "type": "p",
+              "text": "此後拉努雖遭囚禁於林堡監獄長達五年，仍於鐵窗下沉心著述不朽名著《政治與軍事論集》（Discours politiques et militaires），暢論教育、政治、戰爭與宗教改革理想。"
+            },
+            {
+              "type": "link_card",
+              "badge": "BNF",
+              "label": "法國國家圖書館 Gallica — 拉努《政治與軍事論集》(1587 年初版原典)",
+              "href": "https://gallica.bnf.fr/ark:/12148/bpt6k1040354v/f16.image.mini.auto=2"
+            },
+            {
+              "type": "p",
+              "text": "此書風行歐洲多國，對各國將領與思想家影響深遠；我自身亦從這位先賢的風範中獲益良多。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_discours_la_noue.jpg",
+              "caption": "《政治與軍事論集》1587 年版本封面圖照"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ch_useless",
+        "date": "2021",
+        "author": "Yutaka Sawai (澤井豐)",
+        "title": {
+          "en": "The Advantage of Being Useless",
+          "fr": "L'utilité de l'inutile",
+          "zh-Hant": "無用之大用（《莊子 · 人間世》）"
+        },
+        "blocks": {
+          "en": [
+            {
+              "type": "p",
+              "text": "Once, I watched a documentary program."
+            },
+            {
+              "type": "p",
+              "text": "There were brothers of baby birds in a nest, the youngest baby bird was always being bullied by his older brothers. Always the feed brought by the parent birds were eaten by the older brothers, and not given to the youngest baby bird. As a result, the older brothers became fat and bigger, but the youngest baby bird was thin like a bean sprout. One day, the natural enemy snake attacked the nest when the parent birds went searching for bait. The snake preyed all the fat baby birds one after the other. However the baby bird which was always bullied and lost weight was neglected and was able to survive and go out into the world."
+            },
+            {
+              "type": "p",
+              "text": "This is the same case when the Ice Age came: the apex predator dinosaurs died extinct, small mammals survived."
+            },
+            {
+              "type": "p",
+              "text": "So if man or organisation living for their desires and selfishness became huge, then finally will be preyed by the predators."
+            },
+            {
+              "type": "p",
+              "text": "The anecdote and lesson I told so far are not consciously talking. However, these come out naturally from my deep unconsciousness. It’s interesting to artificial intelligence developers."
+            },
+            {
+              "type": "p",
+              "text": "Like the bird's baby older brothers: 1. Win a fight, 2. Take bait, 3. Gain weight, become big — AI can learn and will do these things. However: 4. In the end, these actions will be caused to be preyed upon by natural predators like snakes. AI cannot learn the above karma."
+            },
+            {
+              "type": "p",
+              "text": "On the other hand, like the youngest of birds' babies: 1. Lose a fight, 2. Abandoning eating bait, 3. Lose weight, become like bean sprouts. However: 4. In the end, these actions will be caused to hide from natural predators and will enable them to fly in the sky finally. AI cannot learn the above karma."
+            },
+            {
+              "type": "p",
+              "text": "Modern egoists living only for immediate benefit, also artificial intelligence will be ultimately destined to be preyed upon by natural enemies in the end. Or their host nation or the earth will die instead. In any case they have no future."
+            },
+            {
+              "type": "p",
+              "text": "Conversely, in order to survive in the future, we need to understand tactics with difficult goals of long-term harvest. In other words, among the patience in difficult situations, the living matter becomes minimalist and takes behavior of non-purpose — like freely playing (like Lee Se Dol's 78th move made against AlphaGo)."
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "Lee Se Dol's 78th move against AlphaGo (Article)",
+              "href": "https://www.rappler.com/technology/news/125669-human-go-champ-supercomputer"
+            },
+            {
+              "type": "youtube",
+              "video_id": "yCALyQRN3hw",
+              "start": 11423,
+              "caption": "Lee Se-dol vs AlphaGo — Move 78 (timestamped)"
+            },
+            {
+              "type": "p",
+              "text": "But this is the secret of the final victory."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_useless_narrow_gate.jpg",
+              "caption": "The Narrow Gate & Long-Term Resilience"
+            },
+            {
+              "type": "quote",
+              "text": "Matthew 7:13 — \"Enter through the narrow gate. For wide is the gate and broad is the road that leads to destruction, and many enter through it.\""
+            },
+            {
+              "type": "p",
+              "text": "Among the folktales that Huguenots told us like the Cinderella story, there are many wisdoms that are useful for that — like Victor Hugo also wrote Cosette's story."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_useless_cosette.jpg",
+              "caption": "Cosette (Victor Hugo — Les Misérables)"
+            },
+            {
+              "type": "h3",
+              "text": "The fun of a man of virtue is to realize the will, the enjoyment of mediocre people are preoccupied to just get things — by Grand Duke Jiang (太公望)"
+            },
+            {
+              "type": "quote",
+              "text": "君子樂得其志，小人樂得其事 — 太公望 (Grand Duke Jiang)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_goodwin_archives.jpg",
+              "caption": "William Farr Goodwin — Patent Model (U.S. National Archives ID 594926)",
+              "href": "https://catalog.archives.gov/id/594926",
+              "href_label": "National Archives Catalog ID 594926"
+            },
+            {
+              "type": "p",
+              "text": "William Farr Goodwin, an American mechanician who came from Canada, having made agricultural and locomotives inventions, invented the horse walking mechanism in 1868."
+            },
+            {
+              "type": "p",
+              "text": "\"This is a useless toy for nothing.\", Mediocre industrial humanity who is immersed in getting things, spat out."
+            },
+            {
+              "type": "p",
+              "text": "However when I showed his work to a NASA Advanced Supercomputing division engineer (IQ 170) he was shocked: \"Where on earth is this such an amazing idea!?\""
+            },
+            {
+              "type": "p",
+              "text": "So, I undertook a new project to realize the will of those ancient dreamers in order to realize filial piety for their works, and properly inherited the predecessors’ will. I invented the next generation ecological vehicles by using my experiences in supervising the manufacturing in Switzerland."
+            },
+            {
+              "type": "youtube",
+              "playlist_id": "PLDDbMnZXrLrkzJLvn-hNlwf3ZgSx3Qhn4",
+              "caption": "Goodwin Walking Toy & Varipon Quadruped Experiments Playlist"
+            },
+            {
+              "type": "youtube",
+              "video_id": "FvsQtLq0e5Q",
+              "caption": "Quadruped Locomotion Reconstruction (YouTube)"
+            },
+            {
+              "type": "youtube",
+              "video_id": "NFVMZN7TRkw",
+              "caption": "Ecological Vehicle & Mechanical Walker (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "Over the past few years, while introducing application examples in the world, I've gained world-wide understanding little by little."
+            },
+            {
+              "type": "p",
+              "text": "I have been reading ancient Chinese scriptures now (since summer 2019). I noticed that Zhuang Zhou (莊子) mentioned exactly the same thing like I thought."
+            },
+            {
+              "type": "quote",
+              "text": "〈人間世〉是《莊子》：匠石之齊，至乎曲轅，見櫟社樹。其大蔽數千牛，絜之百圍，其高臨山十仞而後有枝，其可以為舟者旁十數。觀者如市，匠伯不顧，遂行不輟。弟子厭觀之，走及匠石，曰：「自吾執斧斤以隨夫子，未嘗見材如此其美也。先生不肯視，行不輟，何邪？」曰：「已矣，勿言之矣！散木也，以為舟則沈，以為棺槨則速腐，以為器則速毀，以為門戶則液樠，以為柱則蠹。是不材之木也，無所可用，故能若是之壽。」匠石歸，櫟社見夢曰：「女將惡乎比予哉？若將比予於文木邪？夫柤、梨、橘、柚、果、蓏之屬，實熟則剝，剝則辱，大枝折，小枝泄。此以其能苦其生者也，故不終其天年而中道夭，自掊擊於世俗者也。物莫不若是。且予求無所可用久矣，幾死，乃今得之，為予大用。使予也而有用，且得有此大也邪？且也，若與予也皆物也，奈何哉其相物也？而幾死之散人，又惡知散木！」匠石覺而診其夢。弟子曰：「趣取無用，則為社何邪？」曰：「密！若無言！彼亦直寄焉，以為不知己者詬厲也。不為社者，且幾有翦乎！且也，彼其所保，與眾異，以義譽之，不亦遠乎！」"
+            },
+            {
+              "type": "p",
+              "text": "A (master) mechanic, called Shi, on his way to Qi, came to Qu-yuan, where he saw an oak-tree, which was used as the altar for the spirits of the land. It was so large that an ox standing behind it could not be seen. It measured a hundred spans round, and rose up eighty cubits on the hill before it threw out any branches, after which there were ten or so, from each of which a boat could be hollowed out. People came to see it in crowds as in a market place, but the mechanic did not look round at it, but held on his way without stopping. One of his workmen, however, looked long and admiringly at it, and then ran on to his master, and said to him, 'Since I followed you with my axe and bill, I have never seen such a beautiful mass of timber as this. Why would you, Sir, not look round at it, but went on without stopping?' 'Have done,' said Mr. Shi, 'and do not speak about it. It is quite useless. A boat made from its wood would sink; a coffin or shell would quickly rot; an article of furniture would soon go to pieces; a door would be covered with the exuding sap; a pillar would be riddled by insects; the material of it is good for nothing, and hence it is that it has attained to so great an age.'"
+            },
+            {
+              "type": "p",
+              "text": "When Mr. Shi was returning, the altar-oak appeared to him in a dream, and said, 'What other tree will you compare with me? Will you compare me to one of your ornamental trees? There are hawthorns, pear-trees, orange-trees, pummelo-trees, gourds and other low fruit-bearing plants. When their fruits are ripe, they are knocked down from them, and thrown among the dirt. The large branches are broken, and the smaller are torn away. So it is that their productive ability makes their lives bitter to them; they do not complete their natural term of existence, but come to a premature end in the middle of their time, bringing on themselves the destructive treatment which they ordinarily receive. It is so with all things. I have sought to discover how it was that I was so useless; I had long done so, till (the effort) nearly caused my death; and now I have learned it - it has been of the greatest use to me. Suppose that I had possessed useful properties, should I have become of the great size that I am? And moreover you and I are both things - how should one thing thus pass its judgment on another? how is it that you a useless man know all this about me a useless tree?' When Mr. Shi awoke, he kept thinking about his dream, but the workman said, 'Being so taken with its uselessness, how is it that it yet acts here as the altar for the spirits of the land?' 'Be still,' was the master's reply, 'and do not say a word. It simply happened to grow here; and thus those who do not know it do not speak ill of it as an evil thing. If it were not used as the altar, would it be in danger of being cut down? Moreover, the reason of its being preserved is different from that of the preservation of things generally; is not your explaining it from the sentiment which you have expressed wide of the mark?'"
+            }
+          ],
+          "fr": [
+            {
+              "type": "p",
+              "text": "Un jour, j'ai regardé un documentaire animalier."
+            },
+            {
+              "type": "p",
+              "text": "Dans un nid, les oisillons aînés malmenaient toujours le cadet et dévoraient toute la nourriture apportée par les parents. Les aînés devinrent gros et vigoureux, tandis que le cadet demeura chétif comme un germe de soja. Lorsqu'un serpent attaqua le nid pendant que les parents chassaient, il dévora tous les gros oisillons les uns après les autres ; seul le cadet maigrelet et négligé survécut et put prendre son envol dans le monde."
+            },
+            {
+              "type": "p",
+              "text": "Il en alla de même à l'ère glaciaire : les grands prédateurs dinosauriens s'éteignirent, et les petits mammifères survécurent."
+            },
+            {
+              "type": "p",
+              "text": "Ainsi, tout individu ou organisation vivant uniquement pour ses désirs et son égoïsme, devenant gigantesque, finit tôt ou tard par devenir la proie des prédateurs."
+            },
+            {
+              "type": "p",
+              "text": "Ce récit ne vient pas d'une simple réflexion consciente, il jaillit du tréfonds de mon inconscient — et il recèle un enseignement précieux pour les développeurs d'intelligence artificielle."
+            },
+            {
+              "type": "p",
+              "text": "À l'image des oisillons aînés : 1. Gagner le combat, 2. Prendre l'appât, 3. Grossir et s'hypertrophier — l'IA sait apprendre et exécuter ces étapes ; mais 4. Être finalement dévoré par des prédateurs tels que le serpent, voilà un karma que l'IA ne peut pas apprendre."
+            },
+            {
+              "type": "p",
+              "text": "Inversement, à l'image du cadet : 1. Perdre le combat, 2. Renoncer à l'appât, 3. Maigrir jusqu'à devenir chétif ; 4. Échapper aux prédateurs et finir par s'envoler librement dans le ciel — ce karma-là échappe à l'apprentissage de l'IA."
+            },
+            {
+              "type": "p",
+              "text": "Les égoïstes modernes qui ne vivent que pour le profit immédiat, tout comme une intelligence artificielle aveugle, sont voués à être rattrapés par leur prédateur naturel ou à épuiser la terre qui les porte : ils n'ont aucun avenir."
+            },
+            {
+              "type": "p",
+              "text": "Au contraire, pour survivre dans la durée, il faut adopter des objectifs exigeants à récolte lointaine : dans la patience de l'adversité, l'être vivant se fait minimaliste et accomplit des gestes gratuits sans finalité utilitaire — tel le 78e coup sublime de Lee Sedol face à AlphaGo."
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "Le 78e coup de Lee Sedol contre AlphaGo (Article)",
+              "href": "https://www.rappler.com/technology/news/125669-human-go-champ-supercomputer"
+            },
+            {
+              "type": "youtube",
+              "video_id": "yCALyQRN3hw",
+              "start": 11423,
+              "caption": "Lee Sedol vs AlphaGo — Le 78e coup (calé à l'instant décisif)"
+            },
+            {
+              "type": "p",
+              "text": "C'est là que réside le secret de la victoire finale."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_useless_narrow_gate.jpg",
+              "caption": "La porte étroite et la résilience à long terme"
+            },
+            {
+              "type": "quote",
+              "text": "Matthieu 7:13 — « Entrez par la porte étroite. Car large est la porte, spacieux est le chemin qui mène à la perdition, et il y en a beaucoup qui entrent par là. »"
+            },
+            {
+              "type": "p",
+              "text": "Dans les contes que nous ont transmis les Huguenots, à l'instar de Cendrillon ou de l'histoire de Cosette écrite par Victor Hugo, abondent ces mêmes sagesses."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_useless_cosette.jpg",
+              "caption": "Cosette (Victor Hugo — Les Misérables)"
+            },
+            {
+              "type": "h3",
+              "text": "La joie de l'homme de vertu est d'accomplir sa volonté ; la jouissance des esprits médiocres se borne à accumuler les choses — Jiang Ziya (太公望)"
+            },
+            {
+              "type": "quote",
+              "text": "君子樂得其志，小人樂得其事 — 太公望 (Grand Duc Jiang)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_goodwin_archives.jpg",
+              "caption": "William Farr Goodwin — Modèle de brevet (Archives nationales américaines ID 594926)",
+              "href": "https://catalog.archives.gov/id/594926",
+              "href_label": "National Archives Catalog ID 594926"
+            },
+            {
+              "type": "p",
+              "text": "William Farr Goodwin, mécanicien américain originaire du Canada, inventeur dans l'agriculture et les locomotives, conçut en 1868 son mécanisme de cheval marcheur."
+            },
+            {
+              "type": "p",
+              "text": "« Un jouet parfaitement inutile », crachèrent les industriels médiocres uniquement soucieux de profit matériel immédiat."
+            },
+            {
+              "type": "p",
+              "text": "Pourtant, lorsque je montrai ses travaux à un ingénieur de la division de calcul avancé de la NASA (QI 170), il s'exclama stupéfait : « D'où peut bien sortir une idée aussi prodigieuse ?! »"
+            },
+            {
+              "type": "p",
+              "text": "J'ai donc repris l'héritage de ces pionniers pour réaliser leur volonté, en créant de nouveaux véhicules écologiques grâce à mon expérience en Suisse."
+            },
+            {
+              "type": "youtube",
+              "playlist_id": "PLDDbMnZXrLrkzJLvn-hNlwf3ZgSx3Qhn4",
+              "caption": "Liste de lecture — Expériences mécaniques Goodwin et quadrupèdes"
+            },
+            {
+              "type": "youtube",
+              "video_id": "FvsQtLq0e5Q",
+              "caption": "Reconstruction d'une locomotion quadrupède (YouTube)"
+            },
+            {
+              "type": "youtube",
+              "video_id": "NFVMZN7TRkw",
+              "caption": "Véhicule écologique et mécanisme marcheur (YouTube)"
+            },
+            {
+              "type": "p",
+              "text": "Au fil des dernières années, en présentant ces réalisations à travers le monde, j'ai gagné progressivement une compréhension internationale."
+            },
+            {
+              "type": "p",
+              "text": "En lisant depuis l'été 2019 les classiques chinois anciens, j'ai constaté que Zhuangzi (莊子) enseignait exactement la même vérité dans le chapitre « Le Monde des hommes » (《人間世》) à travers le chêne sacré du charpentier Shi :"
+            },
+            {
+              "type": "quote",
+              "text": "〈人間世〉《莊子》：匠石之齊，至乎曲轅，見櫟社樹。其大蔽數千牛，絜之百圍，其高臨山十仞而後有枝，其可以為舟者旁十數。觀者如市，匠伯不顧，遂行不輟……「是不材之木也，無所可用，故能若是之壽。」……「且予求無所可用久矣，幾死，乃今得之，為予大用。使予也而有用，且得有此大也邪？」"
+            },
+            {
+              "type": "p",
+              "text": "En chemin vers l'État de Qi, maître charpentier Shi vit à Quyuan un gigantesque chêne servant d'autel au génie du sol, capable d'abriter des milliers de bœufs. Tandis que la foule s'émerveillait, Shi passa sans un regard : « Ce bois est impropre à tout : un bateau coulerait, un cercueil pourrirait, une colonne serait rongée des vers. C'est précisément parce qu'il n'est bon à rien qu'il a atteint cet âge vénérable. » En songe, l'arbre lui apparut : « Les arbres fruitiers aux bois précieux voient leurs branches brisées dès que mûrissent leurs fruits ; c'est leur utilité même qui abrége leur vie. Moi, j'ai longtemps cherché cette inutilité parfaite : c'est elle qui fait aujourd'hui ma grande utilité et ma longévité. »"
+            }
+          ],
+          "zh-Hant": [
+            {
+              "type": "p",
+              "text": "昔日我曾觀賞過一部自然生態紀錄片："
+            },
+            {
+              "type": "p",
+              "text": "鳥巢之中有數隻雛鳥兄弟，最幼小的雛鳥總受兄長欺凌，親鳥銜回的食物皆被強壯的兄長搶食一空。兄長們日漸肥碩龐大，唯獨幼雛消瘦如豆芽。某日親鳥外出覓食時，天敵蛇類襲擊鳥巢，將肥大難飛的兄長一一吞噬殆盡；唯獨因長期遭欺負而身形枯瘦的幼雛未受青睞，反而得以倖存並最終振翅飛向廣闊世界。"
+            },
+            {
+              "type": "p",
+              "text": "冰河時期降臨時亦復如是：居於食物鏈頂端的巨型恐龍滅絕，微小低調的哺乳動物卻得以存續。"
+            },
+            {
+              "type": "p",
+              "text": "是以任何一味追求貪慾與私利而過度膨脹的個人或組織，終將引來天敵捕食。"
+            },
+            {
+              "type": "p",
+              "text": "以上故事並非出自表層意識的刻意說教，而是自然湧現自深層潛意識——對人工智慧（AI）研究者而言尤具深意。"
+            },
+            {
+              "type": "p",
+              "text": "如同巢中兄長：1. 爭鬥獲勝、2. 搶奪餌食、3. 體肥龐大——這類行為人工智慧皆能輕易學習執行；然而第 4 步：因此招致蛇類天敵捕食——此等因果業報卻是 AI 永遠無法學會的。"
+            },
+            {
+              "type": "p",
+              "text": "反之，如同最幼弱的雛鳥：1. 爭鬥落敗、2. 放棄爭食、3. 身瘦如芽；然而第 4 步：最終躲過天敵吞噬並終能展翅高飛——如此超越功利算計之因果，亦非 AI 所能參透。"
+            },
+            {
+              "type": "p",
+              "text": "只圖眼前近利之現代利己主義者與盲目 AI，終究難逃天敵清算，甚或拖累宿主國度乃至地球走向枯竭，毫無未來可言。"
+            },
+            {
+              "type": "p",
+              "text": "反之，欲在未來存活，必須領悟放眼長遠收穫的難行策略——亦即於逆境忍耐中保持極簡與「無所為而為」之自由戲遊（猶如韓國棋士李世乭對戰 AlphaGo 時下出的名局第 78 手「神之一手」）。"
+            },
+            {
+              "type": "link_card",
+              "badge": "LINK",
+              "label": "李世乭對戰 AlphaGo 第 78 手相關報導",
+              "href": "https://www.rappler.com/technology/news/125669-human-go-champ-supercomputer"
+            },
+            {
+              "type": "youtube",
+              "video_id": "yCALyQRN3hw",
+              "start": 11423,
+              "caption": "李世乭 vs AlphaGo 第 78 手決定性時刻（YouTube 精準時間軸）"
+            },
+            {
+              "type": "p",
+              "text": "然此正乃最終致勝之奧秘所在。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_useless_narrow_gate.jpg",
+              "caption": "窄門與長遠韌性"
+            },
+            {
+              "type": "quote",
+              "text": "《馬太福音》7:13：「你們要進窄門。因為引到滅亡，那門是寬的，路是大的，進去的人也多。」"
+            },
+            {
+              "type": "p",
+              "text": "胡格諾派代代相傳的《灰姑娘》等民間故事，以至於維克多·雨果《悲慘世界》中的珂賽特（Cosette），皆蘊含這般智慧。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_useless_cosette.jpg",
+              "caption": "珂賽特（維克多·雨果《悲慘世界》）"
+            },
+            {
+              "type": "h3",
+              "text": "君子樂得其志，小人樂得其事 —— 太公望"
+            },
+            {
+              "type": "quote",
+              "text": "君子樂得其志，小人樂得其事 —— 太公望"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/essay_goodwin_archives.jpg",
+              "caption": "威廉·法爾·古德溫機械馬專利實物模型（美國國家檔案館 ID 594926）",
+              "href": "https://catalog.archives.gov/id/594926",
+              "href_label": "美國國家檔案館 ID 594926"
+            },
+            {
+              "type": "p",
+              "text": "來自加拿大、曾發明農機與火車頭的美國機械師威廉·法爾·古德溫（William Farr Goodwin），於 1868 年發明了機械馬步行機構。"
+            },
+            {
+              "type": "p",
+              "text": "沉溺於追逐眼前私利之平庸實業世俗之輩嗤之以鼻：「這不過是個一文不值的無用玩具。」"
+            },
+            {
+              "type": "p",
+              "text": "然而當我將古德溫的作品展示給 NASA 先進超級運算部門（IQ 170）的頂尖工程師看時，對方卻震驚不已：「世上究竟從何而來如此驚人的構想？！」"
+            },
+            {
+              "type": "p",
+              "text": "為對先驅夢者之創作克盡孝道並忠實承繼其志向，我運用自己在瑞士製造業監製督導之歷練，發明了次世代生態環保載具。"
+            },
+            {
+              "type": "youtube",
+              "playlist_id": "PLDDbMnZXrLrkzJLvn-hNlwf3ZgSx3Qhn4",
+              "caption": "古德溫機械玩具與四足步行實驗播放清單（YouTube）"
+            },
+            {
+              "type": "youtube",
+              "video_id": "FvsQtLq0e5Q",
+              "caption": "四足步行機構重構實驗（YouTube）"
+            },
+            {
+              "type": "youtube",
+              "video_id": "NFVMZN7TRkw",
+              "caption": "生態載具與機械步行機構演示（YouTube）"
+            },
+            {
+              "type": "p",
+              "text": "近數年間，透過向全球各地陸續展示應用實例，我的理念逐漸贏得世界性的理解。"
+            },
+            {
+              "type": "p",
+              "text": "自 2019 年夏季起研讀中國古代經典，驚覺先哲莊周（《莊子》）早已道破與我完全契合的思想："
+            },
+            {
+              "type": "quote",
+              "text": "〈人間世〉《莊子》原文：匠石之齊，至乎曲轅，見櫟社樹。其大蔽數千牛，絜之百圍，其高臨山十仞而後有枝，其可以為舟者旁十數。觀者如市，匠伯不顧，遂行不輟。弟子厭觀之，走及匠石，曰：「自吾執斧斤以隨夫子，未嘗見材如此其美也。先生不肯視，行不輟，何邪？」曰：「已矣，勿言之矣！散木也，以為舟則沈，以為棺槨則速腐，以為器則速毀，以為門戶則液樠，以為柱則蠹。是不材之木也，無所可用，故能若是之壽。」匠石歸，櫟社見夢曰：「女將惡乎比予哉？若將比予於文木邪？夫柤、梨、橘、柚、果、蓏之屬，實熟則剝，剝則辱，大枝折，小枝泄。此以其能苦其生者也，故不終其天年而中道夭，自掊擊於世俗者也。物莫不若是。且予求無所可用久矣，幾死，乃今得之，為予大用。使予也而有用，且得有此大也邪？且也，若與予也皆物也，奈何哉其相物也？而幾死之散人，又惡知散木！」匠石覺而診其夢。弟子曰：「趣取無用，則為社何邪？」曰：「密！若無言！彼亦直寄焉，以為不知己者詬厲也。不為社者，且幾有翦乎！且也，彼其所保，與眾異，以義譽之，不亦遠乎！」"
+            },
+            {
+              "type": "p",
+              "text": "全篇大意：木匠師石前往齊國，在曲轅見到一株被奉為社神的巨型櫟樹，樹蔭可遮蔽數千頭牛，樹幹百圍之粗。眾人圍觀如市，匠石卻頭也不回地走過。徒弟追問為何不看這等美材，匠石嘆道：「那是無用之散木——造船則沉，為棺速腐，作器易毀，作門流脂，作柱生蟲；正因一無所用，方能得此高壽。」夜間櫟社樹託夢給匠石：「凡能結果實、供取用的果樹文木，成熟時莫不遭採折摧殘而中道夭折；我求取無用已久，幾經生死方得此『無用之大用』。若我真為世俗所用，安能長成如此參天巨木？」徒弟又問：「既求無用，何以又作社樹受人祭拜？」匠石答曰：「噤聲勿言！它只是藉作社樹寄託其身，好讓不識己者不敢妄加砍伐罷了；它所保全性命之道理與眾不同，豈能以世俗義理衡量！」"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fundamental-theorem": {
+    "id": "fundamental-theorem",
+    "schema": "bfea_document_v1",
+    "default_chapter": "ch_theorem",
+    "title": {
+      "en": "The Fundamental Theorem",
+      "fr": "Le Théorème fondamental",
+      "zh-Hant": "隨意運動基本定理"
+    },
+    "chapters": [
+      {
+        "id": "ch_theorem",
+        "date": "2012 – 2016",
+        "author": "Yutaka Sawai (澤井豐)",
+        "title": {
+          "en": "about the fundamental theorem of the voluntary movements of natural animal bodies and the formula",
+          "fr": "Théorème fondamental des mouvements volontaires des corps d'animaux & Formule (FR original)",
+          "zh-Hant": "自然生物軀體隨意運動基本定理與統一公式"
+        },
+        "blocks": {
+          "en": [
+            {
+              "type": "p",
+              "text": "Now I will explain you about the fundamental theorem of the voluntary movements of animal bodies as well as the invention of the universal biomechanical link mechanism. It concerns a link mechanism for expressing natural animal motion has N link elements, each being formed by coupling of a joint (γn) and a joint (βn), the joint (γn) and a joint (δn), and the joint (δn) and a joint (βn+1). The multiple link elements are coupled together by the joints (γn) and the joints (γn+1). A joint (β1) is coupled to a fulcrum (α1) and is disposed so as to be capable of revolving in an orbit centered on the fulcrum (α1). A joint (δ1) is coupled to a joint (γ1) via a fulcrum (α2) disposed so as to maintain a constant mutual positional relationship with the fulcrum (α1), or a fulcrum (α2) disposed such that the mutual positional relationship with the fulcrum (α1) can be varied. The joint (δ1) and the joint (γ1) are disposed so as to be capable of revolving in an orbit centered on the fulcrum (α2) so as to maintain a constant mutual positional relationship with each other. See the lower figure."
+            },
+            {
+              "type": "h3",
+              "text": "Three Immutable Angle Laws & Optimal Bisector Condition"
+            },
+            {
+              "type": "quote",
+              "text": "I describe about the optimal condition to meet each volunteer movement cycle based on the above.\n• An angle formed by two segments [(α2),(γ1)] and [(α2),(δ1)] having the same origin (α2) is immutable.\n• An angle formed by two segments [(γn),(βn)] and [(γn),(γn+1)] having the same origin (γn) is immutable.\n• An angle formed by two segments [(γn+1),(γn)] and [(γn+1),(δn+1)] having the same origin (γn+1) is immutable.\n\nWhen the pivot (α1) is disposed on a segment [(β1),(δ1)], then four segments [(β1),(δ1)] and [(δ1),(α2)] and [(α2),(γ1)] and [(γ1),(β1)] should be disposed on a relationship of four sides constituting as a segment [(β1),(α2)] intersects the center of a segment [(γ1),(δ1)]. And if the segment [(β1),(α2)] is the bisector of an angle formed by two segments [(γ1),(α2)] and [(δ1),(α2)], this articulated mechanism would work best."
+            },
+            {
+              "type": "p",
+              "text": "Here, the (n) is an integer that is greater than or equal to 1. A segment connecting two joints A and B is denoted [A, B]. I explain about a mechanical linkage element formed by coupling from the pivot (α1) to the joint (γ5). This is a part of the animal movement as a body, a limbs, a fin of fishes, a wing of insects and birds. « the lower figure » : The formula was able to get by adjusting the parameters on this theorem."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_formula1_a1a2.jpg",
+              "caption": "Fundamental Theorem Kinematic Parameters (α1, α2, βn, γn, δn)"
+            },
+            {
+              "type": "p",
+              "text": "« the lower figure » : An example of combination optimization"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_combinatorial_opt.png",
+              "caption": "An example of combinatorial optimization"
+            },
+            {
+              "type": "h2",
+              "text": "Derived Formulas & Theoretical Extensions"
+            },
+            {
+              "type": "h3",
+              "text": "The formula (Task 6.1)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_procede_construction.png",
+              "caption": "Construction procedure of the Canonical Formula (Procédé de construction)",
+              "action_formula": "formula-canonical"
+            },
+            {
+              "type": "h3",
+              "text": "The divine formula (Task 6.1a)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_divine_formula.jpg",
+              "caption": "The Divine Formula — Symmetric Dual-Loop Kinematics",
+              "action_cosmos": "formula-divine"
+            },
+            {
+              "type": "h3",
+              "text": "The octagonal formula (Task 6.2)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_octagonal_formula.jpg",
+              "caption": "The Octagonal Formula — Twin Kármán Vortex Star-Octagon",
+              "action_formula": "formula-octagonal"
+            },
+            {
+              "type": "h3",
+              "text": "Centerline Theory : The diamond rhombus configuration"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_diamond_rhombus.jpg",
+              "caption": "Wing Chun Yi Zi Qian Yang Ma (Yee Gee Kim Yeung Ma) & Diamond-Rhombus Triangulation",
+              "action_cosmos": "formula-diamond"
+            },
+            {
+              "type": "h3",
+              "text": "I Ching: The Road of Yin and Yang"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_iching_yinyang.jpg",
+              "caption": "I Ching: The Road of Yin and Yang — Internal Power Biomechanics"
+            }
+          ],
+          "fr": [
+            {
+              "type": "p",
+              "text": "Comme une connaissance préalable, je vais vous expliquer d'abord à propos du théorème fondamental des mouvements volontaires des corps d'animaux ainsi que mon invention de mécanisme de liaison biomécanique universelle. Elle concerne un mécanisme articulé destiné à exprimer un mouvement animal naturel qui présente N éléments d'articulation, chacun étant formé par accouplement d'une articulation (γn) et d'une articulation (βn), de l'articulation (γn) et d'une articulation (δn), et de l'articulation (δn) et d'une articulation (βn+1). Les éléments d'articulation multiples sont accouplés les uns aux autres au moyen des articulations (γn) et des articulations (γn+1). Une articulation (β1) est accouplée à un pivot (α1) et est disposée de manière à être susceptible de tourner sur une orbite centrée sur le pivot (α1). Une articulation (δ1) est accouplée à une articulation (γ1) par l'intermédiaire d'un pivot (α2) disposé de manière à maintenir une relation de position mutuelle constante avec le pivot (α1), ou d'un pivot (α2) disposé de sorte que la relation de position mutuelle avec le pivot (α1) puisse être modifiée. L'articulation (δ1) et l'articulation (γ1) sont disposées de manière à être susceptibles de tourner sur une orbite centrée sur le pivot (α2) de manière à maintenir une relation de position mutuelle constante l'une avec l'autre. Voir « la figure ci-dessous »."
+            },
+            {
+              "type": "h3",
+              "text": "Trois lois angulaires immuables & condition optimale de bissectrice"
+            },
+            {
+              "type": "quote",
+              "text": "Je décris que la condition optimale pour faire répondre chaque cycle de mouvement volontaire basée sur ce qui précède :\n• Un angle qui est formé par deux segments [(α2),(γ1)] et [(α2),(δ1)] ayant la même origine (α2) est immuable.\n• Un angle qui est formé par deux segments [(γn),(βn)] et [(γn),(γn+1)] ayant la même origine (γn) est immuable.\n• Un angle qui est formé par deux segments [(γn+1),(γn)] et [(γn+1),(δn+1)] ayant la même origine (γn+1) est immuable.\n\nLorsque le pivot (α1) est disposé sur un segment [(β1),(δ1)], alors quatre segments [(β1),(δ1)] et [(δ1),(α2)] et [(α2),(γ1)] et [(γ1),(β1)] devraient être disposés selon une relation à quatre côtés constituant que le segment [(β1),(α2)] se croise au centre du segment [(γ1),(δ1)]. Et si le segment [(β1),(α2)] est la bissectrice d'un angle formé par deux segments [(γ1),(α2)] et [(δ1),(α2)], ce mécanisme articulé fonctionnerait le mieux."
+            },
+            {
+              "type": "p",
+              "text": "Dans la description, (n) est un nombre entier qui est supérieur ou égal à 1. Un segment reliant deux articulations A et B est noté [A, B]. J'explique sur un élément d'articulation formé par accouplement depuis le pivot (α1) jusqu'à l'articulation (γ5). Il s'agit d'une part du mouvement animal comme un fuselage, un membre, une nageoire des poissons, une aile des insectes et oiseaux. « la figure ci-dessous » : La formule a été obtenue en ajustant les paramètres de ce théorème."
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_formula1_a1a2.jpg",
+              "caption": "Paramètres cinématiques du Théorème fondamental (α1, α2, βn, γn, δn)"
+            },
+            {
+              "type": "p",
+              "text": "« la figure ci-dessous » : Un exemple d'optimisation de combinaison"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_combinatorial_opt.png",
+              "caption": "Exemple d'optimisation combinatoire"
+            },
+            {
+              "type": "h2",
+              "text": "Formules dérivées et prolongements théoriques"
+            },
+            {
+              "type": "h3",
+              "text": "La Formule (Task 6.1)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_procede_construction.png",
+              "caption": "Procédé de construction de la Formule canonique",
+              "action_formula": "formula-canonical"
+            },
+            {
+              "type": "h3",
+              "text": "La Formule divine (Task 6.1a)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_divine_formula.jpg",
+              "caption": "La Formule divine — Symétrie double boucle",
+              "action_cosmos": "formula-divine"
+            },
+            {
+              "type": "h3",
+              "text": "La Formule octogonale (Task 6.2)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_octagonal_formula.jpg",
+              "caption": "La Formule octogonale — Paire de tourbillons de Kármán",
+              "action_formula": "formula-octagonal"
+            },
+            {
+              "type": "h3",
+              "text": "Théorie de la ligne centrale : Configuration losange-diamant"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_diamond_rhombus.jpg",
+              "caption": "Wing Chun Yi Zi Qian Yang Ma & Triangulation Losange-Diamant",
+              "action_cosmos": "formula-diamond"
+            },
+            {
+              "type": "h3",
+              "text": "Yi Jing : La Voie du Yin et du Yang"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_iching_yinyang.jpg",
+              "caption": "Yi Jing : La Voie du Yin et du Yang — Force interne"
+            }
+          ],
+          "zh-Hant": [
+            {
+              "type": "p",
+              "text": "以下茲作為預備知識，先行闡明「自然生物軀體隨意運動基本定理」暨「普遍生物力學連桿機構」之發明原理。本機構旨在表達自然生物之運動，具備 N 組連桿單元，每一單元皆藉由關節 (γn) 與 (βn)、關節 (γn) 與 (δn)、以及關節 (δn) 與 (βn+1) 相互樞接構成。多組連桿單元復藉由關節 (γn) 與 (γn+1) 首尾串接。其中關節 (β1) 樞接於支點 (α1)，繞支點 (α1) 沿圓周軌道旋轉；關節 (δ1) 則透過支點 (α2) 與關節 (γ1) 相連——支點 (α2) 與支點 (α1) 之間維持恆定之相對位置關係（或依需求可變），而關節 (δ1) 與關節 (γ1) 亦保持彼此間固定相對位置，繞支點 (α2) 作圓周軌道旋轉（詳見下圖）。"
+            },
+            {
+              "type": "h3",
+              "text": "三項角度恆定定律與角平分線最佳化條件"
+            },
+            {
+              "type": "quote",
+              "text": "基於上述構造，茲述對應各隨意運動週期之最佳運作條件：\n一、以 (α2) 為共同頂點之二線段 [(α2),(γ1)] 與 [(α2),(δ1)] 夾角恆定不變。\n二、以 (γn) 為共同頂點之二線段 [(γn),(βn)] 與 [(γn),(γn+1)] 夾角恆定不變。\n三、以 (γn+1) 為共同頂點之二線段 [(γn+1),(γn)] 與 [(γn+1),(δn+1)] 夾角恆定不變。\n\n當支點 (α1) 配置於線段 [(β1),(δ1)] 上時，四條線段 [(β1),(δ1)]、[(δ1),(α2)]、[(α2),(γ1)] 與 [(γ1),(β1)] 須構成四連桿關係，使線段 [(β1),(α2)] 貫穿線段 [(γ1),(δ1)] 之中點；進而言之，若線段 [(β1),(α2)] 恰為夾角 [(γ1),(α2)] 與 [(δ1),(α2)] 之角平分線，此關節連桿機構將達至最佳運轉狀態。"
+            },
+            {
+              "type": "p",
+              "text": "於此說明中，(n) 為大於或等於 1 之整數，連結兩關節 A 與 B 之線段記作 [A, B]。自支點 (α1) 遞迴耦合至關節 (γ5) 之連桿單元，即可表達動物軀幹、四肢、魚鰭乃至昆蟲與飛鳥羽翼之運動。如下圖所示之「統一公式」（The Formula），正是透過微調本定理之參數而獲得。"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_formula1_a1a2.jpg",
+              "caption": "隨意運動基本定理參數配置圖（α1, α2, βn, γn, δn）"
+            },
+            {
+              "type": "p",
+              "text": "下圖：組合最佳化範例（Combinatorial Optimization）"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_combinatorial_opt.png",
+              "caption": "組合最佳化範例圖解"
+            },
+            {
+              "type": "h2",
+              "text": "衍生公式與理論拓展"
+            },
+            {
+              "type": "h3",
+              "text": "統一公式 (The formula · Task 6.1)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_procede_construction.png",
+              "caption": "統一公式幾何構築步驟（Procédé de construction）",
+              "action_formula": "formula-canonical"
+            },
+            {
+              "type": "h3",
+              "text": "神聖公式 (The divine formula · Task 6.1a)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_divine_formula.jpg",
+              "caption": "神聖嵌套公式 — 對稱雙迴路運動學",
+              "action_cosmos": "formula-divine"
+            },
+            {
+              "type": "h3",
+              "text": "八角公式 (The octagonal formula · Task 6.2)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_octagonal_formula.jpg",
+              "caption": "八角完全公式 — 雙卡門渦街對偶運動結構",
+              "action_formula": "formula-octagonal"
+            },
+            {
+              "type": "h3",
+              "text": "中線理論：菱形結構 (Centerline Theory : The diamond rhombus configuration)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_diamond_rhombus.jpg",
+              "caption": "詠春二字拑羊馬三角化與菱形結構配置",
+              "action_cosmos": "formula-diamond"
+            },
+            {
+              "type": "h3",
+              "text": "易經：陰陽之道 (I Ching: The Road of Yin and Yang)"
+            },
+            {
+              "type": "image",
+              "src": "assets/docs/theorem_iching_yinyang.jpg",
+              "caption": "《易經》陰陽之道與內勁生物力學"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,5045 @@
+{
+  "schema": "bfea_graph_v1",
+  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "id": "3.4",
+  "model_family": "3.4.1 Integrated - Millipede : Gait",
+  "default_phase": "main",
+  "phase_order": [
+    "main"
+  ],
+  "phases": {
+    "main": {
+      "key": "main",
+      "label": "Millipede",
+      "model_id": "3.4.1",
+      "frame_start": 0,
+      "frame_end": 240,
+      "nodes": [
+        {
+          "id": "gait-millipede.head.left",
+          "var_name": "head",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Head0",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede",
+          "part": "head",
+          "helicity": "left",
+          "params": {
+            "A": 0.120834,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -252.0,
+            "end_deg": -252.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.1563,
+              -0.0525,
+              0.0439
+            ],
+            "obj_rot_deg": [
+              92.727,
+              119.196,
+              186.269
+            ]
+          },
+          "internal": {
+            "bone_count": 7,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.neck.left",
+          "var_name": "neck",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Neck0",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": false,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede",
+          "part": "neck",
+          "helicity": "left",
+          "params": {
+            "A": 0.056711,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 0.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0491,
+              0.0,
+              0.0
+            ],
+            "obj_rot_deg": [
+              180.0,
+              -3.84,
+              -175.875
+            ]
+          },
+          "internal": {
+            "bone_count": 6,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.left-shoulder.right",
+          "var_name": "gait-millipede.left-shoulder.right",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftShoulder0",
+          "base_class": "RightShoulder0",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede",
+          "part": "left-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.5677,
+              -0.0975,
+              0.0421
+            ],
+            "obj_rot_deg": [
+              90.0,
+              0.0,
+              90.0
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.right-shoulder.right",
+          "var_name": "gait-millipede.right-shoulder.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightShoulder0",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede",
+          "part": "right-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.5677,
+              -0.0975,
+              0.0421
+            ],
+            "obj_rot_deg": [
+              90.0,
+              0.0,
+              90.0
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.costa.left",
+          "var_name": "gait-millipede.costa.left",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Costa0",
+          "base_class": "Costa",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede",
+          "part": "costa",
+          "helicity": "left",
+          "params": {
+            "A": 0.069771,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -252.0,
+            "end_deg": -252.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.182,
+              -0.1363,
+              0.0039
+            ],
+            "obj_rot_deg": [
+              180.0,
+              0.0,
+              -18.343
+            ]
+          },
+          "internal": {
+            "bone_count": 9,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.ilium-left.left",
+          "var_name": "ilium_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "LeftIlium0",
+          "base_class": "LeftShoulder0",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede",
+          "part": "ilium-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 0.0,
+            "end_deg": 720.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.1064,
+              -0.0213,
+              0.0634
+            ],
+            "obj_rot_deg": [
+              0.0,
+              91.506,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.ilium-right.left",
+          "var_name": "ilium_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "RightIlium0",
+          "base_class": "LeftIlium0",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede",
+          "part": "ilium-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 0.0,
+            "end_deg": 720.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.1064,
+              -0.0213,
+              0.0634
+            ],
+            "obj_rot_deg": [
+              0.0,
+              91.506,
+              0.0
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.sacrum.left",
+          "var_name": "sacrum",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Sacrum0",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede",
+          "part": "sacrum",
+          "helicity": "left",
+          "params": {
+            "A": 0.066806,
+            "P": -0.058455,
+            "P_over_A": -0.875001,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.047,
+              -0.1415,
+              -0.0668
+            ],
+            "obj_rot_deg": [
+              -449.047,
+              0.0,
+              135.0
+            ]
+          },
+          "internal": {
+            "bone_count": 10,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.spine.left",
+          "var_name": "spine",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Spine0",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede",
+          "part": "spine",
+          "helicity": "left",
+          "params": {
+            "A": 0.093504,
+            "P": -0.074803,
+            "P_over_A": -0.799999,
+            "start_deg": -135.0,
+            "end_deg": -135.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -1.3999,
+              -0.1286,
+              -0.9113
+            ],
+            "obj_rot_deg": [
+              -90.0,
+              45.0,
+              2.986
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.foreleg-left.right",
+          "var_name": "gait-millipede.0.foreleg-left.right",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "foreleg-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 0.0,
+            "end_deg": -720.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              0.279
+            ],
+            "obj_rot_deg": [
+              94.835,
+              35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.foreleg-right.left",
+          "var_name": "gait-millipede.0.foreleg-right.left",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "foreleg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 180.0,
+            "end_deg": 900.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              -0.279
+            ],
+            "obj_rot_deg": [
+              -94.835,
+              -35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.forewing-left.left",
+          "var_name": "gait-millipede.0.forewing-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "ForeWing0",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "forewing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -180.0,
+            "end_deg": -900.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2327,
+              -0.4896,
+              0.0629
+            ],
+            "obj_rot_deg": [
+              92.979,
+              51.92,
+              -153.834
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.forewing-right.right",
+          "var_name": "gait-millipede.0.forewing-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "ForeWing0",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "forewing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 0.0,
+            "end_deg": 720.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2228,
+              0.4117,
+              0.061
+            ],
+            "obj_rot_deg": [
+              87.021,
+              51.92,
+              -206.166
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.hindleg-left.right",
+          "var_name": "gait-millipede.0.hindleg-left.right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "hindleg-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 18.0,
+            "end_deg": -702.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              0.279
+            ],
+            "obj_rot_deg": [
+              94.835,
+              35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.hindleg-right.left",
+          "var_name": "gait-millipede.0.hindleg-right.left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "hindleg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": -198.0,
+            "end_deg": 522.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              -0.279
+            ],
+            "obj_rot_deg": [
+              -94.835,
+              -35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.hindwing-left.left",
+          "var_name": "gait-millipede.0.hindwing-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "hindwing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -162.0,
+            "end_deg": -882.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.204,
+              -0.4922,
+              0.2504
+            ],
+            "obj_rot_deg": [
+              92.979,
+              51.92,
+              -153.834
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.hindwing-right.right",
+          "var_name": "gait-millipede.0.hindwing-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "hindwing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -18.0,
+            "end_deg": 702.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.1943,
+              0.4217,
+              0.2484
+            ],
+            "obj_rot_deg": [
+              87.021,
+              51.92,
+              -206.166
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.left-shoulder.right",
+          "var_name": "gait-millipede.0.left-shoulder.right",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftShoulder",
+          "base_class": "RightShoulder",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "left-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 180.0,
+            "end_deg": -540.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0956,
+              -0.0961,
+              -0.0427
+            ],
+            "obj_rot_deg": [
+              99.301,
+              271.989,
+              81.085
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.right-shoulder.right",
+          "var_name": "gait-millipede.0.right-shoulder.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightShoulder",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "right-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 180.0,
+            "end_deg": -540.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0956,
+              -0.0961,
+              -0.0427
+            ],
+            "obj_rot_deg": [
+              99.301,
+              271.989,
+              81.085
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.0.costa.left",
+          "var_name": "gait-millipede.0.costa.left",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Costa1",
+          "base_class": "Costa",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.0",
+          "part": "costa",
+          "helicity": "left",
+          "params": {
+            "A": 0.04909,
+            "P": -0.042954,
+            "P_over_A": -0.875009,
+            "start_deg": -180.0,
+            "end_deg": -900.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0404,
+              0.9721,
+              1.2647
+            ],
+            "obj_rot_deg": [
+              180.0,
+              0.0,
+              90.0
+            ]
+          },
+          "internal": {
+            "bone_count": 9,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.foreleg-left.right",
+          "var_name": "gait-millipede.1.foreleg-left.right",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "foreleg-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 36.0,
+            "end_deg": -684.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              0.279
+            ],
+            "obj_rot_deg": [
+              94.835,
+              35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.foreleg-right.left",
+          "var_name": "gait-millipede.1.foreleg-right.left",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "foreleg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 144.0,
+            "end_deg": 864.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              -0.279
+            ],
+            "obj_rot_deg": [
+              -94.835,
+              -35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.forewing-left.left",
+          "var_name": "gait-millipede.1.forewing-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "ForeWing0",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "forewing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -144.0,
+            "end_deg": -864.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2327,
+              -0.4896,
+              0.0629
+            ],
+            "obj_rot_deg": [
+              92.979,
+              51.92,
+              -153.834
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.forewing-right.right",
+          "var_name": "gait-millipede.1.forewing-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "ForeWing0",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "forewing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -36.0,
+            "end_deg": 684.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2228,
+              0.4117,
+              0.061
+            ],
+            "obj_rot_deg": [
+              87.021,
+              51.92,
+              -206.166
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.hindleg-left.right",
+          "var_name": "gait-millipede.1.hindleg-left.right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "hindleg-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 54.0,
+            "end_deg": -666.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              0.279
+            ],
+            "obj_rot_deg": [
+              94.835,
+              35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.hindleg-right.left",
+          "var_name": "gait-millipede.1.hindleg-right.left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "hindleg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": -234.0,
+            "end_deg": 486.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              -0.279
+            ],
+            "obj_rot_deg": [
+              -94.835,
+              -35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.hindwing-left.left",
+          "var_name": "gait-millipede.1.hindwing-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "hindwing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -126.0,
+            "end_deg": -846.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.204,
+              -0.4922,
+              0.2504
+            ],
+            "obj_rot_deg": [
+              92.979,
+              51.92,
+              -153.834
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.hindwing-right.right",
+          "var_name": "gait-millipede.1.hindwing-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "hindwing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -54.0,
+            "end_deg": 666.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.1943,
+              0.4217,
+              0.2484
+            ],
+            "obj_rot_deg": [
+              87.021,
+              51.92,
+              -206.166
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.left-shoulder.right",
+          "var_name": "gait-millipede.1.left-shoulder.right",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftShoulder",
+          "base_class": "RightShoulder",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "left-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 216.0,
+            "end_deg": -504.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0956,
+              -0.0961,
+              -0.0427
+            ],
+            "obj_rot_deg": [
+              99.301,
+              271.989,
+              81.085
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.right-shoulder.right",
+          "var_name": "gait-millipede.1.right-shoulder.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightShoulder",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "right-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 216.0,
+            "end_deg": -504.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0956,
+              -0.0961,
+              -0.0427
+            ],
+            "obj_rot_deg": [
+              99.301,
+              271.989,
+              81.085
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.1.costa.left",
+          "var_name": "gait-millipede.1.costa.left",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Costa",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.1",
+          "part": "costa",
+          "helicity": "left",
+          "params": {
+            "A": 0.04909,
+            "P": -0.042954,
+            "P_over_A": -0.875009,
+            "start_deg": -144.0,
+            "end_deg": -864.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0425,
+              1.2741,
+              1.2023
+            ],
+            "obj_rot_deg": [
+              180.0,
+              0.0,
+              90.0
+            ]
+          },
+          "internal": {
+            "bone_count": 9,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.foreleg-left.right",
+          "var_name": "gait-millipede.2.foreleg-left.right",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "foreleg-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 72.0,
+            "end_deg": -648.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              0.279
+            ],
+            "obj_rot_deg": [
+              94.835,
+              35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.foreleg-right.left",
+          "var_name": "gait-millipede.2.foreleg-right.left",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "foreleg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 108.0,
+            "end_deg": 828.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              -0.279
+            ],
+            "obj_rot_deg": [
+              -94.835,
+              -35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.forewing-left.left",
+          "var_name": "gait-millipede.2.forewing-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "ForeWing0",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "forewing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -108.0,
+            "end_deg": -828.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2327,
+              -0.4896,
+              0.0629
+            ],
+            "obj_rot_deg": [
+              92.979,
+              51.92,
+              -153.834
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.forewing-right.right",
+          "var_name": "gait-millipede.2.forewing-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "ForeWing0",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "forewing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -72.0,
+            "end_deg": 648.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2228,
+              0.4117,
+              0.061
+            ],
+            "obj_rot_deg": [
+              87.021,
+              51.92,
+              -206.166
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.hindleg-left.right",
+          "var_name": "gait-millipede.2.hindleg-left.right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "hindleg-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 90.0,
+            "end_deg": -630.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              0.279
+            ],
+            "obj_rot_deg": [
+              94.835,
+              35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.hindleg-right.left",
+          "var_name": "gait-millipede.2.hindleg-right.left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "hindleg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": -270.0,
+            "end_deg": 450.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              -0.279
+            ],
+            "obj_rot_deg": [
+              -94.835,
+              -35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.hindwing-left.left",
+          "var_name": "gait-millipede.2.hindwing-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "hindwing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -90.0,
+            "end_deg": -810.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.204,
+              -0.4922,
+              0.2504
+            ],
+            "obj_rot_deg": [
+              92.979,
+              51.92,
+              -153.834
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.hindwing-right.right",
+          "var_name": "gait-millipede.2.hindwing-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "hindwing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -90.0,
+            "end_deg": 630.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.1943,
+              0.4217,
+              0.2484
+            ],
+            "obj_rot_deg": [
+              87.021,
+              51.92,
+              -206.166
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.left-shoulder.right",
+          "var_name": "gait-millipede.2.left-shoulder.right",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftShoulder",
+          "base_class": "RightShoulder",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "left-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 252.0,
+            "end_deg": -468.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0956,
+              -0.0961,
+              -0.0427
+            ],
+            "obj_rot_deg": [
+              99.301,
+              271.989,
+              81.085
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.right-shoulder.right",
+          "var_name": "gait-millipede.2.right-shoulder.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightShoulder",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "right-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 252.0,
+            "end_deg": -468.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0956,
+              -0.0961,
+              -0.0427
+            ],
+            "obj_rot_deg": [
+              99.301,
+              271.989,
+              81.085
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.2.costa.left",
+          "var_name": "gait-millipede.2.costa.left",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Costa",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.2",
+          "part": "costa",
+          "helicity": "left",
+          "params": {
+            "A": 0.04909,
+            "P": -0.042954,
+            "P_over_A": -0.875009,
+            "start_deg": -108.0,
+            "end_deg": -828.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0425,
+              1.6461,
+              1.14
+            ],
+            "obj_rot_deg": [
+              180.0,
+              0.0,
+              90.0
+            ]
+          },
+          "internal": {
+            "bone_count": 9,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.foreleg-left.right",
+          "var_name": "foreleg_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "foreleg-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 108.0,
+            "end_deg": -612.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              0.279
+            ],
+            "obj_rot_deg": [
+              94.835,
+              35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.foreleg-right.left",
+          "var_name": "foreleg_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "foreleg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 72.0,
+            "end_deg": 792.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              -0.279
+            ],
+            "obj_rot_deg": [
+              -94.835,
+              -35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.forewing-left.left",
+          "var_name": "forewing_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "ForeWing0",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "forewing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -72.0,
+            "end_deg": -792.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2327,
+              -0.4896,
+              0.0629
+            ],
+            "obj_rot_deg": [
+              92.979,
+              51.92,
+              -153.834
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.forewing-right.right",
+          "var_name": "forewing_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "ForeWing0",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "forewing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -108.0,
+            "end_deg": 612.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.2228,
+              0.4117,
+              0.061
+            ],
+            "obj_rot_deg": [
+              87.021,
+              51.92,
+              -206.166
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.hindleg-left.right",
+          "var_name": "hindleg_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "hindleg-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": 126.0,
+            "end_deg": -594.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              0.279
+            ],
+            "obj_rot_deg": [
+              94.835,
+              35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.hindleg-right.left",
+          "var_name": "hindleg_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Leg",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "hindleg-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.018146,
+            "P": -0.013587,
+            "P_over_A": -0.748748,
+            "start_deg": -306.0,
+            "end_deg": 414.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0526,
+              -0.1637,
+              -0.279
+            ],
+            "obj_rot_deg": [
+              -94.835,
+              -35.581,
+              -130.788
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.hindwing-left.left",
+          "var_name": "hindwing_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "hindwing-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -54.0,
+            "end_deg": -774.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.204,
+              -0.4922,
+              0.2504
+            ],
+            "obj_rot_deg": [
+              92.979,
+              51.92,
+              -153.834
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.hindwing-right.right",
+          "var_name": "hindwing_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "HindWing",
+          "base_class": "ForeWing",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "hindwing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.01196,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": -126.0,
+            "end_deg": 594.0,
+            "delta_deg": 720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.1943,
+              0.4217,
+              0.2484
+            ],
+            "obj_rot_deg": [
+              87.021,
+              51.92,
+              -206.166
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.left-shoulder.right",
+          "var_name": "shoulder_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftShoulder",
+          "base_class": "RightShoulder",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "left-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 288.0,
+            "end_deg": -432.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0956,
+              -0.0961,
+              -0.0427
+            ],
+            "obj_rot_deg": [
+              99.301,
+              271.989,
+              81.085
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.right-shoulder.right",
+          "var_name": "shoulder_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightShoulder",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "right-shoulder",
+          "helicity": "right",
+          "params": {
+            "A": 0.04909,
+            "P": -0.046012,
+            "P_over_A": -0.937301,
+            "start_deg": 288.0,
+            "end_deg": -432.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0956,
+              -0.0961,
+              -0.0427
+            ],
+            "obj_rot_deg": [
+              99.301,
+              271.989,
+              81.085
+            ]
+          },
+          "internal": {
+            "bone_count": 22,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "o4b5",
+              "b5y5",
+              "y5o5",
+              "y5y6"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4",
+              "b5y5->y5o5"
+            ]
+          }
+        },
+        {
+          "id": "gait-millipede.3.costa.left",
+          "var_name": "costa",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Costa",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "gait-millipede.3",
+          "part": "costa",
+          "helicity": "left",
+          "params": {
+            "A": 0.04909,
+            "P": -0.042954,
+            "P_over_A": -0.875009,
+            "start_deg": -72.0,
+            "end_deg": -792.0,
+            "delta_deg": -720.0,
+            "frame_start": 0,
+            "frame_end": 240,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0425,
+              2.0181,
+              1.0776
+            ],
+            "obj_rot_deg": [
+              180.0,
+              0.0,
+              90.0
+            ]
+          },
+          "internal": {
+            "bone_count": 9,
+            "bones": [
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1a2",
+          "source": "gait-millipede.neck.left",
+          "target": "gait-millipede.head.left",
+          "source_bone": "y1a2",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.1563,
+            -0.0525,
+            0.0439
+          ],
+          "local_rot_deg": [
+            92.727,
+            119.196,
+            186.269
+          ]
+        },
+        {
+          "id": "e2",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y3y4",
+          "source": "gait-millipede.right-shoulder.right",
+          "target": "gait-millipede.neck.left",
+          "source_bone": "y3y4",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0491,
+            0.0,
+            0.0
+          ],
+          "local_rot_deg": [
+            180.0,
+            -3.84,
+            -175.875
+          ]
+        },
+        {
+          "id": "e3",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.costa.left",
+          "target": "gait-millipede.left-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.5677,
+            -0.0975,
+            0.0421
+          ],
+          "local_rot_deg": [
+            90.0,
+            0.0,
+            90.0
+          ]
+        },
+        {
+          "id": "e4",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.costa.left",
+          "target": "gait-millipede.right-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.5677,
+            -0.0975,
+            0.0421
+          ],
+          "local_rot_deg": [
+            90.0,
+            0.0,
+            90.0
+          ]
+        },
+        {
+          "id": "e5",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y5y6",
+          "source": "gait-millipede.spine.left",
+          "target": "gait-millipede.costa.left",
+          "source_bone": "y5y6",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.182,
+            -0.1363,
+            0.0039
+          ],
+          "local_rot_deg": [
+            180.0,
+            0.0,
+            -18.343
+          ]
+        },
+        {
+          "id": "e6",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b1y1",
+          "source": "gait-millipede.sacrum.left",
+          "target": "gait-millipede.ilium-left.left",
+          "source_bone": "b1y1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.1064,
+            -0.0213,
+            0.0634
+          ],
+          "local_rot_deg": [
+            0.0,
+            91.506,
+            0.0
+          ]
+        },
+        {
+          "id": "e7",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b1y1",
+          "source": "gait-millipede.sacrum.left",
+          "target": "gait-millipede.ilium-right.left",
+          "source_bone": "b1y1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.1064,
+            -0.0213,
+            0.0634
+          ],
+          "local_rot_deg": [
+            0.0,
+            91.506,
+            0.0
+          ]
+        },
+        {
+          "id": "e8",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y5y6",
+          "source": "gait-millipede.spine.left",
+          "target": "gait-millipede.sacrum.left",
+          "source_bone": "y5y6",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.047,
+            -0.1415,
+            -0.0668
+          ],
+          "local_rot_deg": [
+            -449.047,
+            0.0,
+            135.0
+          ]
+        },
+        {
+          "id": "e9",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.0.costa.left",
+          "target": "gait-millipede.spine.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -1.3999,
+            -0.1286,
+            -0.9113
+          ],
+          "local_rot_deg": [
+            -90.0,
+            45.0,
+            2.986
+          ]
+        },
+        {
+          "id": "e10",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.0.forewing-left.left",
+          "target": "gait-millipede.0.foreleg-left.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            0.279
+          ],
+          "local_rot_deg": [
+            94.835,
+            35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e11",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.0.forewing-right.right",
+          "target": "gait-millipede.0.foreleg-right.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            -0.279
+          ],
+          "local_rot_deg": [
+            -94.835,
+            -35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e12",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.0.left-shoulder.right",
+          "target": "gait-millipede.0.forewing-left.left",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.2327,
+            -0.4896,
+            0.0629
+          ],
+          "local_rot_deg": [
+            92.979,
+            51.92,
+            -153.834
+          ]
+        },
+        {
+          "id": "e13",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.0.right-shoulder.right",
+          "target": "gait-millipede.0.forewing-right.right",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.2228,
+            0.4117,
+            0.061
+          ],
+          "local_rot_deg": [
+            87.021,
+            51.92,
+            -206.166
+          ]
+        },
+        {
+          "id": "e14",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.0.hindwing-left.left",
+          "target": "gait-millipede.0.hindleg-left.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            0.279
+          ],
+          "local_rot_deg": [
+            94.835,
+            35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e15",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.0.hindwing-right.right",
+          "target": "gait-millipede.0.hindleg-right.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            -0.279
+          ],
+          "local_rot_deg": [
+            -94.835,
+            -35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e16",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.0.left-shoulder.right",
+          "target": "gait-millipede.0.hindwing-left.left",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.204,
+            -0.4922,
+            0.2504
+          ],
+          "local_rot_deg": [
+            92.979,
+            51.92,
+            -153.834
+          ]
+        },
+        {
+          "id": "e17",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.0.right-shoulder.right",
+          "target": "gait-millipede.0.hindwing-right.right",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.1943,
+            0.4217,
+            0.2484
+          ],
+          "local_rot_deg": [
+            87.021,
+            51.92,
+            -206.166
+          ]
+        },
+        {
+          "id": "e18",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.0.costa.left",
+          "target": "gait-millipede.0.left-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0956,
+            -0.0961,
+            -0.0427
+          ],
+          "local_rot_deg": [
+            99.301,
+            271.989,
+            81.085
+          ]
+        },
+        {
+          "id": "e19",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.0.costa.left",
+          "target": "gait-millipede.0.right-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0956,
+            -0.0961,
+            -0.0427
+          ],
+          "local_rot_deg": [
+            99.301,
+            271.989,
+            81.085
+          ]
+        },
+        {
+          "id": "e20",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.1.forewing-left.left",
+          "target": "gait-millipede.1.foreleg-left.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            0.279
+          ],
+          "local_rot_deg": [
+            94.835,
+            35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e21",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.1.forewing-right.right",
+          "target": "gait-millipede.1.foreleg-right.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            -0.279
+          ],
+          "local_rot_deg": [
+            -94.835,
+            -35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e22",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.1.left-shoulder.right",
+          "target": "gait-millipede.1.forewing-left.left",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.2327,
+            -0.4896,
+            0.0629
+          ],
+          "local_rot_deg": [
+            92.979,
+            51.92,
+            -153.834
+          ]
+        },
+        {
+          "id": "e23",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.1.right-shoulder.right",
+          "target": "gait-millipede.1.forewing-right.right",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.2228,
+            0.4117,
+            0.061
+          ],
+          "local_rot_deg": [
+            87.021,
+            51.92,
+            -206.166
+          ]
+        },
+        {
+          "id": "e24",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.1.hindwing-left.left",
+          "target": "gait-millipede.1.hindleg-left.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            0.279
+          ],
+          "local_rot_deg": [
+            94.835,
+            35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e25",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.1.hindwing-right.right",
+          "target": "gait-millipede.1.hindleg-right.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            -0.279
+          ],
+          "local_rot_deg": [
+            -94.835,
+            -35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e26",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.1.left-shoulder.right",
+          "target": "gait-millipede.1.hindwing-left.left",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.204,
+            -0.4922,
+            0.2504
+          ],
+          "local_rot_deg": [
+            92.979,
+            51.92,
+            -153.834
+          ]
+        },
+        {
+          "id": "e27",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.1.right-shoulder.right",
+          "target": "gait-millipede.1.hindwing-right.right",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.1943,
+            0.4217,
+            0.2484
+          ],
+          "local_rot_deg": [
+            87.021,
+            51.92,
+            -206.166
+          ]
+        },
+        {
+          "id": "e28",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.1.costa.left",
+          "target": "gait-millipede.1.left-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0956,
+            -0.0961,
+            -0.0427
+          ],
+          "local_rot_deg": [
+            99.301,
+            271.989,
+            81.085
+          ]
+        },
+        {
+          "id": "e29",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.1.costa.left",
+          "target": "gait-millipede.1.right-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0956,
+            -0.0961,
+            -0.0427
+          ],
+          "local_rot_deg": [
+            99.301,
+            271.989,
+            81.085
+          ]
+        },
+        {
+          "id": "e30",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.2.forewing-left.left",
+          "target": "gait-millipede.2.foreleg-left.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            0.279
+          ],
+          "local_rot_deg": [
+            94.835,
+            35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e31",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.2.forewing-right.right",
+          "target": "gait-millipede.2.foreleg-right.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            -0.279
+          ],
+          "local_rot_deg": [
+            -94.835,
+            -35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e32",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.2.left-shoulder.right",
+          "target": "gait-millipede.2.forewing-left.left",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.2327,
+            -0.4896,
+            0.0629
+          ],
+          "local_rot_deg": [
+            92.979,
+            51.92,
+            -153.834
+          ]
+        },
+        {
+          "id": "e33",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.2.right-shoulder.right",
+          "target": "gait-millipede.2.forewing-right.right",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.2228,
+            0.4117,
+            0.061
+          ],
+          "local_rot_deg": [
+            87.021,
+            51.92,
+            -206.166
+          ]
+        },
+        {
+          "id": "e34",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.2.hindwing-left.left",
+          "target": "gait-millipede.2.hindleg-left.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            0.279
+          ],
+          "local_rot_deg": [
+            94.835,
+            35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e35",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.2.hindwing-right.right",
+          "target": "gait-millipede.2.hindleg-right.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            -0.279
+          ],
+          "local_rot_deg": [
+            -94.835,
+            -35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e36",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.2.left-shoulder.right",
+          "target": "gait-millipede.2.hindwing-left.left",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.204,
+            -0.4922,
+            0.2504
+          ],
+          "local_rot_deg": [
+            92.979,
+            51.92,
+            -153.834
+          ]
+        },
+        {
+          "id": "e37",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.2.right-shoulder.right",
+          "target": "gait-millipede.2.hindwing-right.right",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.1943,
+            0.4217,
+            0.2484
+          ],
+          "local_rot_deg": [
+            87.021,
+            51.92,
+            -206.166
+          ]
+        },
+        {
+          "id": "e38",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.2.costa.left",
+          "target": "gait-millipede.2.left-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0956,
+            -0.0961,
+            -0.0427
+          ],
+          "local_rot_deg": [
+            99.301,
+            271.989,
+            81.085
+          ]
+        },
+        {
+          "id": "e39",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.2.costa.left",
+          "target": "gait-millipede.2.right-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0956,
+            -0.0961,
+            -0.0427
+          ],
+          "local_rot_deg": [
+            99.301,
+            271.989,
+            81.085
+          ]
+        },
+        {
+          "id": "e40",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.3.forewing-left.left",
+          "target": "gait-millipede.3.foreleg-left.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            0.279
+          ],
+          "local_rot_deg": [
+            94.835,
+            35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e41",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.3.forewing-right.right",
+          "target": "gait-millipede.3.foreleg-right.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            -0.279
+          ],
+          "local_rot_deg": [
+            -94.835,
+            -35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e42",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.3.left-shoulder.right",
+          "target": "gait-millipede.3.forewing-left.left",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.2327,
+            -0.4896,
+            0.0629
+          ],
+          "local_rot_deg": [
+            92.979,
+            51.92,
+            -153.834
+          ]
+        },
+        {
+          "id": "e43",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.3.right-shoulder.right",
+          "target": "gait-millipede.3.forewing-right.right",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.2228,
+            0.4117,
+            0.061
+          ],
+          "local_rot_deg": [
+            87.021,
+            51.92,
+            -206.166
+          ]
+        },
+        {
+          "id": "e44",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.3.hindwing-left.left",
+          "target": "gait-millipede.3.hindleg-left.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            0.279
+          ],
+          "local_rot_deg": [
+            94.835,
+            35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e45",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "gait-millipede.3.hindwing-right.right",
+          "target": "gait-millipede.3.hindleg-right.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0526,
+            -0.1637,
+            -0.279
+          ],
+          "local_rot_deg": [
+            -94.835,
+            -35.581,
+            -130.788
+          ]
+        },
+        {
+          "id": "e46",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.3.left-shoulder.right",
+          "target": "gait-millipede.3.hindwing-left.left",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.204,
+            -0.4922,
+            0.2504
+          ],
+          "local_rot_deg": [
+            92.979,
+            51.92,
+            -153.834
+          ]
+        },
+        {
+          "id": "e47",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b5y5",
+          "source": "gait-millipede.3.right-shoulder.right",
+          "target": "gait-millipede.3.hindwing-right.right",
+          "source_bone": "b5y5",
+          "target_bone": "origin",
+          "local_offset": [
+            0.1943,
+            0.4217,
+            0.2484
+          ],
+          "local_rot_deg": [
+            87.021,
+            51.92,
+            -206.166
+          ]
+        },
+        {
+          "id": "e48",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.3.costa.left",
+          "target": "gait-millipede.3.left-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0956,
+            -0.0961,
+            -0.0427
+          ],
+          "local_rot_deg": [
+            99.301,
+            271.989,
+            81.085
+          ]
+        },
+        {
+          "id": "e49",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "gait-millipede.3.costa.left",
+          "target": "gait-millipede.3.right-shoulder.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0956,
+            -0.0961,
+            -0.0427
+          ],
+          "local_rot_deg": [
+            99.301,
+            271.989,
+            81.085
+          ]
+        }
+      ],
+      "counts": {
+        "total_nodes": 53,
+        "movement_rigs": 53,
+        "ui_controls": 0,
+        "movement_roots": 4,
+        "root_ids": [
+          "gait-millipede.0.costa.left",
+          "gait-millipede.1.costa.left",
+          "gait-millipede.2.costa.left",
+          "gait-millipede.3.costa.left"
+        ],
+        "parent_bone_edges": 49,
+        "external_constraint_edges": 0,
+        "ui_driver_edges": 0,
+        "mid_keyframe_rigs": 0,
+        "guide_rigs": 0
+      }
+    }
+  },
+  "phase_diff": {
+    "changed_node_count": 0,
+    "changed_node_ids": [],
+    "nodes": {
+      "gait-millipede.0.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.foreleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.foreleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.hindleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.hindleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.hindwing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.hindwing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.foreleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.foreleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.hindleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.hindleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.hindwing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.hindwing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.foreleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.foreleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.hindleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.hindleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.hindwing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.hindwing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.foreleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.foreleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.hindleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.hindleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.hindwing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.hindwing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.head.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.spine.left": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  },
+  "phase_diffs": {
+    "main": {
+      "gait-millipede.0.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.foreleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.foreleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.hindleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.hindleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.hindwing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.hindwing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.0.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.foreleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.foreleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.hindleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.hindleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.hindwing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.hindwing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.1.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.foreleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.foreleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.hindleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.hindleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.hindwing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.hindwing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.2.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.foreleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.foreleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.forewing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.forewing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.hindleg-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.hindleg-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.hindwing-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.hindwing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.3.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.head.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.left-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.right-shoulder.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "gait-millipede.spine.left": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  }
+}

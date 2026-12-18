@@ -1,0 +1,2293 @@
+{
+  "schema": "bfea_graph_v1",
+  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "id": "2.9.3",
+  "model_family": "2.9.3 Kung Fu : Biu Jee",
+  "default_phase": "main",
+  "phase_order": [
+    "main"
+  ],
+  "phases": {
+    "main": {
+      "key": "main",
+      "label": "Biu Jee",
+      "model_id": "2.9.3",
+      "frame_start": 0,
+      "frame_end": 70,
+      "nodes": [
+        {
+          "id": "kungfu.middle-left.left",
+          "var_name": "middle_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "middle-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 596.0,
+            "end_deg": 956.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              10.7093,
+              -3.3918,
+              0.1025
+            ],
+            "obj_rot_deg": [
+              71.097,
+              -37.001,
+              24.677
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.kungfu.ring-left.left",
+              "link.kungfu.little-left.left",
+              "link.kungfu.index-left.left",
+              "link.kungfu.thumb-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.middle-right.right",
+          "var_name": "middle_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "middle-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 124.0,
+            "end_deg": 124.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              7.1436,
+              1.1765,
+              0.1025
+            ],
+            "obj_rot_deg": [
+              -47.581,
+              41.23,
+              86.872
+            ]
+          },
+          "internal": {
+            "bone_count": 23,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5",
+              "link.kungfu.ring-right.right",
+              "link.kungfu.little-right.right",
+              "link.kungfu.index-right.right",
+              "link.kungfu.thumb-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.ring-left.left",
+          "var_name": "kungfu.ring-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "ring-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 596.0,
+            "end_deg": 956.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0107,
+              0.0012,
+              0.2411
+            ],
+            "obj_rot_deg": [
+              -5.102,
+              -1.707,
+              0.025
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.ring-right.right",
+          "var_name": "kungfu.ring-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "ring-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 124.0,
+            "end_deg": 124.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0107,
+              -0.0012,
+              0.2411
+            ],
+            "obj_rot_deg": [
+              185.102,
+              -1.707,
+              -0.025
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.little-left.left",
+          "var_name": "kungfu.little-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "little-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 596.0,
+            "end_deg": 956.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0206,
+              0.0023,
+              0.4639
+            ],
+            "obj_rot_deg": [
+              -10.165,
+              -2.098,
+              -0.518
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.little-right.right",
+          "var_name": "kungfu.little-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "little-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 124.0,
+            "end_deg": 124.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.0206,
+              -0.0023,
+              0.4639
+            ],
+            "obj_rot_deg": [
+              190.165,
+              -2.098,
+              0.518
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.index-left.left",
+          "var_name": "kungfu.index-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "index-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 596.0,
+            "end_deg": 956.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0127,
+              -0.0014,
+              -0.2865
+            ],
+            "obj_rot_deg": [
+              2.531,
+              2.851,
+              0.32
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.index-right.right",
+          "var_name": "kungfu.index-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "index-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.048266,
+            "P_over_A": -0.451084,
+            "start_deg": 124.0,
+            "end_deg": 124.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.0127,
+              0.0014,
+              -0.2865
+            ],
+            "obj_rot_deg": [
+              177.469,
+              2.851,
+              -0.32
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.thumb-left.left",
+          "var_name": "kungfu.thumb-left.left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "thumb-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.107,
+            "P": -0.075869,
+            "P_over_A": -0.709056,
+            "start_deg": 596.0,
+            "end_deg": 956.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.01,
+              -0.0904,
+              -0.3247
+            ],
+            "obj_rot_deg": [
+              87.897,
+              -3.165,
+              -23.11
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.thumb-right.right",
+          "var_name": "kungfu.thumb-right.right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Finger",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "thumb-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.107,
+            "P": -0.075869,
+            "P_over_A": -0.709056,
+            "start_deg": 124.0,
+            "end_deg": 124.0,
+            "delta_deg": 0.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.01,
+              0.0904,
+              -0.3247
+            ],
+            "obj_rot_deg": [
+              92.103,
+              -3.165,
+              23.11
+            ]
+          },
+          "internal": {
+            "bone_count": 19,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "o3b4",
+              "b4y4",
+              "y4o4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 4,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "b4y4->y4o4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.arm-left.left",
+          "var_name": "arm_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftArm",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "arm-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.3784,
+            "P": 0.122079,
+            "P_over_A": 0.322619,
+            "start_deg": -1138.0,
+            "end_deg": -1498.0,
+            "delta_deg": -360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -1.3786,
+              -1.9613,
+              -0.7227
+            ],
+            "obj_rot_deg": [
+              -326.626,
+              115.859,
+              -94.301
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.kungfu.middle-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.arm-right.right",
+          "var_name": "arm_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightArm",
+          "base_class": "LeftArm",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "arm-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.3784,
+            "P": -0.1892,
+            "P_over_A": -0.5,
+            "start_deg": -1227.0,
+            "end_deg": -867.0,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -1.4293,
+              -1.9939,
+              -0.7164
+            ],
+            "obj_rot_deg": [
+              48.712,
+              200.0,
+              25.798
+            ]
+          },
+          "internal": {
+            "bone_count": 16,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.kungfu.middle-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.wing-left.right",
+          "var_name": "wing_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "Wing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "wing-left",
+          "helicity": "right",
+          "params": {
+            "A": 0.276443,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 78.6884,
+            "end_deg": 438.6884,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              2.9595,
+              -1.3757,
+              2.2951
+            ],
+            "obj_rot_deg": [
+              -308.486,
+              -21.476,
+              -173.888
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.kungfu.arm-left.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.wing-right.right",
+          "var_name": "wing_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "Wing",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "wing-right",
+          "helicity": "right",
+          "params": {
+            "A": 0.276443,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 51.1797,
+            "end_deg": 411.1797,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.6676,
+              1.9362,
+              -0.5425
+            ],
+            "obj_rot_deg": [
+              57.835,
+              223.344,
+              264.529
+            ]
+          },
+          "internal": {
+            "bone_count": 27,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "y4_fulcrum",
+              "y4_fulcrum.tail",
+              "g_y3y4.x",
+              "g_y3y4.z",
+              "fulcrum_y4",
+              "fulcrum_y4.tail",
+              "g_0.y",
+              "g_1.y",
+              "g_2.x",
+              "g_3.z",
+              "g0a0",
+              "link.kungfu.arm-right.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 5,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3",
+              "g_y3y4.z->y4_fulcrum.tail",
+              "g_2.x->fulcrum_y4.tail"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.neck.left",
+          "var_name": "neck",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Neck",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "neck",
+          "helicity": "left",
+          "params": {
+            "A": 0.747868,
+            "P": -0.334413,
+            "P_over_A": -0.447155,
+            "start_deg": -2551.64,
+            "end_deg": -2191.64,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -0.7571,
+              -0.4435,
+              0.9618
+            ],
+            "obj_rot_deg": [
+              104.905,
+              73.901,
+              101.942
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.shoulder-left.left",
+          "var_name": "shoulder_left",
+          "node_kind": "movement_rig",
+          "builder_group": "left_arm",
+          "anatomical_group": "left_arm",
+          "class_name": "LeftShoulder",
+          "base_class": "Formula",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "shoulder-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.473,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 153.484,
+            "end_deg": 513.484,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -4.0326,
+              -0.6493,
+              -0.4997
+            ],
+            "obj_rot_deg": [
+              258.51,
+              32.952,
+              80.266
+            ]
+          },
+          "internal": {
+            "bone_count": 11,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "link.kungfu.wing-left.right"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.shoulder-right.left",
+          "var_name": "shoulder_right",
+          "node_kind": "movement_rig",
+          "builder_group": "right_grip",
+          "anatomical_group": "right_grip",
+          "class_name": "RightShoulder",
+          "base_class": "LeftShoulder",
+          "formula_category": "GimbalWing",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "shoulder-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.473,
+            "P": 0.0,
+            "P_over_A": 0.0,
+            "start_deg": 153.484,
+            "end_deg": 513.484,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -4.0326,
+              -0.6493,
+              -0.4997
+            ],
+            "obj_rot_deg": [
+              258.51,
+              32.952,
+              80.266
+            ]
+          },
+          "internal": {
+            "bone_count": 9,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.kungfu.wing-right.right",
+              "link.kungfu.neck.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.costa.left",
+          "var_name": "costa",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Costa",
+          "base_class": "RightShoulder",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "costa",
+          "helicity": "left",
+          "params": {
+            "A": 0.905211,
+            "P": -0.404772,
+            "P_over_A": -0.447158,
+            "start_deg": 33.7117,
+            "end_deg": 393.7117,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              5.7159,
+              -6.78,
+              0.8661
+            ],
+            "obj_rot_deg": [
+              -258.79,
+              -1.371,
+              128.266
+            ]
+          },
+          "internal": {
+            "bone_count": 9,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.kungfu.shoulder-left.left",
+              "link.kungfu.shoulder-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.ilium-left.left",
+          "var_name": "ilium_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "LeftIlium",
+          "base_class": "Costa",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "ilium-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.351173,
+            "P": -0.270329,
+            "P_over_A": -0.769789,
+            "start_deg": -2679.14,
+            "end_deg": -2319.14,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.8129,
+              -2.2686,
+              0.894
+            ],
+            "obj_rot_deg": [
+              -71.757,
+              -93.953,
+              -58.342
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "o1w1",
+              "o1b2",
+              "b2y3",
+              "o1b2.gimbal",
+              "b2y3.gimbal",
+              "y3y4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y3.gimbal->y3y4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.ilium-right.left",
+          "var_name": "ilium_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "RightIlium",
+          "base_class": "LeftIlium",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "ilium-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.351173,
+            "P": -0.270329,
+            "P_over_A": -0.769789,
+            "start_deg": -2679.14,
+            "end_deg": -2319.14,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.8129,
+              -2.2686,
+              0.894
+            ],
+            "obj_rot_deg": [
+              -71.757,
+              -93.953,
+              -58.342
+            ]
+          },
+          "internal": {
+            "bone_count": 14,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "o1w1",
+              "o1b2",
+              "b2y3",
+              "o1b2.gimbal",
+              "b2y3.gimbal",
+              "y3y4",
+              "y4y5"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 2,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y3.gimbal->y3y4"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.spine.left",
+          "var_name": "spine",
+          "node_kind": "movement_rig",
+          "builder_group": "spine_head",
+          "anatomical_group": "spine_head",
+          "class_name": "Spine",
+          "base_class": "Formula",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "spine",
+          "helicity": "left",
+          "params": {
+            "A": 0.578724,
+            "P": -0.467093,
+            "P_over_A": -0.807108,
+            "start_deg": -202.012,
+            "end_deg": 157.988,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              0.1457,
+              -0.3928,
+              1.5434
+            ],
+            "obj_rot_deg": [
+              91.709,
+              217.003,
+              -180.233
+            ]
+          },
+          "internal": {
+            "bone_count": 18,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "a2o1",
+              "o1b2",
+              "y1y2",
+              "b2y2",
+              "y2o2",
+              "y2y3",
+              "o2b3",
+              "b3y3",
+              "y3o3",
+              "y3y4",
+              "link.kungfu.costa.left",
+              "link.kungfu.ilium-left.left",
+              "link.kungfu.ilium-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 3,
+            "internal_iks": [
+              "y1a2->a2a1",
+              "b2y2->y2o2",
+              "b3y3->y3o3"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.sacrum.left",
+          "var_name": "sacrum",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Sacrum",
+          "base_class": "Costa",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "sacrum",
+          "helicity": "left",
+          "params": {
+            "A": 0.351173,
+            "P": 0.074312,
+            "P_over_A": 0.211611,
+            "start_deg": -2679.14,
+            "end_deg": -2319.14,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              -3.5358,
+              -11.4654,
+              16.49
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              240.0
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.kungfu.spine.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.foot-right.left",
+          "var_name": "foot_right",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Foot",
+          "base_class": "Sacrum",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "foot-right",
+          "helicity": "left",
+          "params": {
+            "A": 0.702349,
+            "P": 0.318816,
+            "P_over_A": 0.453928,
+            "start_deg": -2679.14,
+            "end_deg": -2319.14,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              17.3825,
+              14.6495,
+              0.0
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              -40.0
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.kungfu.sacrum.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        },
+        {
+          "id": "kungfu.foot-left.left",
+          "var_name": "foot_left",
+          "node_kind": "movement_rig",
+          "builder_group": "pelvis_legs",
+          "anatomical_group": "pelvis_legs",
+          "class_name": "Foot",
+          "base_class": "Sacrum",
+          "formula_category": "StandardLinkage",
+          "is_guide": false,
+          "build_links": true,
+          "joint_link_scale_factor": 1.0,
+          "move": "kungfu",
+          "part": "foot-left",
+          "helicity": "left",
+          "params": {
+            "A": 0.702349,
+            "P": 0.318816,
+            "P_over_A": 0.453928,
+            "start_deg": -2679.14,
+            "end_deg": -2319.14,
+            "delta_deg": 360.0,
+            "frame_start": 0,
+            "frame_end": 70,
+            "mid_keyframes": [],
+            "obj_loc": [
+              9.9558,
+              -3.166,
+              1.5038
+            ],
+            "obj_rot_deg": [
+              0.0,
+              0.0,
+              145.448
+            ]
+          },
+          "internal": {
+            "bone_count": 8,
+            "bones": [
+              "a1a0",
+              "a2a1",
+              "a1b1",
+              "b1y1",
+              "y1a2",
+              "y1o1",
+              "y1y2",
+              "link.kungfu.foot-right.left"
+            ],
+            "has_crank_a1b1": true,
+            "internal_ik_count": 1,
+            "internal_iks": [
+              "y1a2->a2a1"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y3y4",
+          "source": "kungfu.arm-left.left",
+          "target": "kungfu.middle-left.left",
+          "source_bone": "y3y4",
+          "target_bone": "origin",
+          "local_offset": [
+            10.7093,
+            -3.3918,
+            0.1025
+          ],
+          "local_rot_deg": [
+            71.097,
+            -37.001,
+            24.677
+          ]
+        },
+        {
+          "id": "e2",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y3y4",
+          "source": "kungfu.arm-right.right",
+          "target": "kungfu.middle-right.right",
+          "source_bone": "y3y4",
+          "target_bone": "origin",
+          "local_offset": [
+            7.1436,
+            1.1765,
+            0.1025
+          ],
+          "local_rot_deg": [
+            -47.581,
+            41.23,
+            86.872
+          ]
+        },
+        {
+          "id": "e3",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "kungfu.middle-left.left",
+          "target": "kungfu.ring-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0107,
+            0.0012,
+            0.2411
+          ],
+          "local_rot_deg": [
+            -5.102,
+            -1.707,
+            0.025
+          ]
+        },
+        {
+          "id": "e4",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "kungfu.middle-right.right",
+          "target": "kungfu.ring-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0107,
+            -0.0012,
+            0.2411
+          ],
+          "local_rot_deg": [
+            185.102,
+            -1.707,
+            -0.025
+          ]
+        },
+        {
+          "id": "e5",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "kungfu.middle-left.left",
+          "target": "kungfu.little-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0206,
+            0.0023,
+            0.4639
+          ],
+          "local_rot_deg": [
+            -10.165,
+            -2.098,
+            -0.518
+          ]
+        },
+        {
+          "id": "e6",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "kungfu.middle-right.right",
+          "target": "kungfu.little-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.0206,
+            -0.0023,
+            0.4639
+          ],
+          "local_rot_deg": [
+            190.165,
+            -2.098,
+            0.518
+          ]
+        },
+        {
+          "id": "e7",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "kungfu.middle-left.left",
+          "target": "kungfu.index-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0127,
+            -0.0014,
+            -0.2865
+          ],
+          "local_rot_deg": [
+            2.531,
+            2.851,
+            0.32
+          ]
+        },
+        {
+          "id": "e8",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "kungfu.middle-right.right",
+          "target": "kungfu.index-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.0127,
+            0.0014,
+            -0.2865
+          ],
+          "local_rot_deg": [
+            177.469,
+            2.851,
+            -0.32
+          ]
+        },
+        {
+          "id": "e9",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "kungfu.middle-left.left",
+          "target": "kungfu.thumb-left.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.01,
+            -0.0904,
+            -0.3247
+          ],
+          "local_rot_deg": [
+            87.897,
+            -3.165,
+            -23.11
+          ]
+        },
+        {
+          "id": "e10",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "kungfu.middle-right.right",
+          "target": "kungfu.thumb-right.right",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.01,
+            0.0904,
+            -0.3247
+          ],
+          "local_rot_deg": [
+            92.103,
+            -3.165,
+            23.11
+          ]
+        },
+        {
+          "id": "e11",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "kungfu.wing-left.right",
+          "target": "kungfu.arm-left.left",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -1.3786,
+            -1.9613,
+            -0.7227
+          ],
+          "local_rot_deg": [
+            -326.626,
+            115.859,
+            -94.301
+          ]
+        },
+        {
+          "id": "e12",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:g_3.z",
+          "source": "kungfu.wing-right.right",
+          "target": "kungfu.arm-right.right",
+          "source_bone": "g_3.z",
+          "target_bone": "origin",
+          "local_offset": [
+            -1.4293,
+            -1.9939,
+            -0.7164
+          ],
+          "local_rot_deg": [
+            48.712,
+            200.0,
+            25.798
+          ]
+        },
+        {
+          "id": "e13",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:o1b2",
+          "source": "kungfu.shoulder-left.left",
+          "target": "kungfu.wing-left.right",
+          "source_bone": "o1b2",
+          "target_bone": "origin",
+          "local_offset": [
+            2.9595,
+            -1.3757,
+            2.2951
+          ],
+          "local_rot_deg": [
+            -308.486,
+            -21.476,
+            -173.888
+          ]
+        },
+        {
+          "id": "e14",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "kungfu.shoulder-right.left",
+          "target": "kungfu.wing-right.right",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.6676,
+            1.9362,
+            -0.5425
+          ],
+          "local_rot_deg": [
+            57.835,
+            223.344,
+            264.529
+          ]
+        },
+        {
+          "id": "e15",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b1y1",
+          "source": "kungfu.shoulder-right.left",
+          "target": "kungfu.neck.left",
+          "source_bone": "b1y1",
+          "target_bone": "origin",
+          "local_offset": [
+            -0.7571,
+            -0.4435,
+            0.9618
+          ],
+          "local_rot_deg": [
+            104.905,
+            73.901,
+            101.942
+          ]
+        },
+        {
+          "id": "e16",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "kungfu.costa.left",
+          "target": "kungfu.shoulder-left.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -4.0326,
+            -0.6493,
+            -0.4997
+          ],
+          "local_rot_deg": [
+            258.51,
+            32.952,
+            80.266
+          ]
+        },
+        {
+          "id": "e17",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "kungfu.costa.left",
+          "target": "kungfu.shoulder-right.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            -4.0326,
+            -0.6493,
+            -0.4997
+          ],
+          "local_rot_deg": [
+            258.51,
+            32.952,
+            80.266
+          ]
+        },
+        {
+          "id": "e18",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:b3y3",
+          "source": "kungfu.spine.left",
+          "target": "kungfu.costa.left",
+          "source_bone": "b3y3",
+          "target_bone": "origin",
+          "local_offset": [
+            5.7159,
+            -6.78,
+            0.8661
+          ],
+          "local_rot_deg": [
+            -258.79,
+            -1.371,
+            128.266
+          ]
+        },
+        {
+          "id": "e19",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1y2",
+          "source": "kungfu.spine.left",
+          "target": "kungfu.ilium-left.left",
+          "source_bone": "y1y2",
+          "target_bone": "origin",
+          "local_offset": [
+            0.8129,
+            -2.2686,
+            0.894
+          ],
+          "local_rot_deg": [
+            -71.757,
+            -93.953,
+            -58.342
+          ]
+        },
+        {
+          "id": "e20",
+          "edge_kind": "external_constraint",
+          "type": "IK",
+          "name": "Ik",
+          "source": "kungfu.foot-left.left",
+          "target": "kungfu.ilium-left.left",
+          "source_bone": "y1o1",
+          "target_bone": "y4y5",
+          "influence": 1.0,
+          "pole_target": "kungfu.foot-left.left",
+          "pole_subtarget": "a2a1",
+          "pole_angle_deg": 180.0
+        },
+        {
+          "id": "e21",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1y2",
+          "source": "kungfu.spine.left",
+          "target": "kungfu.ilium-right.left",
+          "source_bone": "y1y2",
+          "target_bone": "origin",
+          "local_offset": [
+            0.8129,
+            -2.2686,
+            0.894
+          ],
+          "local_rot_deg": [
+            -71.757,
+            -93.953,
+            -58.342
+          ]
+        },
+        {
+          "id": "e22",
+          "edge_kind": "external_constraint",
+          "type": "IK",
+          "name": "Ik",
+          "source": "kungfu.foot-right.left",
+          "target": "kungfu.ilium-right.left",
+          "source_bone": "y1o1",
+          "target_bone": "y4y5",
+          "influence": 1.0,
+          "pole_target": "kungfu.foot-right.left",
+          "pole_subtarget": "a2a1",
+          "pole_angle_deg": 180.0
+        },
+        {
+          "id": "e23",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:y1o1",
+          "source": "kungfu.sacrum.left",
+          "target": "kungfu.spine.left",
+          "source_bone": "y1o1",
+          "target_bone": "origin",
+          "local_offset": [
+            0.1457,
+            -0.3928,
+            1.5434
+          ],
+          "local_rot_deg": [
+            91.709,
+            217.003,
+            -180.233
+          ]
+        },
+        {
+          "id": "e24",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "kungfu.foot-right.left",
+          "target": "kungfu.sacrum.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            -3.5358,
+            -11.4654,
+            16.49
+          ],
+          "local_rot_deg": [
+            0.0,
+            0.0,
+            240.0
+          ]
+        },
+        {
+          "id": "e25",
+          "edge_kind": "parent_bone",
+          "type": "PARENT_BONE",
+          "name": "parent:a2a1",
+          "source": "kungfu.foot-left.left",
+          "target": "kungfu.foot-right.left",
+          "source_bone": "a2a1",
+          "target_bone": "origin",
+          "local_offset": [
+            17.3825,
+            14.6495,
+            0.0
+          ],
+          "local_rot_deg": [
+            0.0,
+            0.0,
+            -40.0
+          ]
+        }
+      ],
+      "counts": {
+        "total_nodes": 24,
+        "movement_rigs": 24,
+        "ui_controls": 0,
+        "movement_roots": 1,
+        "root_ids": [
+          "kungfu.foot-left.left"
+        ],
+        "parent_bone_edges": 23,
+        "external_constraint_edges": 2,
+        "ui_driver_edges": 0,
+        "mid_keyframe_rigs": 0,
+        "guide_rigs": 0
+      }
+    }
+  },
+  "phase_diff": {
+    "changed_node_count": 0,
+    "changed_node_ids": [],
+    "nodes": {
+      "kungfu.arm-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.arm-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.foot-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.foot-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.index-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.index-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.little-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.little-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.middle-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.middle-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.ring-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.ring-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.shoulder-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.shoulder-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.spine.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.thumb-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.thumb-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.wing-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.wing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  },
+  "phase_diffs": {
+    "main": {
+      "kungfu.arm-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.arm-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.costa.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.foot-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.foot-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.ilium-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.ilium-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.index-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.index-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.little-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.little-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.middle-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.middle-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.neck.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.ring-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.ring-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.sacrum.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.shoulder-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.shoulder-right.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.spine.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.thumb-left.left": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.thumb-right.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.wing-left.right": {
+        "changed": false,
+        "summary_tags": []
+      },
+      "kungfu.wing-right.right": {
+        "changed": false,
+        "summary_tags": []
+      }
+    }
+  }
+}
