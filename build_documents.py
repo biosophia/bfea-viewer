@@ -13,6 +13,7 @@ from typing import Any, Dict, List
 if str(Path(__file__).resolve().parent) not in sys.path:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
 from docs_hi import inject_documents_hi
+from docs_ar import inject_documents_ar
 
 
 def _b(btype: str, text: str) -> Dict[str, Any]:
@@ -912,9 +913,9 @@ def build_documents() -> Dict[str, Any]:
         ],
     }
 
-    return inject_documents_hi({
+    return inject_documents_ar(inject_documents_hi({
         "schema": "bfea_documents_v1",
         "introduction": introduction,
         "essay-anamnesis": anamnesis,
         "fundamental-theorem": theorem,
-    })
+    }))

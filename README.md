@@ -41,7 +41,7 @@ Designed to serve both as:
 | `?doc=introduction` | **Introduction Reader & PDF** — Vision, Next Generation of Renaissance (Suisse Romande), Chinese Martial Arts & Assisting Invention |
 | `?doc=anamnesis` | **Essay · Anamnesis Reader & PDF** — Anamnesis, The Way of Heaven · Arm of Iron, The Advantage of Being Useless |
 | `?doc=theorem` | **Fundamental Theorem Reader & PDF** — Theorem on Earth's rotation and fluid dynamic mechanisms in animal movement |
-| `?lang=en` / `?lang=fr` / `?lang=zh-Hant` / `?lang=hi` | Switch UI, catalog & built-in Document Reader language (`English`, `Français`, `繁體中文`, `हिन्दी`) |
+| `?lang=en` / `?lang=fr` / `?lang=zh-Hant` / `?lang=hi` / `?lang=ar` | Switch UI, catalog & built-in Document Reader language (`English`, `Français`, `繁體中文`, `हिन्दी`, `العربية` RTL) |
 
 Inside any Document Reader modal (`?doc=...`), use **🖨 Print / Save PDF** for clean white-paper pagination (`@media print`) with zero external website dependencies.
 
@@ -63,14 +63,16 @@ BFEA_Viewer/
 ├── README.md                    # Documentation & GitHub Pages deployment guide
 ├── extract_bfea_graph.py        # Pure-Python AST parser & HTML bundler (no bpy required)
 ├── extract_wp_models.py         # Generic Mock-bpy / Mock-mathutils extractor for WP2, WP3 & WP9 scripts
-├── build_documents.py           # Local quadrilingual archive builder (EN / FR / 繁體中文 / हिन्दी)
+├── build_documents.py           # Local 5-language archive builder (EN / FR / 繁體中文 / हिन्दी / العربية)
 ├── i18n_hi.py                   # Hindi (हिन्दी / Devanagari) catalog & formula localizations
+├── i18n_ar.py                   # Modern Standard Arabic (العربية / RTL) catalog & formula localizations
 ├── docs_hi.py                   # Unabridged Hindi (हिन्दी) translations for all 8 document chapters
+├── docs_ar.py                   # Unabridged Arabic (العربية) translations for all 8 document chapters
 ├── catalog.json                 # Master registry (bfea_catalog_v1)
 ├── assets/
 │   └── docs/                    # Archived images & 3 local PDFs (Breguet 1811 & Construction Proofs)
 ├── data/
-│   ├── documents.json           # Unabridged 4-language texts & media (Introduction, Anamnesis, Theorem)
+│   ├── documents.json           # Unabridged 5-language texts & media (Introduction, Anamnesis, Theorem)
 │   ├── driver_shot.json         # Extracted bfea_graph_v1 IR (Downswing & Backswing)
 │   ├── wp2_*.json               # Extracted bfea_graph_v1 IRs for all 10 WP2 latest model families
 │   ├── wp3_*.json               # Extracted bfea_graph_v1 IRs for WP3 Integrated families (3.1, 3.3, 3.4)

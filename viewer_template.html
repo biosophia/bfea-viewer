@@ -42,7 +42,7 @@
     padding: 0;
     background: var(--bg);
     color: var(--fg);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Noto Sans Devanagari", "Kohinoor Devanagari", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Noto Sans Devanagari", "Kohinoor Devanagari", "Noto Sans Arabic", "Geeza Pro", sans-serif;
     font-size: 13px;
     line-height: 1.45;
     overflow: hidden;
@@ -416,6 +416,26 @@
     border: 1px solid rgba(255,255,255,0.18); background: #111;
   }
   .img-lightbox-cap { color: #e2e8f0; font-size: 13px; margin-top: 12px; max-width: 760px; text-align: center; }
+
+  /* RTL typography & reading panels (preserve geometric SVG & timeline as LTR) */
+  html[dir="rtl"] .top-header,
+  html[dir="rtl"] .sub-toolbar,
+  html[dir="rtl"] .main-body,
+  html[dir="rtl"] .canvas-wrap,
+  html[dir="rtl"] #graph-svg,
+  html[dir="rtl"] .timeline-bar,
+  html[dir="rtl"] .modal-pre { direction: ltr; }
+  html[dir="rtl"] .left-sidebar,
+  html[dir="rtl"] #inspector-content,
+  html[dir="rtl"] #doc-body,
+  html[dir="rtl"] #doc-tabs,
+  html[dir="rtl"] .doc-article,
+  html[dir="rtl"] #layout-hint { direction: rtl; text-align: right; }
+  html[dir="rtl"] .quote-box,
+  html[dir="rtl"] .doc-quote { border-left: none; border-right: 3px solid var(--col-gold); }
+  html[dir="rtl"] .doc-list { margin: 8px 20px 14px 0; }
+  html[dir="rtl"] .kv-val { direction: ltr; unicode-bidi: isolate; }
+
   @media print {
     html, body { height: auto !important; overflow: visible !important; background: #ffffff !important; color: #111827 !important; }
     .app-shell, #json-modal, #img-lightbox { display: none !important; }
@@ -434,6 +454,7 @@
     .doc-meta, .doc-figcaption { color: #475569 !important; border-bottom-color: #cbd5e1 !important; }
     .doc-h3 { color: #92400e !important; }
     .doc-quote { background: #f8fafc !important; color: #1e293b !important; border-left-color: #b45309 !important; }
+    html[dir="rtl"] .doc-quote { border-right-color: #b45309 !important; }
     .doc-figure { background: #ffffff !important; border-color: #e2e8f0 !important; break-inside: avoid; page-break-inside: avoid; }
     .doc-img { max-height: 15cm !important; }
     .doc-link-card { background: #f8fafc !important; border-color: #cbd5e1 !important; color: #111827 !important; }
@@ -457,6 +478,7 @@
         <button class="seg-btn" data-lang="fr">FR</button>
         <button class="seg-btn" data-lang="zh-Hant">繁體</button>
         <button class="seg-btn" data-lang="hi">हिन्दी</button>
+        <button class="seg-btn" data-lang="ar">العربية</button>
       </div>
       <button class="pill-btn" id="btn-toggle-sidebar">Sidebar</button>
       <button class="pill-btn" id="btn-toggle-insp">Inspector</button>
@@ -580,6 +602,7 @@
           <button class="seg-btn" data-lang="fr">FR</button>
           <button class="seg-btn" data-lang="zh-Hant">繁體中文</button>
           <button class="seg-btn" data-lang="hi">हिन्दी</button>
+          <button class="seg-btn" data-lang="ar">العربية</button>
         </div>
         <button class="pill-btn" id="btn-doc-print">🖨 Print / Save PDF</button>
         <button class="pill-btn" id="btn-doc-close">Close</button>
@@ -1088,6 +1111,123 @@
       manifestoShort: "ब्रेगे (Breguet, 1811) और एकल आधार वर्ग Formula पर आधारित, BFEA सतत घूर्णन, स्व-समान ज्यामिति और रजत अनुपात (√2) से स्वैच्छिक गति का संश्लेषण करता है।",
       readManifesto: "पूर्ण घोषणापत्र पढ़ें",
       licenseFooter: "सॉफ़्टवेयर: MIT लाइसेंस · जनित सामग्री: CC BY 3.0 · © 2026 Yutaka Sawai (Varipon)"
+    },
+    ar: {
+      brandTitle: "VARIPON · أطلس BFEA الشامل للحركة الإرادية",
+      brandSub: "Bio-inspired Formula-based Emergent Automaton (الأتمتة الانبثاقية المستلهمة من الأحياء والمبنية على الصيغة)",
+      sidebarBtn: "القائمة",
+      inspectorBtn: "المعاين",
+      themeBtn: "المظهر",
+      fitBtn: "ملاءمة",
+      pinnedFolder: "الأسس الفكرية والصيغ الرياضية",
+      modelsFolder: "نماذج الحركة الإرادية",
+      webglFolder: "مختبر 3D WebGL (Three.js)",
+      sortRecent: "الأحدث",
+      sortWP: "حسب الخطة",
+      liveBadge: "تفاعلي",
+      refBadge: "مرجع",
+      introBadge: "مقدمة",
+      theoremBadge: "مبرهنة",
+      essayBadge: "مقال",
+      archiveBadge: "أرشيف",
+      githubBadge: "GITHUB",
+      webglBadge: "WEBGL",
+      newBadge: "جديد",
+      backCosmos: "→ الكون الشامل",
+      allWPs: "الكل WP1–10",
+      epochPre: "ما قبل الصيغة (WP1–5)",
+      epochBreak: "صيغة WP6",
+      epochPost: "ما بعد الصيغة (WP7–10)",
+      epochPreLabel: "قبل",
+      epochBreakLabel: "WP6",
+      epochPostLabel: "بعد",
+      lineageFlow: "مسار الاكتشاف",
+      crossLinks: "روابط عابرة للخطط",
+      svgExport: "تصدير SVG",
+      jsonIr: "JSON IR",
+      phaseDiff: "فارق الطور",
+      bundling: "الحزم",
+      togParent: "العظم الأب",
+      togExt: "القيود الخارجية",
+      togUI: "محرك UI",
+      togFoldHands: "طيّ الأصابع (10→2)",
+      togLabels: "التسميات",
+      layoutRadial: "① إشعاعي اتجاهي",
+      layoutCircular: "② دائري محزوم",
+      layoutPhase: "③ حلقة الطور (θ)",
+      layoutTree: "④ شجرة متعامدة",
+      layoutInherit: "⑤ تفرع وراثة الصيغة",
+      kinematicView: "الآلية الحركية",
+      boneGraphView: "مخطط العظام / IK",
+      trails: "مسارات الحركة",
+      restTemplate: "نموذج السكون (50%)",
+      play: "▶ تشغيل",
+      pause: "⏸ إيقاف مؤقت",
+      copy: "نسخ",
+      download: "تنزيل",
+      close: "إغلاق",
+      launchViewer: "▶ فتح عارض العقد التفاعلي",
+      launchFormula: "▶ فتح عارض الصيغة الحركية",
+      openGithub: "مستودع GitHub",
+      openTurbulence: "Lo-Th / Turbulence",
+      readDocument: "📖 فتح القارئ المدمج و PDF",
+      printPdf: "🖨 طباعة / حفظ PDF",
+      docArchiveNote: "أرشيف متعدد اللغات مدمج (جاهز دون اتصال)",
+      watchVideo: "مشاهدة فيديو الحركة",
+      yearLabel: "السنة",
+      videoEmbedTitle: "فيديو الحركة (YouTube)",
+      openYoutube: "فتح على YouTube",
+      mathProofTitle: "صيغة البناء الهندسي و GeoGebra",
+      viewFormulaImg: "📐 عرض الصيغة",
+      openPdfProof: "📄 PDF",
+      openGeogebra: "🔷 عرض GeoGebra",
+      ytFileNote: "معاينة file:// محلية — يُفعَّل المشغل المدمج تلقائياً على HTTPS (GitHub Pages) أو http://localhost.",
+      discoveryArcTitle: "قوس الاكتشاف (WP1 → WP10)",
+      discoveryArcSummary: "WP1 (المبرهنة والسعي نحو دوامات كارمان) → WP2–5 (الإنسان، متعددات الأرجل، الأسماك، الطيور) → Anamnesis → WP6 (الصيغة الموحدة Formula) → WP7 (الثعابين) → WP8 (زعانف الأسماك) → WP9 (الطيران الإلهي ↺ WP6.1a) → WP10 (المحركات الجزيئية).",
+      roadmapTitle: "خارطة طريق إحياء Three.js",
+      hintCosmos: "<strong>الكون الشامل (WP1–WP10):</strong> المركز = نواة المبرهنة الأساسية و Formula؛ الحلقة الداخلية = خطط العمل العشر؛ المدارات الخارجية = 45 مهمة. تتبع الأسهم مسار الاكتشاف من WP1–5 عبر Anamnesis (WP6) إلى WP7–10 وتغذية WP9↺WP6.1a الراجعة.",
+      hintRadial: "<strong>الإشعاعي الاتجاهي:</strong> الساعة 12 = العمود الفقري والرأس، اليمين = القبضة و10 أصابع، اليسار = الذراع الأيسر والموجه، الأسفل = الحوض والساقان والقدمان. المتصل = أبوة، المتقطع = IK/Track، الأحمر = محرك UI.",
+      hintCircular: "<strong>دائري + حزم الحواف:</strong> القطاعات التشريحية مرتبة حول الدائرة؛ المنحنيات الداخلية تحزم قيود السلاسل المغلقة بين الفروع.",
+      hintPhase: "<strong>حلقة الطور:</strong> زاوية المحيط = دوران المرفق θ(f) mod 360°. اضغط تشغيل لمشاهدة المرافق الدوارة تدور حول المحيط بينما تبقى العقد الساكنة ثابتة.",
+      hintTree: "<strong>شجرة متعامدة (DAG):</strong> أربعة جذور مستقلة (PostureCenter، Sacrum، القدم اليسرى، القدم اليمنى) + UI تمتد من اليسار إلى اليمين.",
+      hintInherit: "<strong>تفرع وراثة الصيغة:</strong> المركز = الفئة الأساسية Formula؛ الحلقة 1 = العائلات الهندسية؛ الحلقة 2 = جميع فئات الأجزاء الـ 37.",
+      hintFormulaKin: "<strong>الكينماتيكا التحليلية رباعية القضبان:</strong> مدفوعة بالمرفق a1b1 (0°→360°). الصيغة المثمنة الكاملة (J=20) تغلق نجمة مثمنة مزدوجة الدوامة على 360° فوق نموذج السكون 50%.",
+      hintFormulaGraph: "<strong>طوبولوجيا العظام الداخلية و IK:</strong> سلسلة الأبوة البنيوية وأهداف IK الداخلية المغلقة ذات العظمتين داخل Formula.",
+      summaryCosmos: "نظرة شاملة",
+      summaryModel: "ملخص النموذج",
+      summaryFormula: "ثوابت الصيغة الهندسية",
+      legendNodes: "فئات الصيغة",
+      legendEdges: "أنواع الروابط والقيود",
+      catStandard: "رباعي قضبان قياسي (StandardLinkage)",
+      catWing: "جناح جيمبال ثلاثي المحاور (مقياس 0.5)",
+      catLimb: "تحكم جيمبال للأطراف (دون a2a1)",
+      catGuide: "هيكل توجيهي (build_links=False)",
+      catUI: "تحكم UI (UI.VoluntaryMovement)",
+      catMidKf: "يحتوي على إطارات مفتاحية وسطية",
+      edgeParent: "أبوة العظام (setParent / ParentConnector)",
+      edgeIK: "قيد IK خارجي (القبضة والارتكاز الأرضي)",
+      edgeDamped: "Damped Track (المعصم والوضعية)",
+      edgeTrack: "Track To (موجه الكتف)",
+      edgeUI: "محرك منزلق UI (تأثير ديناميكي)",
+      nodesCount: "العقد",
+      rootsCount: "الجذور",
+      parentCount: "الأبوة",
+      extCount: "القيود",
+      midCount: "نقاط وسطية",
+      diffCount: "فارق الطور",
+      crankFCurve: "منحنى المرفق F-Curve (محور Z لـ a1b1)",
+      pureLinear: "طور خطي خالص (البداية → النهاية)",
+      internalStruct: "البنية الداخلية للروابط",
+      connections: "الروابط والقيود الخارجية",
+      edgeInspector: "معاين الرابط",
+      jumpSource: "انتقال إلى المصدر",
+      jumpTarget: "انتقال إلى الهدف",
+      usedByModels: "النماذج المستخدمة لهذه الصيغة",
+      manifestoBadge: "بيان BFEA",
+      manifestoLead: "من دوران كوني واحد، تنبثق الحركة الإرادية للحياة.",
+      manifestoShort: "استناداً إلى بريغيه (Breguet, 1811) وفئة أساسية واحدة Formula، تولّد BFEA الحركة الإرادية من دوران مستمر وهندسة متشابهة ذاتياً والنسبة الفضية (√2).",
+      readManifesto: "اقرأ البيان كاملاً",
+      licenseFooter: "البرمجيات: رخصة MIT · المحتوى المُولَّد: CC BY 3.0 · © 2026 Yutaka Sawai (Varipon)"
     }
   };
 
@@ -3190,6 +3330,7 @@
 
   function syncChrome() {
     document.documentElement.lang = state.lang;
+    document.documentElement.dir = state.lang === "ar" ? "rtl" : "ltr";
     document.getElementById("ui-brand-title").textContent = tr("brandTitle");
     document.getElementById("ui-brand-sub").textContent = tr("brandSub");
     document.getElementById("btn-toggle-sidebar").textContent = tr("sidebarBtn");
