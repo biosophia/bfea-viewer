@@ -1,12 +1,12 @@
 {
   "schema": "bfea_catalog_v1",
-  "project": "VARIPON / BFEA",
-  "homepage": "https://varipon.com/",
+  "project": "BIOSOPHIA / BFEA",
+  "homepage": "https://biosophia.org/",
   "github_org": "https://github.com/varipon",
   "license": {
     "software": "MIT License",
     "content": "CC BY 3.0",
-    "copyright": "Copyright (c) 2026 Yutaka Sawai (Varipon)"
+    "copyright": "Copyright (c) 2026 Yutaka Sawai (Biosophia)"
   },
   "pinned_formulas": [
     {

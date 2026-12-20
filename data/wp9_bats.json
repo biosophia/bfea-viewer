@@ -1,6 +1,6 @@
 {
   "schema": "bfea_graph_v1",
-  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "project": "BIOSOPHIA / BFEA Voluntary Movement Models",
   "id": "9.4",
   "model_family": "9.4 Bats : Thrust & Lift Modes",
   "default_phase": "thrust",

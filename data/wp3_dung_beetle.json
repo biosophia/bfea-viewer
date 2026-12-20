@@ -1,6 +1,6 @@
 {
   "schema": "bfea_graph_v1",
-  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "project": "BIOSOPHIA / BFEA Voluntary Movement Models",
   "id": "3.3",
   "model_family": "3.3 Integrated - Dung Beetle (Gait / Rolling Ball / + Flight)",
   "default_phase": "gait",

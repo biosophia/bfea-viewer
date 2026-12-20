@@ -1,6 +1,6 @@
 {
   "schema": "bfea_graph_v1",
-  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "project": "BIOSOPHIA / BFEA Voluntary Movement Models",
   "id": "3.4",
   "model_family": "3.4.1 Integrated - Millipede : Gait",
   "default_phase": "main",

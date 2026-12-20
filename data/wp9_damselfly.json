@@ -1,6 +1,6 @@
 {
   "schema": "bfea_graph_v1",
-  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "project": "BIOSOPHIA / BFEA Voluntary Movement Models",
   "id": "9.2",
   "model_family": "9.2 Damselflies : Thrust",
   "default_phase": "main",

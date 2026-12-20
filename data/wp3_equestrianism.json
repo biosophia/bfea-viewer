@@ -1,6 +1,6 @@
 {
   "schema": "bfea_graph_v1",
-  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "project": "BIOSOPHIA / BFEA Voluntary Movement Models",
   "id": "3.1",
   "model_family": "3.1 Integrated - Equestrianism (6 Gaits + Jump)",
   "default_phase": "walk",

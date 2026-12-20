@@ -1865,7 +1865,7 @@ def _extract_model_specs(
         per_phase_diff, agg_diff = compute_multiphase_diffs(phases, spec["default_phase"])
         ir = {
             "schema": "bfea_graph_v1",
-            "project": "VARIPON / BFEA Voluntary Movement Models",
+            "project": "BIOSOPHIA / BFEA Voluntary Movement Models",
             "id": mid,
             "model_family": spec["family"],
             "default_phase": spec["default_phase"],

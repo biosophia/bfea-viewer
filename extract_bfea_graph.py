@@ -2615,13 +2615,13 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
 
     return {
         "schema": "bfea_catalog_v1",
-        "project": "VARIPON / BFEA",
-        "homepage": "https://varipon.com/",
+        "project": "BIOSOPHIA / BFEA",
+        "homepage": "https://biosophia.org/",
         "github_org": "https://github.com/varipon",
         "license": {
             "software": "MIT License",
             "content": "CC BY 3.0",
-            "copyright": "Copyright (c) 2026 Yutaka Sawai (Varipon)",
+            "copyright": "Copyright (c) 2026 Yutaka Sawai (Biosophia)",
         },
         "pinned_formulas": pinned_formulas,
         "work_plans": work_plans,
@@ -2689,7 +2689,7 @@ def build_all() -> Dict[str, Any]:
     phase_diff = compute_phase_diff(phases["downswing"], phases["backswing"])
     driver_shot_ir = {
         "schema": "bfea_graph_v1",
-        "project": "VARIPON / BFEA Voluntary Movement Models",
+        "project": "BIOSOPHIA / BFEA Voluntary Movement Models",
         "model_family": "2.10.1.3 Integrated - Swinging : Driver shot",
         "phases": phases,
         "phase_diff": phase_diff,

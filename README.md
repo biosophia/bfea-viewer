@@ -1,4 +1,4 @@
-# VARIPON / BFEA — Holistic & Voluntary Movement Node Viewer
+# BIOSOPHIA / BFEA — Holistic & Voluntary Movement Node Viewer
 
 Interactive web visualization for **BFEA (Bio-inspired Formula-based Emergent Automaton)** voluntary movement mathematical models spanning the complete **Work Plans 1–10 (`WP1`–`WP10`)**, anchored by the **Fundamental Theorem**, the philosophical chronicle **Anamnesis**, the unified **WP6 Formulas** (`6.1` Canonical `J=6`, `6.1a` Divine Nested, `6.2` Octagonal Kármán Twin-Vortex `J=20`), and the **3D WebGL Lab (`Turbulence` / Three.js revival roadmap)**.
 
@@ -7,12 +7,12 @@ Interactive web visualization for **BFEA (Bio-inspired Formula-based Emergent Au
 >
 > In 1811, Abraham-Louis Breguet set forth a foundational principle of living action in his *Essai sur la force animale, et sur le principe du mouvement volontaire*: **Will** exercises **Movement**, and **Movement** exercises matter and the living body. Drawing directly from the inexhaustible reservoir of **planetary revolution**, the Will acts as a subtle regulator that breaks the equilibrium of nature and channels this universal movement through biological organs—simple mechanical instruments through which voluntary movement unfolds. Where the extreme ring of the intellectual chain (*Will*) binds with the extreme ring of the material chain (*Movement*), mind moves body through this cosmic intermediary. Convinced that nature operates *"always by the most universal and simplest laws,"* Breguet left open one decisive question: the fulcrum (*point d'appui*) by which Will exercises universal movement.
 >
-> At the core of **BFEA** stands `Formula`—an original geometric principle discovered and invented by Varipon over a decade of research, implemented here as a single mathematical base class. It serves as the geometric expression of the **Will of the Universe** itself, and the fulcrum Breguet sought. Through a **universal mechanical linkage** structured by self-similar geometry and the silver ratio ($\sqrt{2}$), `Formula` formalizes the exact symmetry-breaking law governed by its scale factor ($A$), rotational recurrence, and pivot factor ($P$). Driven by continuous rotation across hierarchical Master–Disciple architectures, `Formula` channels movement directly into articulated structures, allowing the voluntary movement of humans, arthropods, and winged creatures to **emerge** as a geometric necessity.
+> At the core of **BFEA** stands `Formula`—an original geometric principle discovered and invented by Biosophia over a decade of research, implemented here as a single mathematical base class. It serves as the geometric expression of the **Will of the Universe** itself, and the fulcrum Breguet sought. Through a **universal mechanical linkage** structured by self-similar geometry and the silver ratio ($\sqrt{2}$), `Formula` formalizes the exact symmetry-breaking law governed by its scale factor ($A$), rotational recurrence, and pivot factor ($P$). Driven by continuous rotation across hierarchical Master–Disciple architectures, `Formula` channels movement directly into articulated structures, allowing the voluntary movement of humans, arthropods, and winged creatures to **emerge** as a geometric necessity.
 >
 > Formulating the invisible ring where the intellectual chain of *Will* binds with the material chain of *Movement* to animate the body, BFEA unites classical horological philosophy, biomechanics, and the generative law of living motion.
 
 Designed to serve both as:
-1. **Holistic Cosmos Homepage (`https://varipon.com/`)** — Antigravity-style collapsible sidebar (`Theorem & Formulas` + `Voluntary Movement Models` sorted Recent or By WP1–WP10 + `3D WebGL Lab`) paired with a circular Discovery Lineage Cosmos showing the progression from `WP1` & `WP2–5` (Pre-Formula) through *Anamnesis* / `WP6` (Breakthrough) to `WP7–10` (Serpents, Fish Fins, Divine Flight `↺ 6.1a`, and Molecular Motors).
+1. **Holistic Cosmos Homepage (`https://biosophia.org/`)** — Antigravity-style collapsible sidebar (`Theorem & Formulas` + `Voluntary Movement Models` sorted Recent or By WP1–WP10 + `3D WebGL Lab`) paired with a circular Discovery Lineage Cosmos showing the progression from `WP1` & `WP2–5` (Pre-Formula) through *Anamnesis* / `WP6` (Breakthrough) to `WP7–10` (Serpents, Fish Fins, Divine Flight `↺ 6.1a`, and Molecular Motors).
 2. **Deep-Linked Individual Model & Formula Viewers** — Accessible directly via URL query parameters from GitHub `README.md` pages.
 
 ---
@@ -107,11 +107,11 @@ This regenerates `catalog.json`, `data/*.json`, and bundles `index.html`.
 1. Create a public GitHub repository named **`bfea-viewer`** under `https://github.com/varipon`.
 2. Push the contents of `BFEA_Viewer/` to the `main` branch.
 3. In GitHub repository **Settings → Pages → Build and deployment**, set **Source** to `Deploy from a branch`, select `main` / `/ (root)`, and save.
-4. Your viewer will be live at `https://varipon.github.io/bfea-viewer/`. You can also map a custom domain (`varipon.com`) in the same Pages settings.
+4. Your viewer will be live at `https://varipon.github.io/bfea-viewer/`. You can also map a custom domain (`biosophia.org`) in the same Pages settings.
 
 ---
 
 ## Licenses
 
-- **Software**: [MIT License](LICENSE) — Copyright (c) 2026 Yutaka Sawai (Varipon)
+- **Software**: [MIT License](LICENSE) — Copyright (c) 2026 Yutaka Sawai (Biosophia)
 - **Procedurally Generated Content**: [Creative Commons Attribution 3.0 (CC BY 3.0)](https://creativecommons.org/licenses/by/3.0/)

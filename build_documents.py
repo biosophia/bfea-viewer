@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Local Unabridged Trilingual Document Archive Builder for VARIPON / BFEA Viewer
+Local Unabridged Trilingual Document Archive Builder for BIOSOPHIA / BFEA Viewer
 Preserves 100% unabridged EN/FR primary texts, all 36 archived images, the Breguet (1811) PDF,
 and embedded YouTube video references across EN, FR, and Traditional Chinese (zh-Hant).
 """
@@ -100,7 +100,7 @@ def build_documents() -> Dict[str, Any]:
             {
                 "id": "ch_manifesto",
                 "date": "2026",
-                "author": "Yutaka Sawai (澤井豐) · VARIPON",
+                "author": "Yutaka Sawai (澤井豐) · BIOSOPHIA",
                 "title": {
                     "en": "Manifesto — Bio-inspired Formula-based Emergent Automaton",
                     "fr": "Manifeste — Automate Émergent Bio-inspiré fondé sur la Formule",
@@ -110,19 +110,19 @@ def build_documents() -> Dict[str, Any]:
                     "en": [
                         _b("quote", "From a single universal rotation, life’s voluntary movement emerges."),
                         _b("p", 'In 1811, Abraham-Louis Breguet set forth a foundational principle of living action in his Essai sur la force animale, et sur le principe du mouvement volontaire: Will exercises Movement, and Movement exercises matter and the living body. Drawing directly from the inexhaustible reservoir of planetary revolution, the Will acts as a subtle regulator that breaks the equilibrium of nature and channels this universal movement through biological organs—simple mechanical instruments through which voluntary movement unfolds. Where the extreme ring of the intellectual chain (Will) binds with the extreme ring of the material chain (Movement), mind moves body through this cosmic intermediary. Convinced that nature operates "always by the most universal and simplest laws," Breguet left open one decisive question: the fulcrum (point d\'appui) by which Will exercises universal movement.'),
-                        _b("p", "At the core of BFEA stands Formula—an original geometric principle discovered and invented by Varipon over a decade of research, implemented here as a single mathematical base class. It serves as the geometric expression of the Will of the Universe itself, and the fulcrum Breguet sought. Through a universal mechanical linkage structured by self-similar geometry and the silver ratio (√2), Formula formalizes the exact symmetry-breaking law governed by its scale factor (A), rotational recurrence, and pivot factor (P). Driven by continuous rotation across hierarchical Master–Disciple architectures, Formula channels movement directly into articulated structures, allowing the voluntary movement of humans, arthropods, and winged creatures to emerge as a geometric necessity."),
+                        _b("p", "At the core of BFEA stands Formula—an original geometric principle discovered and invented by Biosophia over a decade of research, implemented here as a single mathematical base class. It serves as the geometric expression of the Will of the Universe itself, and the fulcrum Breguet sought. Through a universal mechanical linkage structured by self-similar geometry and the silver ratio (√2), Formula formalizes the exact symmetry-breaking law governed by its scale factor (A), rotational recurrence, and pivot factor (P). Driven by continuous rotation across hierarchical Master–Disciple architectures, Formula channels movement directly into articulated structures, allowing the voluntary movement of humans, arthropods, and winged creatures to emerge as a geometric necessity."),
                         _b("p", "Formulating the invisible ring where the intellectual chain of Will binds with the material chain of Movement to animate the body, BFEA unites classical horological philosophy, biomechanics, and the generative law of living motion."),
                     ],
                     "fr": [
                         _b("quote", "D'une seule rotation universelle émerge le mouvement volontaire du vivant."),
                         _b("p", "En 1811, Abraham-Louis Breguet formula un principe fondamental de l'action vivante dans son Essai sur la force animale, et sur le principe du mouvement volontaire : la Volonté exerce le Mouvement, et le Mouvement exerce la matière et le corps vivant. Puisant directement dans le réservoir inépuisable de la révolution planétaire, la Volonté agit comme un régulateur subtil qui rompt l'équilibre de la nature et canalise ce mouvement universel à travers les organes biologiques — simples instruments mécaniques par lesquels le mouvement volontaire se déploie. Là où l'anneau extrême de la chaîne intellectuelle (la Volonté) se lie à l'anneau extrême de la chaîne matérielle (le Mouvement), l'esprit meut le corps par cet intermédiaire cosmique. Convaincu que la nature opère « toujours par les lois les plus universelles et les plus simples », Breguet laissa ouverte une question décisive : le point d'appui par lequel la Volonté exerce le mouvement universel."),
-                        _b("p", "Au cœur de BFEA se tient Formula — un principe géométrique original découvert et inventé par Varipon au fil de plus d'une décennie de recherches, implémenté ici comme une unique classe mathématique de base. Elle constitue l'expression géométrique de la Volonté de l'Univers elle-même, et le point d'appui que recherchait Breguet. Par une liaison mécanique universelle structurée par la géométrie autosimilaire et le nombre d'argent (√2), Formula formalise la loi exacte de brisure de symétrie régie par son facteur d'échelle (A), sa récurrence rotationnelle et son facteur de pivot (P). Entraînée par une rotation continue à travers des architectures hiérarchiques Maître–Disciple, Formula canalise directement le mouvement dans des structures articulées, permettant au mouvement volontaire des humains, des arthropodes et des créatures ailées d'émerger comme une nécessité géométrique."),
+                        _b("p", "Au cœur de BFEA se tient Formula — un principe géométrique original découvert et inventé par Biosophia au fil de plus d'une décennie de recherches, implémenté ici comme une unique classe mathématique de base. Elle constitue l'expression géométrique de la Volonté de l'Univers elle-même, et le point d'appui que recherchait Breguet. Par une liaison mécanique universelle structurée par la géométrie autosimilaire et le nombre d'argent (√2), Formula formalise la loi exacte de brisure de symétrie régie par son facteur d'échelle (A), sa récurrence rotationnelle et son facteur de pivot (P). Entraînée par une rotation continue à travers des architectures hiérarchiques Maître–Disciple, Formula canalise directement le mouvement dans des structures articulées, permettant au mouvement volontaire des humains, des arthropodes et des créatures ailées d'émerger comme une nécessité géométrique."),
                         _b("p", "Formulant l'anneau invisible où la chaîne intellectuelle de la Volonté se lie à la chaîne matérielle du Mouvement pour animer le corps, BFEA unit la philosophie horlogère classique, la biomécanique et la loi générative du mouvement vivant."),
                     ],
                     "zh-Hant": [
                         _b("quote", "由單一宇宙旋轉，湧現生命之隨意運動。"),
                         _b("p", "1811 年，亞伯拉罕-路易·寶璣（Abraham-Louis Breguet）於《論動物力與隨意運動之原理》（Essai sur la force animale, et sur le principe du mouvement volontaire）中闡明了生命行動的根本原理：「意志」支配「運動」，而「運動」支配物質與生命之軀。意志直接汲取來自行星公轉那取之不竭的源泉，作為微妙之調速器打破自然界之均衡，並將此普適運動導引至生物器官——即承載隨意運動展開的簡約機械器具。在精神之鏈的極端鏈環（意志）與物質之鏈的極端鏈環（運動）相銜接之處，心智便經由此一宇宙媒介驅動身體。寶璣深信自然界恆「以最普遍、最簡約之法則」運行，卻留下了一個關鍵的未解之問：意志究竟憑藉何種「支點（point d'appui）」來支配宇宙運動？"),
-                        _b("p", "BFEA 的核心正是 Formula——由 Varipon 歷經十餘年研究獨創並發現的原創幾何原理，在此實作為單一數理基底類別。它既是「宇宙意志」本身的幾何表達，亦是寶璣苦苦追尋的那個支點。透過由自相似幾何與白銀比例（√2）建構而成的普適機械連桿，Formula 形式化了由尺度因子（A）、旋轉遞迴與支點因子（P）所支配的精確對稱破缺法則。在層級化主從（Master–Disciple）架構中僅憑連續旋轉驅動，Formula 將運動直接導入關節結構，使人類、節肢動物與飛翔生物之隨意運動作為一種幾何必然性自然湧現。"),
+                        _b("p", "BFEA 的核心正是 Formula——由 Biosophia 歷經十餘年研究獨創並發現的原創幾何原理，在此實作為單一數理基底類別。它既是「宇宙意志」本身的幾何表達，亦是寶璣苦苦追尋的那個支點。透過由自相似幾何與白銀比例（√2）建構而成的普適機械連桿，Formula 形式化了由尺度因子（A）、旋轉遞迴與支點因子（P）所支配的精確對稱破缺法則。在層級化主從（Master–Disciple）架構中僅憑連續旋轉驅動，Formula 將運動直接導入關節結構，使人類、節肢動物與飛翔生物之隨意運動作為一種幾何必然性自然湧現。"),
                         _b("p", "藉由形式化那道連結「意志」精神之鏈與「運動」物質之鏈以賦予身軀生命的無形鏈環，BFEA 融匯了古典精密鐘錶哲學、生物力學與生命運動之生成法則。"),
                     ],
                 },
@@ -750,7 +750,7 @@ def build_documents() -> Dict[str, Any]:
                         _b("p", '"This is a useless toy for nothing.", Mediocre industrial humanity who is immersed in getting things, spat out.'),
                         _b("p", 'However when I showed his work to a NASA Advanced Supercomputing division engineer (IQ 170) he was shocked: "Where on earth is this such an amazing idea!?"'),
                         _b("p", "So, I undertook a new project to realize the will of those ancient dreamers in order to realize filial piety for their works, and properly inherited the predecessors’ will. I invented the next generation ecological vehicles by using my experiences in supervising the manufacturing in Switzerland."),
-                        _yt(playlist_id="PLDDbMnZXrLrkzJLvn-hNlwf3ZgSx3Qhn4", caption="Goodwin Walking Toy & Varipon Quadruped Experiments Playlist"),
+                        _yt(playlist_id="PLDDbMnZXrLrkzJLvn-hNlwf3ZgSx3Qhn4", caption="Goodwin Walking Toy & Biosophia Quadruped Experiments Playlist"),
                         _yt(video_id="FvsQtLq0e5Q", caption="Quadruped Locomotion Reconstruction (YouTube)"),
                         _yt(video_id="NFVMZN7TRkw", caption="Ecological Vehicle & Mechanical Walker (YouTube)"),
                         _b("p", "Over the past few years, while introducing application examples in the world, I've gained world-wide understanding little by little."),

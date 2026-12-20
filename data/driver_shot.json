@@ -1,6 +1,6 @@
 {
   "schema": "bfea_graph_v1",
-  "project": "VARIPON / BFEA Voluntary Movement Models",
+  "project": "BIOSOPHIA / BFEA Voluntary Movement Models",
   "model_family": "2.10.1.3 Integrated - Swinging : Driver shot",
   "phases": {
     "downswing": {
