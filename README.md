@@ -113,5 +113,5 @@ This regenerates `catalog.json`, `data/*.json`, and bundles `index.html`.
 
 ## Licenses
 
-- **Software**: [MIT License](LICENSE) — Copyright (c) 2026 Yutaka Sawai (Biosophia)
+- **Software**: [MIT License](LICENSE) — Copyright (c) 2026 Biosophia
 - **Procedurally Generated Content**: [Creative Commons Attribution 3.0 (CC BY 3.0)](https://creativecommons.org/licenses/by/3.0/)

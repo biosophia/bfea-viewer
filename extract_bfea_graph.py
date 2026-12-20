@@ -2621,7 +2621,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
         "license": {
             "software": "MIT License",
             "content": "CC BY 3.0",
-            "copyright": "Copyright (c) 2026 Yutaka Sawai (Biosophia)",
+            "copyright": "Copyright (c) 2026 Biosophia",
         },
         "pinned_formulas": pinned_formulas,
         "work_plans": work_plans,
