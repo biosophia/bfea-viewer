@@ -586,7 +586,7 @@
     <div class="license-footer">
       <span id="footer-license">Software: MIT License · Procedurally Generated Content: CC BY 3.0 · © 2026 Yutaka Sawai (Biosophia)</span>
       <span>
-        <a href="https://github.com/varipon" target="_blank" rel="noopener">github.com/varipon</a> ·
+        <a href="#contact" id="footer-contact" rel="noopener">Contact</a> ·
         <a href="https://biosophia.org/" target="_blank" rel="noopener">biosophia.org</a>
       </span>
     </div>
@@ -761,6 +761,7 @@
       manifestoLead: "From a single universal rotation, life’s voluntary movement emerges.",
       manifestoShort: "Fulfilling Breguet’s (1811) search for the fulcrum (point d'appui), Biosophia’s Formula formalizes the Will of the Universe via self-similar geometry, the silver ratio (√2), scale factor A, and pivot factor P.",
       readManifesto: "Read Full Manifesto",
+      contactFooter: "Contact",
       licenseFooter: "Software: MIT License · Procedurally Generated Content: CC BY 3.0 · © 2026 Yutaka Sawai (Biosophia)"
     },
     fr: {
@@ -878,6 +879,7 @@
       manifestoLead: "D'une seule rotation universelle émerge le mouvement volontaire du vivant.",
       manifestoShort: "Répondant à la quête par Breguet (1811) du point d'appui, Formula de Biosophia formalise la Volonté de l'Univers par une géométrie autosimilaire, le nombre d'argent (√2), le facteur d'échelle A et le facteur de pivot P.",
       readManifesto: "Lire le manifeste complet",
+      contactFooter: "Contact",
       licenseFooter: "Logiciel : Licence MIT · Contenu généré : CC BY 3.0 · © 2026 Yutaka Sawai (Biosophia)"
     },
     "zh-Hant": {
@@ -995,6 +997,7 @@
       manifestoLead: "由單一宇宙旋轉，湧現生命之隨意運動。",
       manifestoShort: "回應寶璣（1811）對「支點（point d'appui）」的追問，Biosophia 獨創之 Formula 以自相似幾何、白銀比例（√2）、尺度因子 A 與支點因子 P 形式化宇宙意志，使生命之隨意運動自幾何必然性中湧現。",
       readManifesto: "閱讀完整宣言",
+      contactFooter: "聯絡我們",
       licenseFooter: "軟體授權：MIT License · 程式生成內容：CC BY 3.0 · © 2026 Yutaka Sawai (Biosophia)"
     },
     hi: {
@@ -1112,6 +1115,7 @@
       manifestoLead: "एक अकेले सार्वभौमिक घूर्णन से जीवन की स्वैच्छिक गति का उद्भव होता है।",
       manifestoShort: "ब्रेगे (1811) के «आलंबन बिंदु (point d'appui)» के प्रश्न को पूर्ण करते हुए, Biosophia का मौलिक Formula स्व-समान ज्यामिति, रजत अनुपात (√2), माप-गुणक A और धुरी-गुणक P द्वारा ब्रह्मांड की इच्छा को रूपबद्ध करता है।",
       readManifesto: "पूर्ण घोषणापत्र पढ़ें",
+      contactFooter: "संपर्क",
       licenseFooter: "सॉफ़्टवेयर: MIT लाइसेंस · जनित सामग्री: CC BY 3.0 · © 2026 Yutaka Sawai (Biosophia)"
     },
     ar: {
@@ -1229,6 +1233,7 @@
       manifestoLead: "من دوران كوني واحد، تنبثق الحركة الإرادية للحياة.",
       manifestoShort: "استجابةً لسؤال بريغيه (1811) حول نقطة الارتكاز (point d'appui)، تُجسّد صيغة Formula التي ابتكرها Biosophia إرادة الكون عبر الهندسة المتشابهة ذاتياً والنسبة الفضية (√2) ومعامل المقياس A ومعامل المحور P.",
       readManifesto: "اقرأ البيان كاملاً",
+      contactFooter: "تواصل معنا",
       licenseFooter: "البرمجيات: رخصة MIT · المحتوى المُولَّد: CC BY 3.0 · © 2026 Yutaka Sawai (Biosophia)"
     }
   };
@@ -3350,6 +3355,7 @@
     document.getElementById("btn-dl-json").textContent = tr("download");
     document.getElementById("btn-close-modal").textContent = tr("close");
     document.getElementById("footer-license").textContent = tr("licenseFooter");
+    document.getElementById("footer-contact").textContent = tr("contactFooter");
     document.querySelectorAll("#lang-switch .seg-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === state.lang));
     if (state.activeDocId) renderDocumentModal();
 
@@ -3439,6 +3445,11 @@
 
   // Event Bindings
   document.getElementById("btn-home-badge").addEventListener("click", openCosmos);
+  document.getElementById("footer-contact").addEventListener("click", (ev) => {
+    ev.preventDefault();
+    const addr = ["contact", "biosophia.org"].join("\u0040");
+    window.location.href = "mai" + "lto:" + addr;
+  });
   document.getElementById("head-pinned").addEventListener("click", () => document.getElementById("folder-pinned").classList.toggle("open"));
   document.getElementById("head-models").addEventListener("click", () => document.getElementById("folder-models").classList.toggle("open"));
   const headWebgl = document.getElementById("head-webgl");
