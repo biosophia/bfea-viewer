@@ -116,6 +116,7 @@ YOUTUBE_IDS: Dict[str, str] = {
     "6.1": "38E8JKCXHag",
     "6.1a": "GzYZXYPRflk",
     "6.2": "1BXL2sa3kuk",
+    "6.3": "Sm3YHjhPVqY",
     "6.4": "Mmi4DTDy0a8",
     "6.5": "Sm3YHjhPVqY",
     # WP7
@@ -124,6 +125,8 @@ YOUTUBE_IDS: Dict[str, str] = {
     "8.1": "20mkHALqTqw",
     "8.2": "xNbaHOJ7GGk",
     "8.3": "Q9B3eKy0y-M",
+    "8.4": "nrH_E0OHdak",
+    "8.5": "nrH_E0OHdak",
     "8.6": "VqqeqLJmahY",
     "8.7": "AgEUlFF1GiU",
     # WP9

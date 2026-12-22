@@ -1870,7 +1870,7 @@
       ],
       "node_count": 8,
       "constraint_count": 4,
-      "video_url": null,
+      "video_url": "https://youtu.be/Sm3YHjhPVqY",
       "github_url": null,
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
@@ -1887,7 +1887,8 @@
         "zh-Hant": "於 Blender 內部原生以二節閉環逆向運動學求解多階四連桿之數值建構法。",
         "hi": "Blender के भीतर मूल रूप से बहु-चरणीय चार-कड़ी शृंखलाओं को हल करने वाली बंद-पाश समतलीय IK संरचना।",
         "ar": "بناء IK مستوٍ مغلق الحلقة يحل سلاسل رباعية القضبان متعددة المراحل أصلياً داخل Blender."
-      }
+      },
+      "youtube_id": "Sm3YHjhPVqY"
     },
     {
       "id": "6.1a",
@@ -1970,7 +1971,7 @@
       ],
       "node_count": 12,
       "constraint_count": 0,
-      "video_url": null,
+      "video_url": "https://youtu.be/nrH_E0OHdak",
       "github_url": null,
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
@@ -1987,7 +1988,8 @@
         "zh-Hant": "透過 WP6 連桿相位差達成極高機動性之神仙魚背臀鰭協同波動。",
         "hi": "WP6 लिंकेज चरण-विस्थापन के माध्यम से उच्च-दक्षता मध्य-पख तरंग समन्वयन।",
         "ar": "مزامنة موجات الزعانف الوسطية عالية المناورة عبر إزاحات طور روابط WP6."
-      }
+      },
+      "youtube_id": "nrH_E0OHdak"
     },
     {
       "id": "8.4",
@@ -2003,7 +2005,7 @@
       ],
       "node_count": 12,
       "constraint_count": 0,
-      "video_url": null,
+      "video_url": "https://youtu.be/nrH_E0OHdak",
       "github_url": null,
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
@@ -2020,7 +2022,8 @@
         "zh-Hant": "水下八字形前鰭划動軌跡，成為連接 WP8 魚鰭與 WP9 振翅飛行之關鍵橋樑。",
         "hi": "WP8 समुद्री पखों और WP9 पक्षी/कीट उड़ान को जोड़ने वाला जलमग्न 8-आकार फ़्लिपर फ़ॉइल स्ट्रोक।",
         "ar": "شوط زعنفة انسيابية تحت الماء بشكل رقم 8 يربط بين زعانف WP8 البحرية وطيران WP9."
-      }
+      },
+      "youtube_id": "nrH_E0OHdak"
     },
     {
       "id": "8.2",
