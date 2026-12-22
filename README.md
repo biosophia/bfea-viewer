@@ -37,7 +37,7 @@ Designed to serve both as:
 | `?model=9.4` | **Task 9.4 : Bats Thrust & Lift** — 4 flight regimes (`Thrust`, `Lift · Minimal`, `Lift · Mean`, `Lift · Impact`) |
 | `?model=formula-canonical` | **Canonical Formula (`J = 6`)** — real-time 2D 4-bar linkage kinematics & Bone/IK graph |
 | `?model=formula-octagonal` | **Octagonal Full Formula (`J = 20`)** — closed 360° Kármán twin-vortex linkage pair + 50% rest template |
-| `?doc=introduction` | **Introduction Reader & PDF** — Vision, Next Generation of Renaissance (Suisse Romande), Chinese Martial Arts & Assisting Invention |
+| `?doc=introduction` | **Introduction Reader & PDF** — Vision, The Next Generation of the Renaissance (Suisse Romande), Chinese Martial Arts & Assisting Invention |
 | `?doc=anamnesis` | **Essay · Anamnesis Reader & PDF** — Anamnesis, The Way of Heaven · Arm of Iron, The Advantage of Being Useless |
 | `?doc=theorem` | **Fundamental Theorem Reader & PDF** — Theorem on Earth's rotation and fluid dynamic mechanisms in animal movement |
 | `?lang=en` / `?lang=fr` / `?lang=zh-Hant` / `?lang=hi` / `?lang=ar` | Switch UI, catalog & built-in Document Reader language (`English`, `Français`, `繁體中文`, `हिन्दी`, `العربية` RTL) |

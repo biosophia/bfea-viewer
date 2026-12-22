@@ -14,7 +14,7 @@ DOC_META_AR: Dict[str, Any] = {
         "chapters": {
             "ch_manifesto": "البيان — Bio-inspired Formula-based Emergent Automaton",
             "ch_vision": "الرؤية (Vision)",
-            "ch_renaissance": "الجيل القادم من النهضة (The Next Generation of Renaissance)",
+            "ch_renaissance": "الجيل القادم من النهضة (The Next Generation of the Renaissance)",
             "ch_martial_arts": "البحث في بيوميكانيكا الفنون القتالية الصينية وتطوير منهجية المساعدة على الابتكار",
         },
     },

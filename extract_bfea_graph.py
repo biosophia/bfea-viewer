@@ -947,8 +947,8 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
                 "zh-Hant": "全站總導覽：貫通瑞士法語區精密製錶與自動人偶工藝（寶璣 1811 年論文、雅克·德羅、納沙泰爾）與中國內家武術生物力學及發明輔助方法論。",
             },
             "quote": {
-                "en": "\"Vision: A retro-futuristic Next Generation of Renaissance combining Western experimental quantitative tradition with Chinese spontaneous, self-organizing naturalism.\"",
-                "fr": "« Vision : Une Nouvelle Génération de Renaissance rétro-futuriste alliant tradition expérimentale occidentale et naturalisme spontané auto-organisé. »",
+                "en": "\"Vision: A retro-futuristic Next Generation of the Renaissance combining Western experimental quantitative tradition with Chinese spontaneous, self-organizing naturalism.\"",
+                "fr": "« Vision : Une Nouvelle Génération de la Renaissance rétro-futuriste alliant tradition expérimentale occidentale et naturalisme spontané auto-organisé. »",
                 "zh-Hant": "「願景：融匯西方精密實驗數理傳統與東方自然自組織哲學，開創復古未來主義之新世代文藝復興。」",
             },
         },

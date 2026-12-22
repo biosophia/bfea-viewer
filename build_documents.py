@@ -204,8 +204,8 @@ def build_documents() -> Dict[str, Any]:
                 "date": "September 23, 2023",
                 "author": "Yutaka Sawai (澤井豐)",
                 "title": {
-                    "en": "The Next Generation of Renaissance",
-                    "fr": "La prochaine génération de Renaissance",
+                    "en": "The Next Generation of the Renaissance",
+                    "fr": "La prochaine génération de la Renaissance",
                     "zh-Hant": "新世代文藝復興 (Suisse Romande)",
                 },
                 "blocks": {

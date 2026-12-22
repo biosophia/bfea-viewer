@@ -14,7 +14,7 @@ DOC_META_HI: Dict[str, Any] = {
         "chapters": {
             "ch_manifesto": "घोषणापत्र — Bio-inspired Formula-based Emergent Automaton",
             "ch_vision": "दृष्टि (Vision)",
-            "ch_renaissance": "पुनर्जागरण की अगली पीढ़ी (The Next Generation of Renaissance)",
+            "ch_renaissance": "पुनर्जागरण की अगली पीढ़ी (The Next Generation of the Renaissance)",
             "ch_martial_arts": "चीनी मार्शल आर्ट्स की जैव-यांत्रिकी एवं आविष्कार-सहायता पद्धति",
         },
     },
