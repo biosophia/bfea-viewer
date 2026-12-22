@@ -671,7 +671,7 @@
       allWPs: "All WP1–10",
       epochPre: "Pre-Formula (WP1–5)",
       epochBreak: "WP6 Formula",
-      epochPost: "Post-Formula (WP7–10)",
+      epochPost: "Post-Formula (WP7–10 + WP2↺)",
       epochPreLabel: "PRE",
       epochBreakLabel: "WP6",
       epochPostLabel: "POST",
@@ -789,7 +789,7 @@
       allWPs: "Tous WP1–10",
       epochPre: "Pré-Formule (WP1–5)",
       epochBreak: "Formule WP6",
-      epochPost: "Post-Formule (WP7–10)",
+      epochPost: "Post-Formule (WP7–10 + WP2↺)",
       epochPreLabel: "PRÉ",
       epochBreakLabel: "WP6",
       epochPostLabel: "POST",
@@ -907,7 +907,7 @@
       allWPs: "全部 WP1–10",
       epochPre: "公式前發明期 (WP1–5)",
       epochBreak: "WP6 統一公式",
-      epochPost: "公式後拓展期 (WP7–10)",
+      epochPost: "公式後拓展期 (WP7–10 + WP2↺)",
       epochPreLabel: "前期",
       epochBreakLabel: "突破",
       epochPostLabel: "拓展",
@@ -1025,7 +1025,7 @@
       allWPs: "सभी WP1–10",
       epochPre: "पूर्व-सूत्र काल (WP1–5)",
       epochBreak: "WP6 एकीकृत सूत्र",
-      epochPost: "उत्तर-सूत्र काल (WP7–10)",
+      epochPost: "उत्तर-सूत्र काल (WP7–10 + WP2↺)",
       epochPreLabel: "पूर्व",
       epochBreakLabel: "WP6",
       epochPostLabel: "उत्तर",
@@ -1143,7 +1143,7 @@
       allWPs: "الكل WP1–10",
       epochPre: "ما قبل الصيغة (WP1–5)",
       epochBreak: "صيغة WP6",
-      epochPost: "ما بعد الصيغة (WP7–10)",
+      epochPost: "ما بعد الصيغة (WP7–10 + WP2↺)",
       epochPreLabel: "قبل",
       epochBreakLabel: "WP6",
       epochPostLabel: "بعد",
@@ -1885,18 +1885,20 @@
   function applyViewportTransform() { viewportG.setAttribute("transform", `translate(${state.panX} ${state.panY}) scale(${state.zoom})`); }
 
   // 5A. Holistic Cosmos Renderer (WP1-WP10 Evolution + Discovery Lineage)
-  function matchesWpFilter(wpObj) {
+  function matchesModelFilter(m, wpMap) {
     if (state.wpFilter === "ALL") return true;
-    if (state.wpFilter === "PRE") return wpObj.epoch === "pre";
-    if (state.wpFilter === "BREAK") return wpObj.epoch === "breakthrough";
-    if (state.wpFilter === "POST") return wpObj.epoch === "post";
-    return wpObj.id === state.wpFilter;
+    const wpObj = wpMap[m.wp];
+    const ep = m.epoch || (wpObj ? wpObj.epoch : "pre");
+    if (state.wpFilter === "PRE") return ep === "pre";
+    if (state.wpFilter === "BREAK") return ep === "breakthrough";
+    if (state.wpFilter === "POST") return ep === "post";
+    return m.wp === state.wpFilter;
   }
 
   function computeCosmosPositions() {
     const wps = CATALOG.work_plans;
-    const allowedWps = new Set(wps.filter(matchesWpFilter).map(w => w.id));
-    const filteredModels = CATALOG.models.filter(m => allowedWps.has(m.wp));
+    const wpMap = Object.fromEntries(wps.map(w => [w.id, w]));
+    const filteredModels = CATALOG.models.filter(m => matchesModelFilter(m, wpMap));
     const byWp = {};
     wps.forEach(w => (byWp[w.id] = []));
     for (const m of filteredModels) (byWp[m.wp] = byWp[m.wp] || []).push(m);

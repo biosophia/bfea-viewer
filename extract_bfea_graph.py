@@ -1346,6 +1346,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
         {"source": "WP8", "target": "WP9", "kind": "post_formula"},
         {"source": "WP9", "target": "WP10", "kind": "post_formula"},
         {"source": "WP9", "target": "WP6", "kind": "feedback"},
+        {"source": "WP6", "target": "WP2", "kind": "feedback"},
     ]
 
     webgl_lab = {
@@ -1809,9 +1810,9 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
                 "zh-Hant": "游泳：蝶式",
             },
             "desc": {
-                "en": "In-phase bilateral arm sweep coupled with undulatory spine-pelvis dolphin wave.",
-                "fr": "Mouvement bilatéral en phase des bras couplé à l'ondulation colonne-bassin.",
-                "zh-Hant": "雙臂同相位劃水結合脊椎與骨盆海豚式波浪推進模擬。",
+                "en": "In-phase bilateral arm sweep coupled with undulatory spine-pelvis dolphin wave; shoulder articulation shares the exact same Formula linkage mechanism as insect wing flight (WP6 → WP2 feedback).",
+                "fr": "Mouvement bilatéral en phase des bras couplé à l'ondulation colonne-bassin ; l'articulation de l'épaule partage exactement la même mécanique Formula que le vol des insectes (rétroaction WP6 → WP2).",
+                "zh-Hant": "雙臂同相位劃水結合脊椎與骨盆海豚式波浪推進；其肩關節採用與昆蟲飛翔完全相同之 Formula 連桿機構（WP6 → WP2 回饋突破）。",
             },
         },
         {
@@ -1834,9 +1835,9 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
                 "zh-Hant": "游泳：蛙式",
             },
             "desc": {
-                "en": "Symmetric cyclic arm pull and whip-kick phase coordination.",
-                "fr": "Coordination cyclique symétrique des bras et du ciseau de jambes.",
-                "zh-Hant": "對稱週期性手臂劃水與雙腿蹬夾相位協調模擬。",
+                "en": "Symmetric cyclic arm pull and whip-kick phase coordination; both shoulder sweep and breaststroke hip-opening rotation apply the same Formula mechanism as insect flight (WP6 → WP2 feedback).",
+                "fr": "Coordination cyclique symétrique des bras et du ciseau de jambes ; le mouvement de l'épaule et l'ouverture de la hanche en brasse appliquent la même mécanique Formula que le vol des insectes (rétroaction WP6 → WP2).",
+                "zh-Hant": "對稱週期性手臂劃水與雙腿蹬夾相位協調；其肩部動作與蛙式開胯之髖關節運動皆運用與昆蟲飛翔相同之 Formula 機構（WP6 → WP2 回饋突破）。",
             },
         },
         {
@@ -1859,9 +1860,9 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
                 "zh-Hant": "游泳：自由式",
             },
             "desc": {
-                "en": "180° anti-phase alternating arm stroke with axial body roll and flutter kick.",
-                "fr": "Alternance des bras en opposition de phase à 180°, roulis axial et battements.",
-                "zh-Hant": "雙臂 180° 反相位交替劃水配合體軸滾轉與打水模擬。",
+                "en": "180° anti-phase alternating arm stroke with axial body roll and flutter kick; shoulder rotation applies the exact same Formula linkage mechanism as insect wing flight (WP6 → WP2 feedback).",
+                "fr": "Alternance des bras en opposition de phase à 180°, roulis axial et battements ; la rotation de l'épaule applique exactement la même mécanique Formula que le vol des insectes (rétroaction WP6 → WP2).",
+                "zh-Hant": "雙臂 180° 反相位交替劃水配合體軸滾轉與打水；其肩關節旋轉採用與昆蟲飛翔完全相同之 Formula 連桿機構（WP6 → WP2 回饋突破）。",
             },
         },
         {
@@ -2585,8 +2586,16 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
         "10.1": "2019", "10.2": "2020",
     }
     py_years = detect_py_copyright_years()
+    post_formula_wp2_ids = {
+        "2.1.2.9", "2.1.3",
+        "2.6.1", "2.7.1.33", "2.8.1",
+        "2.9.2", "2.9.3", "2.9.4.53",
+        "2.10.1.3", "2.10.2.2",
+    }
     for m in models:
         mid = m["id"]
+        if mid in post_formula_wp2_ids:
+            m["epoch"] = "post"
         if wp2_meta and mid in wp2_meta:
             m["node_count"] = wp2_meta[mid]["node_count"]
             m["constraint_count"] = wp2_meta[mid]["constraint_count"]

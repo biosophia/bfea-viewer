@@ -621,6 +621,11 @@
       "source": "WP9",
       "target": "WP6",
       "kind": "feedback"
+    },
+    {
+      "source": "WP6",
+      "target": "WP2",
+      "kind": "feedback"
     }
   ],
   "webgl_lab": {
@@ -787,6 +792,7 @@
         "hi": "37 Formula रिग + UI.VoluntaryMovement स्लाइडर, 13 बंद-शृंखला बाह्य बंधन, और 14 खंडित-रैखिक मध्य-कीफ़्रेम (Blender 5.x)।",
         "ar": "37 هيكل Formula + منزلق UI.VoluntaryMovement، و13 قيداً خارجياً مغلق السلسلة، و14 إطاراً وسطياً خطياً مجزأً (Blender 5.x)."
       },
+      "epoch": "post",
       "youtube_id": "j9Nkq-tBp08"
     },
     {
@@ -822,6 +828,7 @@
         "hi": "दोनों भुजाओं और पाद-कूर्दन समन्वय के साथ जुड़ा बैटन-संरेखण बाह्य ट्रैकिंग मॉडल।",
         "ar": "تتبع خارجي لمحاذاة العصا مقترن بتناسق الذراعين وقفز القدمين."
       },
+      "epoch": "post",
       "youtube_id": "6MEHgF5ldGc"
     },
     {
@@ -857,6 +864,7 @@
         "hi": "क़दम व पिच संरेखण के साथ क्रमिक त्वरण चरण (0m, 2m, 10m, 18m, 26m, 34–100m)।",
         "ar": "مراحل تسارع تدريجية (0m، 2m، 10m، 18m، 26m، 34–100m) مع مواءمة الخطوة والميل."
       },
+      "epoch": "post",
       "youtube_id": "jOc3cS7sWYo"
     },
     {
@@ -889,7 +897,8 @@
         "zh-Hant": "協調雙臂、前翼／後翼平衡桿與骨盆俯仰軸之整合型全身跑步數理模型。",
         "hi": "दोनों भुजाओं, अग्रपंखों, पश्चपंखों और श्रोणि-पिच को जोड़ने वाला पूर्ण-शरीर समन्वित लंबी दौड़ मॉडल।",
         "ar": "نموذج جري لمسافات طويلة منسّق لكامل الجسم يربط بين الذراعين والأجنحة الأمامية والخلفية وميل الحرقفة."
-      }
+      },
+      "epoch": "post"
     },
     {
       "id": "3.4",
@@ -1101,6 +1110,7 @@
         "hi": "द्वि-खड्ग समन्वय के साथ आधार-पाद COPY_LOCATION (foot_left ↔ foot_right → footwork) बदलने वाले 8 क्रमिक युद्ध चरण (Base, .6–.12)।",
         "ar": "8 خطوات قتالية متتابعة (Base، .6–.12) تبدّل قيد COPY_LOCATION لقدم الارتكاز (foot_left ↔ foot_right → footwork) مع تناسق النصلين."
       },
+      "epoch": "post",
       "youtube_id": "jh1PMx95Jl0"
     },
     {
@@ -1133,7 +1143,8 @@
         "zh-Hant": "詠春拳標指套路數理模型，具雙臂連桿耦合與足部接地 IK 約束。",
         "hi": "द्वि-भुजा लिंकेज युग्मन और भूमि-आधार IK बंधनों सहित विंग चुन ब्यू जी रूप।",
         "ar": "أسلوب بيو جي في الوينغ تشون مع اقتران روابط الذراعين وقيود IK لتثبيت القدمين على الأرض."
-      }
+      },
+      "epoch": "post"
     },
     {
       "id": "2.9.2",
@@ -1165,7 +1176,8 @@
         "zh-Hant": "涵蓋腹向、側向與尾向三個方位階段之長棍全身閉鏈約束數理模型。",
         "hi": "पूर्ण-शरीर बंद-पाश बंधनों के साथ त्रि-दिशात्मक मार्शल दंड यांत्रिकी (2.9.2.1 अधर, 2.9.2.2 पार्श्व, 2.9.2.3.1 पुच्छ)।",
         "ar": "ميكانيكا العصا القتالية في 3 اتجاهات (2.9.2.1 بطني، 2.9.2.2 جانبي، 2.9.2.3.1 ذيلي) بقيود جسم كامل مغلقة الحلقة."
-      }
+      },
+      "epoch": "post"
     },
     {
       "id": "2.9.1",
@@ -1224,12 +1236,13 @@
         "ar": "السباحة : سباحة الفراشة"
       },
       "desc": {
-        "en": "In-phase bilateral arm sweep coupled with undulatory spine-pelvis dolphin wave.",
-        "fr": "Mouvement bilatéral en phase des bras couplé à l'ondulation colonne-bassin.",
-        "zh-Hant": "雙臂同相位劃水結合脊椎與骨盆海豚式波浪推進模擬。",
-        "hi": "तरंगित मेरुदंड-श्रोणि डॉल्फ़िन लहर से युग्मित सम-चरण द्विपक्षीय भुजा संचालन।",
-        "ar": "مسح ذراعي ثنائي متزامن الطور مقترن بموجة الدولفين التموجية للعمود الفقري والحوض."
+        "en": "In-phase bilateral arm sweep coupled with undulatory spine-pelvis dolphin wave; shoulder articulation shares the exact same Formula linkage mechanism as insect wing flight (WP6 → WP2 feedback).",
+        "fr": "Mouvement bilatéral en phase des bras couplé à l'ondulation colonne-bassin ; l'articulation de l'épaule partage exactement la même mécanique Formula que le vol des insectes (rétroaction WP6 → WP2).",
+        "zh-Hant": "雙臂同相位劃水結合脊椎與骨盆海豚式波浪推進；其肩關節採用與昆蟲飛翔完全相同之 Formula 連桿機構（WP6 → WP2 回饋突破）。",
+        "hi": "तरंगित मेरुदंड-श्रोणि डॉल्फ़िन लहर से युग्मित सम-चरण द्विपक्षीय भुजा संचालन; कंधे की गति में कीट-पंख उड़ान जैसा ही Formula लिंकेज तंत्र प्रयुक्त है (WP6 → WP2 प्रतिपुष्टि)।",
+        "ar": "مسح ذراعي ثنائي متزامن الطور مقترن بموجة الدولفين التموجية للعمود الفقري والحوض؛ وتستخدم حركة الكتف آلية Formula نفسها المستخدمة في طيران أجنحة الحشرات (تغذية راجعة WP6 → WP2)."
       },
+      "epoch": "post",
       "youtube_id": "YOd-Ozl0Fzo"
     },
     {
@@ -1257,12 +1270,13 @@
         "ar": "السباحة : سباحة الصدر"
       },
       "desc": {
-        "en": "Symmetric cyclic arm pull and whip-kick phase coordination.",
-        "fr": "Coordination cyclique symétrique des bras et du ciseau de jambes.",
-        "zh-Hant": "對稱週期性手臂劃水與雙腿蹬夾相位協調模擬。",
-        "hi": "सममित चक्रीय भुजा कर्षण और व्हिप-किक चरण समन्वय।",
-        "ar": "تناسق دوري متماثل لسحب الذراعين وركلة الضفدع السوطية."
+        "en": "Symmetric cyclic arm pull and whip-kick phase coordination; both shoulder sweep and breaststroke hip-opening rotation apply the same Formula mechanism as insect flight (WP6 → WP2 feedback).",
+        "fr": "Coordination cyclique symétrique des bras et du ciseau de jambes ; le mouvement de l'épaule et l'ouverture de la hanche en brasse appliquent la même mécanique Formula que le vol des insectes (rétroaction WP6 → WP2).",
+        "zh-Hant": "對稱週期性手臂劃水與雙腿蹬夾相位協調；其肩部動作與蛙式開胯之髖關節運動皆運用與昆蟲飛翔相同之 Formula 機構（WP6 → WP2 回饋突破）。",
+        "hi": "सममित चक्रीय भुजा कर्षण और व्हिप-किक चरण समन्वय; कंधे की गति तथा ब्रेस्टस्ट्रोक में कूल्हे खोलने की क्रिया दोनों में कीट उड़ान जैसा ही Formula तंत्र प्रयुक्त है (WP6 → WP2 प्रतिपुष्टि)।",
+        "ar": "تناسق دوري متماثل لسحب الذراعين وركلة الضفدع السوطية؛ وتطبّق كلٌّ من حركة الكتف وفتح مفصل الورك في سباحة الصدر آلية Formula نفسها المستخدمة في طيران الحشرات (تغذية راجعة WP6 → WP2)."
       },
+      "epoch": "post",
       "youtube_id": "sW2QMhW7020"
     },
     {
@@ -1290,12 +1304,13 @@
         "ar": "السباحة : الزحف الأمامي (الحرة)"
       },
       "desc": {
-        "en": "180° anti-phase alternating arm stroke with axial body roll and flutter kick.",
-        "fr": "Alternance des bras en opposition de phase à 180°, roulis axial et battements.",
-        "zh-Hant": "雙臂 180° 反相位交替劃水配合體軸滾轉與打水模擬。",
-        "hi": "अक्षीय शरीर घूर्णन और फ़्लटर किक के साथ 180° विपरीत-चरण एकांतर भुजा स्ट्रोक।",
-        "ar": "ضربة ذراعين متناوبة بفرق طور 180° مع التفاف محوري للجسم وركلة ترفرف."
+        "en": "180° anti-phase alternating arm stroke with axial body roll and flutter kick; shoulder rotation applies the exact same Formula linkage mechanism as insect wing flight (WP6 → WP2 feedback).",
+        "fr": "Alternance des bras en opposition de phase à 180°, roulis axial et battements ; la rotation de l'épaule applique exactement la même mécanique Formula que le vol des insectes (rétroaction WP6 → WP2).",
+        "zh-Hant": "雙臂 180° 反相位交替劃水配合體軸滾轉與打水；其肩關節旋轉採用與昆蟲飛翔完全相同之 Formula 連桿機構（WP6 → WP2 回饋突破）。",
+        "hi": "अक्षीय शरीर घूर्णन और फ़्लटर किक के साथ 180° विपरीत-चरण एकांतर भुजा स्ट्रोक; कंधे के घूर्णन में कीट-पंख उड़ान जैसा ही Formula लिंकेज तंत्र प्रयुक्त है (WP6 → WP2 प्रतिपुष्टि)।",
+        "ar": "ضربة ذراعين متناوبة بفرق طور 180° مع التفاف محوري للجسم وركلة ترفرف؛ وتطبّق حركة الكتف آلية Formula نفسها المستخدمة في طيران أجنحة الحشرات (تغذية راجعة WP6 → WP2)."
       },
+      "epoch": "post",
       "youtube_id": "mExIjo3UznU"
     },
     {
