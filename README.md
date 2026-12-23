@@ -47,7 +47,7 @@ Inside any Document Reader modal (`?doc=...`), use **🖨 Print / Save PDF** for
 Example Markdown link for `Task 2.10.1 : Driver shot` README:
 
 ```markdown
-[▶ Launch Interactive Driver Shot Node Viewer](https://varipon.github.io/bfea-viewer/?model=2.10.1.3)
+[▶ Launch Interactive Driver Shot Node Viewer](https://biosophia.org/?model=2.10.1.3)
 ```
 
 ---
@@ -84,9 +84,9 @@ BFEA_Viewer/
 
 ### Connected Work-Plan Repositories
 
-- [`Work-Plan-2-humans`](https://github.com/varipon/Work-Plan-2-humans) — 11 task folders (Running, Sprinting, Swimming, Kung Fu, Driver Shot `2.10.1.3`, Drum Major)
-- [`Work-Plan-3-multi-legs`](https://github.com/varipon/Work-Plan-3-multi-legs) — 3 task folders (Equestrianism `3.1`, Dung Beetles Gait `3.3`, Millipede `3.4`)
-- [`Work-Plan-9-divine-flight`](https://github.com/varipon/Work-Plan-9-divine-flight) — 3 task folders (Dung Beetles Flight `9.1`, Damselflies `9.2`, Bats `9.4`)
+- [`Work-Plan-2-humans`](https://github.com/biosophia/Work-Plan-2-humans) — 11 task folders (Running, Sprinting, Swimming, Kung Fu, Driver Shot `2.10.1.3`, Drum Major)
+- [`Work-Plan-3-multi-legs`](https://github.com/biosophia/Work-Plan-3-multi-legs) — 3 task folders (Equestrianism `3.1`, Dung Beetles Gait `3.3`, Millipede `3.4`)
+- [`Work-Plan-9-divine-flight`](https://github.com/biosophia/Work-Plan-9-divine-flight) — 3 task folders (Dung Beetles Flight `9.1`, Damselflies `9.2`, Bats `9.4`)
 
 ---
 
@@ -102,12 +102,12 @@ This regenerates `catalog.json`, `data/*.json`, and bundles `index.html`.
 
 ---
 
-## Deploying to GitHub Pages (`varipon/bfea-viewer`)
+## Deploying to GitHub Pages (`biosophia/bfea-viewer`)
 
-1. Create a public GitHub repository named **`bfea-viewer`** under `https://github.com/varipon`.
+1. Create a public GitHub repository named **`bfea-viewer`** under `https://github.com/biosophia`.
 2. Push the contents of `BFEA_Viewer/` to the `main` branch.
 3. In GitHub repository **Settings → Pages → Build and deployment**, set **Source** to `Deploy from a branch`, select `main` / `/ (root)`, and save.
-4. Your viewer will be live at `https://varipon.github.io/bfea-viewer/`. You can also map a custom domain (`biosophia.org`) in the same Pages settings.
+4. Your viewer will be live at `https://biosophia.github.io/bfea-viewer/`. You can also map a custom domain (`biosophia.org`) in the same Pages settings.
 
 ---
 

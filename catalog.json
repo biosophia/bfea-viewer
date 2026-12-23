@@ -2,7 +2,7 @@
   "schema": "bfea_catalog_v1",
   "project": "BIOSOPHIA / BFEA",
   "homepage": "https://biosophia.org/",
-  "github_org": "https://github.com/varipon",
+  "github_org": "https://github.com/biosophia",
   "license": {
     "software": "MIT License",
     "content": "CC BY 3.0",
@@ -266,7 +266,7 @@
       "J": 5,
       "twin_vortex": false,
       "badge": "3-Axis",
-      "url": "https://github.com/varipon/Work-Plan-2-humans",
+      "url": "https://github.com/biosophia/Work-Plan-2-humans",
       "resonates_with": [
         "2.10.1.3",
         "2.1.3",
@@ -307,7 +307,7 @@
       "J": 5,
       "twin_vortex": false,
       "badge": "o1w1→IK",
-      "url": "https://github.com/varipon/Work-Plan-2-humans",
+      "url": "https://github.com/biosophia/Work-Plan-2-humans",
       "resonates_with": [
         "2.10.1.3",
         "2.10.2.2",
@@ -361,7 +361,7 @@
       "epoch": "pre",
       "color": "#38bdf8",
       "has_github": true,
-      "repo_url": "https://github.com/varipon/Work-Plan-2-humans",
+      "repo_url": "https://github.com/biosophia/Work-Plan-2-humans",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "title": {
         "en": "Work Plan 2 · Humans",
@@ -385,7 +385,7 @@
       "epoch": "pre",
       "color": "#f59e0b",
       "has_github": true,
-      "repo_url": "https://github.com/varipon/Work-Plan-3-multi-legs",
+      "repo_url": "https://github.com/biosophia/Work-Plan-3-multi-legs",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "title": {
         "en": "Work Plan 3 · Multi-Legs",
@@ -529,7 +529,7 @@
       "epoch": "post",
       "color": "#a855f7",
       "has_github": true,
-      "repo_url": "https://github.com/varipon/Work-Plan-9-divine-flight",
+      "repo_url": "https://github.com/biosophia/Work-Plan-9-divine-flight",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "title": {
         "en": "Work Plan 9 · Divine Flight",
@@ -775,7 +775,7 @@
       "node_count": 38,
       "constraint_count": 13,
       "video_url": "https://youtu.be/j9Nkq-tBp08",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.10.1-Driver-shot",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.10.1-Driver-shot",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -811,7 +811,7 @@
       "node_count": 41,
       "constraint_count": 11,
       "video_url": "https://youtu.be/6MEHgF5ldGc",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.10.2-Drum-Major",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.10.2-Drum-Major",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -847,7 +847,7 @@
       "node_count": 45,
       "constraint_count": 1,
       "video_url": "https://youtu.be/jOc3cS7sWYo",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.1.3-Sprinting",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.1.3-Sprinting",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -882,7 +882,7 @@
       "node_count": 28,
       "constraint_count": 0,
       "video_url": "https://youtu.be/BebA3FtHX4Y",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.1.1-2.1.2-Running",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.1.1-2.1.2-Running",
       "cross_links": [],
       "title": {
         "en": "Integrated Running (2.1.2.9)",
@@ -917,7 +917,7 @@
       "node_count": 53,
       "constraint_count": 0,
       "video_url": "https://youtu.be/NFVMZN7TRkw",
-      "github_url": "https://github.com/varipon/Work-Plan-3-multi-legs/tree/master/Task-3.4-Millipede-Gait",
+      "github_url": "https://github.com/biosophia/Work-Plan-3-multi-legs/tree/master/Task-3.4-Millipede-Gait",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -951,7 +951,7 @@
       "node_count": 30,
       "constraint_count": 0,
       "video_url": "https://youtu.be/FvsQtLq0e5Q",
-      "github_url": "https://github.com/varipon/Work-Plan-3-multi-legs/tree/master/Task-3.3-Dung-Beetles-Gait",
+      "github_url": "https://github.com/biosophia/Work-Plan-3-multi-legs/tree/master/Task-3.3-Dung-Beetles-Gait",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [
         "9.1"
@@ -988,7 +988,7 @@
       "node_count": 12,
       "constraint_count": 0,
       "video_url": "https://youtu.be/p5JP6NwOX5Q",
-      "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight/tree/master/Task-9.1-Dung-Beetles-Flight",
+      "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight/tree/master/Task-9.1-Dung-Beetles-Flight",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [
         "3.3"
@@ -1095,7 +1095,7 @@
       "node_count": 34,
       "constraint_count": 5,
       "video_url": "https://youtu.be/jh1PMx95Jl0",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.9.4-KungFu-Baat-Jaam-Do",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.9.4-KungFu-Baat-Jaam-Do",
       "cross_links": [],
       "title": {
         "en": "Kung Fu : Baat Jaam Do (Steps .6 – .12)",
@@ -1129,7 +1129,7 @@
       "node_count": 24,
       "constraint_count": 2,
       "video_url": "https://youtu.be/shGIZr9FbuM",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.9.3-KungFu-Biu-Jee",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.9.3-KungFu-Biu-Jee",
       "cross_links": [],
       "title": {
         "en": "Kung Fu : Biu Jee",
@@ -1163,7 +1163,7 @@
       "node_count": 6,
       "constraint_count": 10,
       "video_url": "https://youtu.be/x-7dJYmCggc",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.9.2-KungFu-Pole-Arms",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.9.2-KungFu-Pole-Arms",
       "cross_links": [],
       "title": {
         "en": "Kung Fu : Pole Arms (Ventral / Lateral / Caudal)",
@@ -1197,7 +1197,7 @@
       "node_count": 15,
       "constraint_count": 7,
       "video_url": "https://youtu.be/1Jr6qbJEo1w",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.9.1-KungFu-Chopping-Chain-Punch",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.9.1-KungFu-Chopping-Chain-Punch",
       "cross_links": [],
       "title": {
         "en": "Kung Fu : Chopping Chain Punch",
@@ -1230,7 +1230,7 @@
       "node_count": 26,
       "constraint_count": 0,
       "video_url": "https://youtu.be/YOd-Ozl0Fzo",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.8-Butterfly-Stroke",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.8-Butterfly-Stroke",
       "cross_links": [],
       "title": {
         "en": "Swimming : Butterfly Stroke",
@@ -1264,7 +1264,7 @@
       "node_count": 28,
       "constraint_count": 0,
       "video_url": "https://youtu.be/sW2QMhW7020",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.7-Breast-Stroke",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.7-Breast-Stroke",
       "cross_links": [],
       "title": {
         "en": "Swimming : Breast Stroke",
@@ -1298,7 +1298,7 @@
       "node_count": 27,
       "constraint_count": 0,
       "video_url": "https://youtu.be/mExIjo3UznU",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.6-Front-Crawl",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.6-Front-Crawl",
       "cross_links": [],
       "title": {
         "en": "Swimming : Front Crawl",
@@ -1331,7 +1331,7 @@
       "node_count": 12,
       "constraint_count": 0,
       "video_url": "https://youtu.be/f9hs7KoX0Z4",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -1364,7 +1364,7 @@
       "node_count": 13,
       "constraint_count": 0,
       "video_url": "https://youtu.be/CqQtPgtEOs4",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -1397,7 +1397,7 @@
       "node_count": 13,
       "constraint_count": 0,
       "video_url": "https://youtu.be/SQf8lzkgP74",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -1430,7 +1430,7 @@
       "node_count": 13,
       "constraint_count": 0,
       "video_url": "https://youtu.be/g-S3nkj0Js0",
-      "github_url": "https://github.com/varipon/Work-Plan-2-humans",
+      "github_url": "https://github.com/biosophia/Work-Plan-2-humans",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -1464,7 +1464,7 @@
       "node_count": 18,
       "constraint_count": 0,
       "video_url": "https://youtu.be/RWz2Q8_Ds4o",
-      "github_url": "https://github.com/varipon/Work-Plan-3-multi-legs/tree/master/Task-3.1-Equestrianism",
+      "github_url": "https://github.com/biosophia/Work-Plan-3-multi-legs/tree/master/Task-3.1-Equestrianism",
       "site_url": "https://varipon.com/index.php/work-plan-3/task-31/",
       "cross_links": [],
       "title": {
@@ -1497,7 +1497,7 @@
       "node_count": 15,
       "constraint_count": 0,
       "video_url": "https://youtu.be/12RKKF5AhyM",
-      "github_url": "https://github.com/varipon/Work-Plan-3-multi-legs",
+      "github_url": "https://github.com/biosophia/Work-Plan-3-multi-legs",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -1532,7 +1532,7 @@
       "node_count": 5,
       "constraint_count": 0,
       "video_url": "https://youtu.be/YhnCr8MqOSs",
-      "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight/tree/master/Task-9.4-Bats",
+      "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight/tree/master/Task-9.4-Bats",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -1567,7 +1567,7 @@
       "node_count": 5,
       "constraint_count": 0,
       "video_url": "https://youtu.be/iqDwqHi8FvE",
-      "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight/tree/master/Task-9.2-Damselflies",
+      "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight/tree/master/Task-9.2-Damselflies",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -1601,7 +1601,7 @@
       "node_count": 4,
       "constraint_count": 0,
       "video_url": "https://youtu.be/ZfgGjmk9E_4",
-      "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight",
+      "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -1635,7 +1635,7 @@
       "node_count": 4,
       "constraint_count": 0,
       "video_url": "https://youtu.be/DuAY_h-MT6g",
-      "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight",
+      "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {
@@ -1670,7 +1670,7 @@
       "node_count": 4,
       "constraint_count": 0,
       "video_url": "https://youtu.be/aJlQAFBQN0M",
-      "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight",
+      "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight",
       "site_url": "https://varipon.com/index.php/art-work-plan/",
       "cross_links": [],
       "title": {

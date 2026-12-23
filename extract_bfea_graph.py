@@ -1103,7 +1103,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "J": 5,
             "twin_vortex": False,
             "badge": "3-Axis",
-            "url": "https://github.com/varipon/Work-Plan-2-humans",
+            "url": "https://github.com/biosophia/Work-Plan-2-humans",
             "resonates_with": ["2.10.1.3", "2.1.3", "2.1.2.9", "2.6.1", "2.7.1.33", "2.8.1", "2.9.3", "2.9.4.53", "3.1", "3.3", "3.4", "5.1", "9.1", "9.2", "9.4"],
             "title": {
                 "en": "GimbalWing Formula (3-Axis Gimbal)",
@@ -1124,7 +1124,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "J": 5,
             "twin_vortex": False,
             "badge": "o1w1→IK",
-            "url": "https://github.com/varipon/Work-Plan-2-humans",
+            "url": "https://github.com/biosophia/Work-Plan-2-humans",
             "resonates_with": ["2.10.1.3", "2.10.2.2", "2.1.3"],
             "title": {
                 "en": "GimbalLimb Formula (Posture & Limb IK)",
@@ -1167,7 +1167,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "epoch": "pre",
             "color": "#38bdf8",
             "has_github": True,
-            "repo_url": "https://github.com/varipon/Work-Plan-2-humans",
+            "repo_url": "https://github.com/biosophia/Work-Plan-2-humans",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "title": {
                 "en": "Work Plan 2 · Humans",
@@ -1187,7 +1187,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "epoch": "pre",
             "color": "#f59e0b",
             "has_github": True,
-            "repo_url": "https://github.com/varipon/Work-Plan-3-multi-legs",
+            "repo_url": "https://github.com/biosophia/Work-Plan-3-multi-legs",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "title": {
                 "en": "Work Plan 3 · Multi-Legs",
@@ -1307,7 +1307,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "epoch": "post",
             "color": "#a855f7",
             "has_github": True,
-            "repo_url": "https://github.com/varipon/Work-Plan-9-divine-flight",
+            "repo_url": "https://github.com/biosophia/Work-Plan-9-divine-flight",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "title": {
                 "en": "Work Plan 9 · Divine Flight",
@@ -1473,7 +1473,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 38,
             "constraint_count": 13,
             "video_url": "https://bit.ly/3gJcLgW",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.10.1-Driver-shot",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.10.1-Driver-shot",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -1499,7 +1499,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 41,
             "constraint_count": 11,
             "video_url": "https://bit.ly/38fvHSK",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.10.2-Drum-Major",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.10.2-Drum-Major",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -1525,7 +1525,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 45,
             "constraint_count": 1,
             "video_url": "https://lnkd.in/fHg_dkz",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.1.3-Sprinting",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.1.3-Sprinting",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -1551,7 +1551,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 28,
             "constraint_count": 0,
             "video_url": None,
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.1.1-2.1.2-Running",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.1.1-2.1.2-Running",
             "cross_links": [],
             "title": {
                 "en": "Integrated Running (2.1.2.9)",
@@ -1576,7 +1576,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 56,
             "constraint_count": 0,
             "video_url": "http://bit.ly/3l0LjAw",
-            "github_url": "https://github.com/varipon/Work-Plan-3-multi-legs/tree/master/Task-3.4-Millipede-Gait",
+            "github_url": "https://github.com/biosophia/Work-Plan-3-multi-legs/tree/master/Task-3.4-Millipede-Gait",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -1602,7 +1602,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 20,
             "constraint_count": 0,
             "video_url": "https://bit.ly/3coWpKC",
-            "github_url": "https://github.com/varipon/Work-Plan-3-multi-legs/tree/master/Task-3.3-Dung-Beetles-Gait",
+            "github_url": "https://github.com/biosophia/Work-Plan-3-multi-legs/tree/master/Task-3.3-Dung-Beetles-Gait",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": ["9.1"],
             "title": {
@@ -1628,7 +1628,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 20,
             "constraint_count": 0,
             "video_url": "https://youtu.be/p5JP6NwOX5Q",
-            "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight/tree/master/Task-9.1-Dung-Beetles-Flight",
+            "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight/tree/master/Task-9.1-Dung-Beetles-Flight",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": ["3.3"],
             "title": {
@@ -1709,7 +1709,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 34,
             "constraint_count": 5,
             "video_url": "https://goo.gl/kTnwRU",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.9.4-KungFu-Baat-Jaam-Do",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.9.4-KungFu-Baat-Jaam-Do",
             "cross_links": [],
             "title": {
                 "en": "Kung Fu : Baat Jaam Do (Steps .6 – .12)",
@@ -1734,7 +1734,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 24,
             "constraint_count": 2,
             "video_url": None,
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.9.3-KungFu-Biu-Jee",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.9.3-KungFu-Biu-Jee",
             "cross_links": [],
             "title": {
                 "en": "Kung Fu : Biu Jee",
@@ -1759,7 +1759,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 6,
             "constraint_count": 10,
             "video_url": None,
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.9.2-KungFu-Pole-Arms",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.9.2-KungFu-Pole-Arms",
             "cross_links": [],
             "title": {
                 "en": "Kung Fu : Pole Arms (Ventral / Lateral / Caudal)",
@@ -1784,7 +1784,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 15,
             "constraint_count": 7,
             "video_url": None,
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.9.1-KungFu-Chopping-Chain-Punch",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.9.1-KungFu-Chopping-Chain-Punch",
             "cross_links": [],
             "title": {
                 "en": "Kung Fu : Chopping Chain Punch",
@@ -1809,7 +1809,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 26,
             "constraint_count": 0,
             "video_url": "https://goo.gl/3RzstG",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.8-Butterfly-Stroke",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.8-Butterfly-Stroke",
             "cross_links": [],
             "title": {
                 "en": "Swimming : Butterfly Stroke",
@@ -1834,7 +1834,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 28,
             "constraint_count": 0,
             "video_url": "https://bit.ly/3aqazX0",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.7-Breast-Stroke",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.7-Breast-Stroke",
             "cross_links": [],
             "title": {
                 "en": "Swimming : Breast Stroke",
@@ -1859,7 +1859,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 27,
             "constraint_count": 0,
             "video_url": "https://goo.gl/MpI1po",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans/tree/master/Task-2.6-Front-Crawl",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans/tree/master/Task-2.6-Front-Crawl",
             "cross_links": [],
             "title": {
                 "en": "Swimming : Front Crawl",
@@ -1884,7 +1884,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 12,
             "constraint_count": 0,
             "video_url": "https://goo.gl/MnUWgX",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -1910,7 +1910,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 13,
             "constraint_count": 0,
             "video_url": "http://goo.gl/0OqMXi",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -1936,7 +1936,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 13,
             "constraint_count": 0,
             "video_url": "http://goo.gl/tSKt14",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -1962,7 +1962,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 13,
             "constraint_count": 0,
             "video_url": "http://goo.gl/xsq9Mg",
-            "github_url": "https://github.com/varipon/Work-Plan-2-humans",
+            "github_url": "https://github.com/biosophia/Work-Plan-2-humans",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -1988,7 +1988,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 15,
             "constraint_count": 0,
             "video_url": "https://varipon.com/index.php/work-plan-3/task-31/",
-            "github_url": "https://github.com/varipon/Work-Plan-3-multi-legs/tree/master/Task-3.1-Equestrianism",
+            "github_url": "https://github.com/biosophia/Work-Plan-3-multi-legs/tree/master/Task-3.1-Equestrianism",
             "site_url": "https://varipon.com/index.php/work-plan-3/task-31/",
             "cross_links": [],
             "title": {
@@ -2014,7 +2014,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 15,
             "constraint_count": 0,
             "video_url": "http://goo.gl/MYirCz",
-            "github_url": "https://github.com/varipon/Work-Plan-3-multi-legs",
+            "github_url": "https://github.com/biosophia/Work-Plan-3-multi-legs",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -2040,7 +2040,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 4,
             "constraint_count": 0,
             "video_url": "https://goo.gl/fiS1kK",
-            "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight/tree/master/Task-9.4-Bats",
+            "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight/tree/master/Task-9.4-Bats",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -2066,7 +2066,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 3,
             "constraint_count": 0,
             "video_url": "https://bit.ly/3leonJ6",
-            "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight/tree/master/Task-9.2-Damselflies",
+            "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight/tree/master/Task-9.2-Damselflies",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -2092,7 +2092,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 4,
             "constraint_count": 0,
             "video_url": "https://goo.gl/gavztu",
-            "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight",
+            "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -2118,7 +2118,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 4,
             "constraint_count": 0,
             "video_url": "https://goo.gl/tSKkN0",
-            "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight",
+            "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -2144,7 +2144,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
             "node_count": 4,
             "constraint_count": 0,
             "video_url": "http://goo.gl/O3Tm0N",
-            "github_url": "https://github.com/varipon/Work-Plan-9-divine-flight",
+            "github_url": "https://github.com/biosophia/Work-Plan-9-divine-flight",
             "site_url": "https://varipon.com/index.php/art-work-plan/",
             "cross_links": [],
             "title": {
@@ -2633,7 +2633,7 @@ def build_catalog(wp2_meta: Optional[Dict[str, Dict[str, int]]] = None) -> Dict[
         "schema": "bfea_catalog_v1",
         "project": "BIOSOPHIA / BFEA",
         "homepage": "https://biosophia.org/",
-        "github_org": "https://github.com/varipon",
+        "github_org": "https://github.com/biosophia",
         "license": {
             "software": "MIT License",
             "content": "CC BY 3.0",
