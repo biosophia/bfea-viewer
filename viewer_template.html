@@ -191,6 +191,13 @@
   .tag-intro { border-color: #22d3ee; color: #22d3ee; background: rgba(34, 211, 238, 0.14); }
   .tag-theorem { border-color: var(--col-gold); color: var(--col-gold); background: rgba(245, 158, 11, 0.14); }
   .tag-essay { border-color: var(--col-wing); color: var(--col-wing); background: rgba(168, 85, 247, 0.14); }
+  a.tag-github {
+    text-decoration: none; cursor: pointer;
+    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+  }
+  a.tag-github:hover {
+    border-color: var(--prim); color: var(--prim); background: rgba(56, 189, 248, 0.14);
+  }
   .tag-webgl { border-color: var(--prim); color: var(--prim); background: rgba(56, 189, 248, 0.14); }
   .wp-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; margin-top: 4px; }
 
@@ -2544,10 +2551,12 @@
             <span>${m.updated_at}</span>
             ${m.is_new ? `<span class="tag-pill tag-new">${tr("newBadge")}</span>` : ""}
             ${m.status === "interactive" ? `<span class="tag-pill tag-live">${tr("liveBadge")}</span>` : ""}
-            ${m.github_url ? `<span class="tag-pill">${tr("githubBadge")}</span>` : ""}
+            ${m.github_url ? `<a class="tag-pill tag-github" href="${m.github_url}" target="_blank" rel="noopener" title="${tr("openGithub")}">${tr("githubBadge")} ↗</a>` : ""}
           </div>
         </div>
       `;
+      const ghLink = row.querySelector("a.tag-github");
+      if (ghLink) ghLink.addEventListener("click", (e) => e.stopPropagation());
       row.addEventListener("click", () => {
         if (MODELS[m.id]) openModel(m.id);
         else if (m.formula_target) openFormula(m.formula_target);
